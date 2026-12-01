@@ -1,0 +1,452 @@
+[
+  {
+    "question": "Swim is to Fish as Walk is to _______.",
+    "option1": "Man",
+    "option2": "Bird",
+    "option3": "Chair",
+    "option4": "None of these",
+    "correct": "Man",
+    "explanation": "Fish swim in water, just as a Man walks on land. It is an analogy of movement to the creature."
+  },
+  {
+    "question": "'Hair breadth's escape' means:",
+    "option1": "To run in a zig-zag manner",
+    "option2": "To be affected by riots",
+    "option3": "A narrow escape",
+    "option4": "None of these",
+    "correct": "A narrow escape",
+    "explanation": "A 'hairbreadth escape' refers to escaping from a dangerous situation by a very small margin."
+  },
+  {
+    "question": "Guess the closest possible meanings of the given idiom from the options given below: 'Cut the mustard'.",
+    "option1": "To leave the job",
+    "option2": "To get injured",
+    "option3": "To come up to expectations",
+    "option4": "None of these",
+    "correct": "To come up to expectations",
+    "explanation": "To 'cut the mustard' means to perform satisfactorily or meet expectations."
+  },
+  {
+    "question": "Choose the correct meaning of 'at arm's length':",
+    "option1": "Length of arm",
+    "option2": "At a distance",
+    "option3": "Insult",
+    "option4": "None of these",
+    "correct": "At a distance",
+    "explanation": "To keep someone 'at arm's length' means to avoid being friendly or too close to them; to keep a distance."
+  },
+  {
+    "question": "Medieval kingdoms did not become constitutional republics overall; rather the change was _______.",
+    "option1": "Rapid",
+    "option2": "Unexpected",
+    "option3": "Gradual",
+    "option4": "None of these",
+    "correct": "Gradual",
+    "explanation": "The transition from medieval kingdoms to modern states was a slow, evolutionary process, hence 'gradual'."
+  },
+  {
+    "question": "I cannot _______ further information about the case.",
+    "option1": "Divulge",
+    "option2": "Discuss",
+    "option3": "Determine",
+    "option4": "None of these",
+    "correct": "Divulge",
+    "explanation": "Divulge means to make known (private or sensitive information). One cannot reveal further information."
+  },
+  {
+    "question": "The factory was in a _______ condition and needed restoration work to be initiated.",
+    "option1": "Dilapidated",
+    "option2": "Inundated",
+    "option3": "Depreciated",
+    "option4": "None of these",
+    "correct": "Dilapidated",
+    "explanation": "Dilapidated means in a state of disrepair or ruin as a result of age or neglect, fitting the context of needing restoration."
+  },
+  {
+    "question": "They spent the evening _______ through forty years of accumulated junk.",
+    "option1": "Sifting",
+    "option2": "Sulking",
+    "option3": "Screening",
+    "option4": "None of these",
+    "correct": "Sifting",
+    "explanation": "Sifting means examining something thoroughly, especially to isolate what is useful or important, like going through junk."
+  },
+  {
+    "question": "The old lady almost encountered _______ but to everyone's surprise she survived.",
+    "option1": "Death",
+    "option2": "Dead",
+    "option3": "Being dead",
+    "option4": "None of these",
+    "correct": "Death",
+    "explanation": "The noun 'Death' fits grammatically after 'encountered' and logically with 'survived'."
+  },
+  {
+    "question": "Benefited a great deal _______ taking that online training course.",
+    "option1": "For",
+    "option2": "From",
+    "option3": "With",
+    "option4": "None of these",
+    "correct": "From",
+    "explanation": "The correct preposition to use with 'benefited' in this context is 'from' (benefited from something)."
+  },
+  {
+    "question": "Shalimar Garden was established in _______.",
+    "option1": "1632",
+    "option2": "1672",
+    "option3": "1700",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "Shalimar Garden in Lahore was established in 1641 by Mughal Emperor Shah Jahan."
+  },
+  {
+    "question": "Which is the longest glacier in the Karakoram and second-longest in the world's non-polar areas?",
+    "option1": "Hispar Glacier",
+    "option2": "Siachen Glacier",
+    "option3": "Biafo Glacier",
+    "option4": "None of these",
+    "correct": "Siachen Glacier",
+    "explanation": "The Siachen Glacier is the longest glacier in the Karakoram range and the second longest in the world's non-polar areas."
+  },
+  {
+    "question": "Battle of Plassey was fought between Nawab Siraj-ud-Daula and _______.",
+    "option1": "Lord Clive",
+    "option2": "Lord Canning",
+    "option3": "Warren Hastings",
+    "option4": "None of these",
+    "correct": "Lord Clive",
+    "explanation": "The Battle of Plassey (1757) was fought between Siraj-ud-Daula and Robert Clive of the British East India Company."
+  },
+  {
+    "question": "Name the Mughal Emperor whose revenue minister was Todar Mal.",
+    "option1": "Akbar",
+    "option2": "Babur",
+    "option3": "Shah Jahan",
+    "option4": "None of these",
+    "correct": "Akbar",
+    "explanation": "Raja Todar Mal was the Finance Minister (Diwan-i-Ashraf) of the Mughal Empire under Emperor Akbar."
+  },
+  {
+    "question": "Bengal was divided into two provinces in 1905 by _______.",
+    "option1": "Lord Ripon",
+    "option2": "Lord Curzon",
+    "option3": "Lord Linlithgow",
+    "option4": "None of these",
+    "correct": "Lord Curzon",
+    "explanation": "The Partition of Bengal in 1905 was announced by Lord Curzon, the Viceroy of India."
+  },
+  {
+    "question": "Pakistan tested its first nuclear device on _______.",
+    "option1": "19 May 1998",
+    "option2": "11 May 1998",
+    "option3": "18 May 1998",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "Pakistan conducted its first nuclear tests (Chagai-I) on May 28, 1998."
+  },
+  {
+    "question": "Waris Shah, the author of 'Heer', is buried in _______.",
+    "option1": "Nankana Sahib",
+    "option2": "Pakpattan",
+    "option3": "Jandiala Sher Khan",
+    "option4": "None of these",
+    "correct": "Jandiala Sher Khan",
+    "explanation": "Waris Shah, the famous Punjabi poet, is buried in Jandiala Sher Khan, Sheikhupura District."
+  },
+  {
+    "question": "Lowari Pass connects:",
+    "option1": "Kaghan Valley with Chilas",
+    "option2": "Kalam with Gilgit",
+    "option3": "Dir with Chitral",
+    "option4": "None of these",
+    "correct": "Dir with Chitral",
+    "explanation": "The Lowari Pass connects the districts of Dir and Chitral in Khyber Pakhtunkhwa, Pakistan."
+  },
+  {
+    "question": "From Karachi farthest point on the Coastal Highway is:",
+    "option1": "Jiwani",
+    "option2": "Ormara",
+    "option3": "Pasni",
+    "option4": "None of these",
+    "correct": "Jiwani",
+    "explanation": "Jiwani is the westernmost point of Pakistan's coast, making it the farthest point from Karachi on the Coastal Highway."
+  },
+  {
+    "question": "Manchhar is a _______.",
+    "option1": "River",
+    "option2": "Regional Language",
+    "option3": "Ocean",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "Manchhar Lake is the largest freshwater lake in Pakistan, located in Sindh. It is a lake, not a river, language, or ocean."
+  },
+  {
+    "question": "Name the narrow strip of Afghan territory, which separates Pakistan from Tajikistan.",
+    "option1": "Wakhan Corridor",
+    "option2": "Pamir Knot",
+    "option3": "Tora Bora Mountains",
+    "option4": "None of these",
+    "correct": "Wakhan Corridor",
+    "explanation": "The Wakhan Corridor is a narrow strip of territory in Badakhshan province of Afghanistan that extends to China and separates Tajikistan from Pakistan."
+  },
+  {
+    "question": "Tango Tower is a _______.",
+    "option1": "A Communication Tower",
+    "option2": "Mountain peak of Pakistan",
+    "option3": "Skyscraper in Chicago",
+    "option4": "None of these",
+    "correct": "Mountain peak of Pakistan",
+    "explanation": "Tango is a mountain peak in Pakistan (specifically in the Karakoram range, though less famous than K2)."
+  },
+  {
+    "question": "The author of 'Kashf-ul-Mahjoob' is _______.",
+    "option1": "Data Ganj Bakhsh",
+    "option2": "Shah Rukn-e-Alam",
+    "option3": "Bahauddin Zikriya",
+    "option4": "None of these",
+    "correct": "Data Ganj Bakhsh",
+    "explanation": "Kashf-ul-Mahjoob (The Revelation of the Veiled) is a famous Persian treatise on Sufism by Ali Hujwiri, also known as Data Ganj Bakhsh."
+  },
+  {
+    "question": "Which of the following is a landlocked country?",
+    "option1": "Nigeria",
+    "option2": "Kenya",
+    "option3": "Uganda",
+    "option4": "None of these",
+    "correct": "Uganda",
+    "explanation": "Uganda is a landlocked country in East Africa. Nigeria and Kenya have coastlines on the Atlantic Ocean and Indian Ocean respectively."
+  },
+  {
+    "question": "Tahrir Square is situated in:",
+    "option1": "Rabat",
+    "option2": "Tehran",
+    "option3": "Istanbul",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "Tahrir Square is a major public town square in Cairo, Egypt."
+  },
+  {
+    "question": "Benghazi is a city in:",
+    "option1": "Iraq",
+    "option2": "Syria",
+    "option3": "Libya",
+    "option4": "None of these",
+    "correct": "Libya",
+    "explanation": "Benghazi is a major city in Libya, located on the Gulf of Sidra."
+  },
+  {
+    "question": "River Nile originates from:",
+    "option1": "Lake Nyasa",
+    "option2": "Cherangani Hills",
+    "option3": "Lake Victoria",
+    "option4": "None of these",
+    "correct": "Lake Victoria",
+    "explanation": "The White Nile, one of the two main tributaries of the Nile, originates from Lake Victoria."
+  },
+  {
+    "question": "Greenwich is located in:",
+    "option1": "Greenland",
+    "option2": "England",
+    "option3": "Holland",
+    "option4": "None of these",
+    "correct": "England",
+    "explanation": "Greenwich is an area in London, England, famous for the Prime Meridian."
+  },
+  {
+    "question": "Which of the following ranks in the air force is higher?",
+    "option1": "Air Commodore",
+    "option2": "Squadron Leader",
+    "option3": "Wing Commander",
+    "option4": "None of these",
+    "correct": "Air Commodore",
+    "explanation": "The rank order is Squadron Leader < Wing Commander < Air Commodore. Air Commodore is a one-star rank."
+  },
+  {
+    "question": "Which of the following diseases is not caused by virus?",
+    "option1": "Cholera",
+    "option2": "Jaundice",
+    "option3": "Flu",
+    "option4": "None of these",
+    "correct": "Cholera",
+    "explanation": "Cholera is caused by the bacterium Vibrio cholerae. Flu is viral. Jaundice is a symptom often caused by viral hepatitis."
+  },
+  {
+    "question": "International Court of Justice sits at:",
+    "option1": "Brussels",
+    "option2": "Paris",
+    "option3": "The Hague",
+    "option4": "None of these",
+    "correct": "The Hague",
+    "explanation": "The International Court of Justice (ICJ) is located in The Hague, Netherlands."
+  },
+  {
+    "question": "Heat received by the Earth from the Sun is known as:",
+    "option1": "Insulation",
+    "option2": "Solar radiation",
+    "option3": "Solar heat",
+    "option4": "None of these",
+    "correct": "Solar radiation",
+    "explanation": "The energy received from the Sun is solar radiation. (Note: 'Insolation' is incoming solar radiation, but option A is 'Insulation')."
+  },
+  {
+    "question": "The cheapest source of electricity generation is:",
+    "option1": "Hydel",
+    "option2": "Nuclear",
+    "option3": "Solar",
+    "option4": "None of these",
+    "correct": "Hydel",
+    "explanation": "Hydroelectric (Hydel) power is generally considered one of the cheapest sources of electricity generation once the dam is built."
+  },
+  {
+    "question": "Circumference of the Earth is:",
+    "option1": "20000 km",
+    "option2": "30000 km",
+    "option3": "40075 km",
+    "option4": "None of these",
+    "correct": "40075 km",
+    "explanation": "The Earth's circumference at the equator is approximately 40,075 kilometers."
+  },
+  {
+    "question": "The deepest point in the Pacific Ocean is:",
+    "option1": "Tonga Trench",
+    "option2": "Mariana Trench",
+    "option3": "Puerto Rico Trench",
+    "option4": "None of these",
+    "correct": "Mariana Trench",
+    "explanation": "The Mariana Trench is the deepest part of the world's oceans, located in the western Pacific Ocean."
+  },
+  {
+    "question": "Suez Canal links:",
+    "option1": "Black Sea and Aegean Sea",
+    "option2": "Persian Gulf with Arabian Sea",
+    "option3": "Mediterranean Sea with Red Sea",
+    "option4": "None of these",
+    "correct": "Mediterranean Sea with Red Sea",
+    "explanation": "The Suez Canal is an artificial sea-level waterway in Egypt, connecting the Mediterranean Sea to the Red Sea."
+  },
+  {
+    "question": "The average heartbeat per minute in a normal man is:",
+    "option1": "50",
+    "option2": "70",
+    "option3": "72",
+    "option4": "None of these",
+    "correct": "72",
+    "explanation": "The normal resting heart rate for adults ranges from 60 to 100 beats per minute, with 72 often cited as an average."
+  },
+  {
+    "question": "What is the main component of bones and teeth?",
+    "option1": "Calcium carbonate",
+    "option2": "Calcium phosphate",
+    "option3": "Calcium sulphate",
+    "option4": "None of these",
+    "correct": "Calcium phosphate",
+    "explanation": "Bones and teeth are primarily made of hydroxyapatite, a crystalline calcium phosphate mineral."
+  },
+  {
+    "question": "Laws about inheritance were revealed in:",
+    "option1": "3 Hijri",
+    "option2": "4 Hijri",
+    "option3": "5 Hijri",
+    "option4": "None of these",
+    "correct": "3 Hijri",
+    "explanation": "According to the provided key, the answer is 3 Hijri, though Islamic historical sources often cite the 4th year of Hijri for detailed inheritance laws (Surah An-Nisa)."
+  },
+  {
+    "question": "What is meant by Allah's attribute, 'Al-Bari'?",
+    "option1": "The Generous",
+    "option2": "The Glorious",
+    "option3": "The Maker",
+    "option4": "None of these",
+    "correct": "The Maker",
+    "explanation": "Al-Bari is one of the names of Allah in Islam, meaning The Maker, The Creator, or The Evolver."
+  },
+  {
+    "question": "Which of the following is called 'Land of Prophets'?",
+    "option1": "Iraq",
+    "option2": "Saudi Arabia",
+    "option3": "Palestine",
+    "option4": "None of these",
+    "correct": "Palestine",
+    "explanation": "Palestine (specifically the Holy Land) is often referred to as the Land of Prophets because many major prophets lived and preached there."
+  },
+  {
+    "question": "'Ghazwa-e-Tabuk' was happened in:",
+    "option1": "7th Hijrah",
+    "option2": "8th Hijrah",
+    "option3": "9th Hijrah",
+    "option4": "None of these",
+    "correct": "9th Hijrah",
+    "explanation": "The Expedition of Tabuk took place in the 9th year of the Islamic calendar (Hijri)."
+  },
+  {
+    "question": "Which of following important event took place in the 6th year of Hijri?",
+    "option1": "Battle of Tabuk",
+    "option2": "Conquest of Makkah",
+    "option3": "Sulah Hudaibiya",
+    "option4": "None of these",
+    "correct": "Sulah Hudaibiya",
+    "explanation": "The Treaty of Hudaybiyyah (Sulah Hudaibiya) was signed in the 6th year of Hijrah (628 CE)."
+  },
+  {
+    "question": "Identify the name of Gatekeeper of Heaven mention in the Holy Quran.",
+    "option1": "Rizwan",
+    "option2": "Malik",
+    "option3": "Rehan",
+    "option4": "None of these",
+    "correct": "Rizwan",
+    "explanation": "Rizwan (Ridwan) is traditionally considered the angel who guards the gates of Heaven (Jannah)."
+  },
+  {
+    "question": "Income of A is 25% less than B. How much percent B's income would be more than that of A?",
+    "option1": "33%",
+    "option2": "30%",
+    "option3": "35%",
+    "option4": "None of these",
+    "correct": "33%",
+    "explanation": "If B = 100, A = 75. Difference is 25. (25/75) * 100 = 33.33%."
+  },
+  {
+    "question": "Simplify the equation 5 + 2 × 6 + 3(2).",
+    "option1": "5",
+    "option2": "7",
+    "option3": "10",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "Following BODMAS/PEMDAS: 2*6=12, 3*2=6. Then 5 + 12 + 6 = 23. 23 is not in the options."
+  },
+  {
+    "question": "Which number is divisible by both 4 & 9?",
+    "option1": "2,178",
+    "option2": "1,311",
+    "option3": "5,256",
+    "option4": "None of these",
+    "correct": "5,256",
+    "explanation": "Divisible by 4: last two digits 56 (divisible by 4). Divisible by 9: sum of digits 5+2+5+6=18 (divisible by 9)."
+  },
+  {
+    "question": "Complete the number series: 2, 5, 12, 23, 38, 57, _______.",
+    "option1": "69",
+    "option2": "76",
+    "option3": "80",
+    "option4": "None of these",
+    "correct": "80",
+    "explanation": "Differences: 3, 7, 11, 15, 19. The differences increase by 4. Next difference is 19+4=23. 57+23=80."
+  },
+  {
+    "question": "A retailer increases the selling price by 25% due to which his profit percentage increase from 20% to 25%. What is the percentage increase in cost price?",
+    "option1": "15%",
+    "option2": "30%",
+    "option3": "25%",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "Let initial CP=100. Profit 20% -> SP=120. New SP = 120 * 1.25 = 150. New Profit 25% means 1.25 * NewCP = 150 -> NewCP = 120. Increase is 20%. 20% is not in options."
+  },
+  {
+    "question": "A father tells his son, 'I was of your present age when you were born.' If the father's age is 38 years now, the son's age five years back was:",
+    "option1": "14 years",
+    "option2": "15 years",
+    "option3": "17 years",
+    "option4": "None of these",
+    "correct": "14 years",
+    "explanation": "Let son's age be x. Father's age is 38. Difference is 38-x. When son was born (x years ago), father was 38-x. So 38-x = x => 2x=38 => x=19. Son is 19 now. 5 years back: 19-5=14."
+  }
+]

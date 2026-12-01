@@ -7,6 +7,16 @@ const DATA_URLS = {
   pastpapers: "data/Pastpapers.json",
   motorway: "data/Motorway.json",
   computer: "data/Computer.json",
+  mixmcqs: "data/MixMcqs.json",
+  "asf-01": "ASF_bank/asf-01.json",
+  "asf-02": "ASF_bank/asf-02.json",
+  "asf-03": "ASF_bank/asf-03.json",
+  "asf-04": "ASF_bank/asf-04.json",
+  "asf-05": "ASF_bank/asf-05.json",
+  "asf-06": "ASF_bank/asf-06.json",
+  "asf-07": "ASF_bank/asf-07.json",
+  "asf-08": "ASF_bank/asf-08.json",
+  "asf-09": "ASF_bank/asf-09.json",
 };
 
 const state = {
@@ -38,6 +48,7 @@ const elements = {
   restartButton: document.querySelector("#restart-button"),
   loadingError: document.querySelector("#loading-error"),
   subjectButtons: document.querySelectorAll(".subject-button"),
+  backLink: document.querySelector(".back-link"),
 };
 
 function saveProgress() {
@@ -54,12 +65,25 @@ function saveProgress() {
   } catch (_) {}
 }
 
+function updateBackLink() {
+  if (!elements.backLink) return;
+  if (state.subject.startsWith("asf-")) {
+    elements.backLink.href = "index.html#asf-prep";
+    elements.backLink.textContent = "← ASF Prep";
+    elements.backLink.setAttribute("aria-label", "Back to ASF Prep sets");
+  } else {
+    elements.backLink.href = "index.html#academic";
+    elements.backLink.textContent = "← Academic";
+    elements.backLink.setAttribute("aria-label", "Back to Academic subjects");
+  }
+}
+
 function restoreProgress() {
   try {
     const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
     if (!saved) return;
     if (saved.indices && typeof saved.indices === "object") {
-      state.indices = saved.indices;
+      state.indices = { ...state.indices, ...saved.indices };
     }
     if (saved.answers && typeof saved.answers === "object") {
       Object.keys(state.quizzes).forEach((subject) => {
@@ -79,10 +103,17 @@ async function loadQuiz() {
   try {
     const responses = await Promise.all(
       Object.entries(DATA_URLS).map(async ([subject, url]) => {
-        const response = await fetch(url);
-        if (!response.ok) throw new Error(`Unable to load ${subject} data: ${response.status}`);
-        const rawData = await response.json();
-        return [subject, normalizeQuiz(subject, rawData)];
+        try {
+          const response = await fetch(url);
+          if (!response.ok) throw new Error(`Unable to load ${subject} data: ${response.status}`);
+          const text = await response.text();
+          const rawData = text.trim() ? JSON.parse(text) : [];
+          return [subject, normalizeQuiz(subject, rawData)];
+        } catch (err) {
+          if (subject === state.subject) throw err;
+          console.warn(`Skipping ${subject} data:`, err);
+          return [subject, normalizeQuiz(subject, [])];
+        }
       })
     );
     state.quizzes = Object.fromEntries(responses);
@@ -92,13 +123,23 @@ async function loadQuiz() {
     });
     if (!state.quizzes[state.subject]) state.subject = "pakistan";
     restoreProgress();
-    state.currentIndex = Math.min(
-      state.indices[state.subject] || 0,
-      state.quizzes[state.subject].questions.length - 1
-    );
+    updateBackLink();
     elements.subjectButtons.forEach((button) => {
       button.classList.toggle("active", button.dataset.subject === state.subject);
     });
+    if (!state.quizzes[state.subject].questions.length) {
+      elements.questionCard.classList.add("hidden");
+      elements.loadingError.textContent = "No questions have been added to this set yet.";
+      elements.loadingError.classList.remove("hidden");
+      return;
+    }
+    state.currentIndex = Math.max(
+      0,
+      Math.min(
+        state.indices[state.subject] || 0,
+        state.quizzes[state.subject].questions.length - 1
+      )
+    );
     render();
   } catch (error) {
     console.error("Quiz loading failed:", error);
@@ -114,23 +155,66 @@ function normalizeQuiz(subject, rawData) {
     pastpapers: "Past Papers MCQs",
     motorway: "Motorway MCQs",
     computer: "Computer Science MCQs",
+    mixmcqs: "Mix MCQs",
+    "asf-01": "ASF Prep — Set 01",
+    "asf-02": "ASF Prep — Set 02",
+    "asf-03": "ASF Prep — Set 03",
+    "asf-04": "ASF Prep — Set 04",
+    "asf-05": "ASF Prep — Set 05",
+    "asf-06": "ASF Prep — Set 06",
+    "asf-07": "ASF Prep — Set 07",
+    "asf-08": "ASF Prep — Set 08",
+    "asf-09": "ASF Prep — Set 09",
   };
   const topics = {
     geography: "Geography of Pakistan",
     pastpapers: "Past Papers",
     motorway: "Motorway",
     computer: "Computer Science",
+    mixmcqs: "Mix MCQs",
+    "asf-01": "ASF Prep · Set 01",
+    "asf-02": "ASF Prep · Set 02",
+    "asf-03": "ASF Prep · Set 03",
+    "asf-04": "ASF Prep · Set 04",
+    "asf-05": "ASF Prep · Set 05",
+    "asf-06": "ASF Prep · Set 06",
+    "asf-07": "ASF Prep · Set 07",
+    "asf-08": "ASF Prep · Set 08",
+    "asf-09": "ASF Prep · Set 09",
   };
+  const items = Array.isArray(rawData) ? rawData : [];
   return {
     title: titles[subject] || "Academic MCQs",
     topics: [topics[subject] || "Academic"],
-    questions: rawData.map((question, index) => ({
-      id: index + 1,
-      question: question.Question,
-      options: question.options,
-      correct: question.correct,
-      explanation: question.explanation,
-    })),
+    questions: items.map((question, index) => {
+      let options = question.options;
+      let correct = question.correct;
+
+      if (!options) {
+        const letters = ["A", "B", "C", "D"];
+        options = {};
+        letters.forEach((letter, optionIndex) => {
+          const value = question[`option${optionIndex + 1}`];
+          if (value !== undefined) options[letter] = value;
+        });
+        const matchedEntry =
+          Object.entries(options).find(([, text]) => text === correct) ||
+          Object.entries(options).find(
+            ([, text]) => String(text).trim() === String(correct).trim()
+          );
+        if (matchedEntry) {
+          correct = matchedEntry[0];
+        }
+      }
+
+      return {
+        id: index + 1,
+        question: question.Question ?? question.question,
+        options,
+        correct,
+        explanation: question.explanation,
+      };
+    }),
   };
 }
 
@@ -190,11 +274,20 @@ function render() {
     elements.options.append(option);
   });
 
-  elements.feedback.innerHTML = selectedAnswer
-    ? selectedAnswer === question.correct
-      ? `<strong>Correct!</strong> ${question.explanation || ""}`
-      : `<strong>Not quite.</strong> The correct answer is ${question.correct}. ${question.explanation || ""}`
-    : "";
+  elements.feedback.replaceChildren();
+  if (selectedAnswer) {
+    const lead = document.createElement("strong");
+    if (selectedAnswer === question.correct) {
+      lead.textContent = "Correct!";
+      elements.feedback.append(lead, document.createTextNode(` ${question.explanation || ""}`));
+    } else {
+      lead.textContent = "Not quite.";
+      elements.feedback.append(
+        lead,
+        document.createTextNode(` The correct answer is ${question.correct}. ${question.explanation || ""}`)
+      );
+    }
+  }
   elements.previousButton.disabled = state.currentIndex === 0;
   elements.nextButton.disabled = !selectedAnswer;
   elements.nextButton.textContent =
@@ -288,15 +381,26 @@ function resetQuiz() {
 
 function switchSubject(subject) {
   state.subject = subject;
-  state.currentIndex = Math.min(
-    state.indices[subject] || 0,
-    state.quizzes[subject].questions.length - 1
-  );
+  updateBackLink();
   elements.subjectButtons.forEach((button) => {
     button.classList.toggle("active", button.dataset.subject === subject);
   });
   elements.completeCard.classList.add("hidden");
+  if (!state.quizzes[subject].questions.length) {
+    elements.questionCard.classList.add("hidden");
+    elements.loadingError.textContent = "No questions have been added to this set yet.";
+    elements.loadingError.classList.remove("hidden");
+    return;
+  }
+  elements.loadingError.classList.add("hidden");
   elements.questionCard.classList.remove("hidden");
+  state.currentIndex = Math.max(
+    0,
+    Math.min(
+      state.indices[subject] || 0,
+      state.quizzes[subject].questions.length - 1
+    )
+  );
   render();
 }
 

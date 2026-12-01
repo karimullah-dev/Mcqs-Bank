@@ -1,0 +1,2135 @@
+[
+  {
+    "Question": "How many Pillars of Islam are there?",
+    "option1": "5",
+    "option2": "7",
+    "option3": "6",
+    "option4": "4",
+    "correct": "5",
+    "explanation": "Islam is built upon five fundamental pillars: Shahada (faith), Salah (prayer), Zakat (charity), Sawm (fasting), and Hajj (pilgrimage)."
+  },
+  {
+    "Question": "Which is the first Pillar of Islam?",
+    "option1": "Zakat (Obligatory Charity)",
+    "option2": "Salah (Obligatory Prayer)",
+    "option3": "Sawm (Fasting in Ramadan)",
+    "option4": "Shahada (Declaration of Faith)",
+    "correct": "Shahada (Declaration of Faith)",
+    "explanation": "Shahada, the declaration that there is no deity worthy of worship except Allah and Muhammad (PBUH) is His messenger, is the foundational first pillar of Islam."
+  },
+  {
+    "Question": "Which is the second Pillar of Islam?",
+    "option1": "Zakat (Charity)",
+    "option2": "Shahada (Faith)",
+    "option3": "Sawm (Fasting)",
+    "option4": "Salah (Prayer)",
+    "correct": "Salah (Prayer)",
+    "explanation": "Salah (five daily obligatory prayers) is the second pillar of Islam, established immediately after accepting the Shahada."
+  },
+  {
+    "Question": "Which is the third Pillar of Islam?",
+    "option1": "Zakat (Charity)",
+    "option2": "Salah (Prayer)",
+    "option3": "Sawm (Fasting)",
+    "option4": "Hajj (Pilgrimage)",
+    "correct": "Zakat (Charity)",
+    "explanation": "Zakat is the third pillar of Islam, requiring eligible Muslims possessing wealth above the nisab threshold to donate a fixed portion annually."
+  },
+  {
+    "Question": "Which is the fourth Pillar of Islam?",
+    "option1": "Sawm (Fasting in Ramadan)",
+    "option2": "Salah (Daily Prayer)",
+    "option3": "Hajj (Annual Pilgrimage)",
+    "option4": "Zakat (Obligatory Charity)",
+    "correct": "Sawm (Fasting in Ramadan)",
+    "explanation": "Sawm, fasting from dawn to sunset throughout the ninth Islamic month of Ramadan, is the fourth pillar of Islam."
+  },
+  {
+    "Question": "Which is the fifth Pillar of Islam?",
+    "option1": "Umrah (Minor Pilgrimage)",
+    "option2": "Hajj (Pilgrimage to Makkah)",
+    "option3": "Zakat (Annual Charity)",
+    "option4": "Sawm (Fasting in Ramadan)",
+    "correct": "Hajj (Pilgrimage to Makkah)",
+    "explanation": "Hajj, the annual pilgrimage to Makkah performed during Zil-Hajj, is the fifth pillar of Islam for those who are physically and financially able."
+  },
+  {
+    "Question": "How many times is obligatory daily prayer (Salah) offered?",
+    "option1": "3 times",
+    "option2": "5 times",
+    "option3": "6 times",
+    "option4": "4 times",
+    "correct": "5 times",
+    "explanation": "Five daily prayers are obligatory on Muslims: Fajr, Zuhr, Asr, Maghrib, and Isha, prescribed during the night of Miraj."
+  },
+  {
+    "Question": "Zakat is obligatory on how much gold (Nisab)?",
+    "option1": "8.5 tola (99.14 grams)",
+    "option2": "6.5 tola (75.81 grams)",
+    "option3": "7.5 tola (87.48 grams)",
+    "option4": "10.5 tola (122.47 grams)",
+    "correct": "7.5 tola (87.48 grams)",
+    "explanation": "The nisab threshold for gold is 7.5 tola (approximately 87.48 grams), whereas the nisab for silver is 52.5 tola (612.36 grams)."
+  },
+  {
+    "Question": "What is the standard rate of Zakat on savings and gold?",
+    "option1": "2.0%",
+    "option2": "2.5%",
+    "option3": "10.0%",
+    "option4": "5.0%",
+    "correct": "2.5%",
+    "explanation": "The standard rate of Zakat on eligible wealth held for one lunar year (Hawl) is 2.5% (1/40th of total zakatable assets)."
+  },
+  {
+    "Question": "How many times is Hajj obligatory in a Muslim's lifetime?",
+    "option1": "Once every decade (if able)",
+    "option2": "Every five years (if able)",
+    "option3": "Twice (if financially and physically able)",
+    "option4": "Once (if financially and physically able)",
+    "correct": "Once (if financially and physically able)",
+    "explanation": "Hajj is obligatory only once in a lifetime for an adult Muslim who possesses the physical health and financial means to undertake the journey."
+  },
+  {
+    "Question": "How many Surahs are in the Holy Quran?",
+    "option1": "112",
+    "option2": "113",
+    "option3": "114",
+    "option4": "116",
+    "correct": "114",
+    "explanation": "The Holy Quran consists of 114 Surahs (chapters), starting with Surah Al-Fatiha and ending with Surah An-Nas."
+  },
+  {
+    "Question": "How many Paras (Juz) are in the Holy Quran?",
+    "option1": "30",
+    "option2": "28",
+    "option3": "40",
+    "option4": "32",
+    "correct": "30",
+    "explanation": "The Holy Quran is divided into 30 equal sections called Paras (or Juz) to facilitate recitation over the 30 days of Ramadan."
+  },
+  {
+    "Question": "Which is the longest Surah of the Holy Quran?",
+    "option1": "Surah Aal-e-Imran",
+    "option2": "Surah Al-A'raf",
+    "option3": "Surah Al-Baqarah",
+    "option4": "Surah An-Nisa",
+    "correct": "Surah Al-Baqarah",
+    "explanation": "Surah Al-Baqarah (Chapter 2) is the longest Surah of the Holy Quran, containing 286 verses (Ayat)."
+  },
+  {
+    "Question": "Which is the shortest Surah of the Holy Quran?",
+    "option1": "Surah Al-Ikhlas",
+    "option2": "Surah Al-Kawthar",
+    "option3": "Surah Al-Asr",
+    "option4": "Surah An-Nasr",
+    "correct": "Surah Al-Kawthar",
+    "explanation": "Surah Al-Kawthar (Chapter 108) is the shortest Surah of the Holy Quran, consisting of only 3 brief verses."
+  },
+  {
+    "Question": "Which is the first Surah of the Holy Quran?",
+    "option1": "Surah Al-Alaq",
+    "option2": "Surah Al-Baqarah",
+    "option3": "Surah Al-Fatiha",
+    "option4": "Surah Al-Muzzammil",
+    "correct": "Surah Al-Fatiha",
+    "explanation": "Surah Al-Fatiha ('The Opening') is the first Surah in the compiled order of the Holy Quran, though Surah Al-Alaq was the first revealed."
+  },
+  {
+    "Question": "Which is the last Surah of the Holy Quran?",
+    "option1": "Surah Al-Masad",
+    "option2": "Surah An-Nas",
+    "option3": "Surah Al-Falaq",
+    "option4": "Surah Al-Ikhlas",
+    "correct": "Surah An-Nas",
+    "explanation": "Surah An-Nas (Chapter 114) is the last Surah in the Holy Quran, seeking Allah's refuge from whisperings of evil."
+  },
+  {
+    "Question": "How many numbered verses (Ayat) are in the standard Holy Quran?",
+    "option1": "6,236",
+    "option2": "6,112",
+    "option3": "6,348",
+    "option4": "6,418",
+    "correct": "6,236",
+    "explanation": "Corrected from the commonly repeated approximation of 6,666: the standard Mushaf (Kufic count / Hafs 'an Asim) contains exactly 6,236 numbered verses (6,348 if the 112 unnumbered Bismillahs are counted separately)."
+  },
+  {
+    "Question": "In which cave was the first revelation of the Holy Quran received?",
+    "option1": "Cave Ashab-e-Kahf",
+    "option2": "Cave Hira",
+    "option3": "Cave Thawr",
+    "option4": "Cave Uhud",
+    "correct": "Cave Hira",
+    "explanation": "Prophet Muhammad (PBUH) received the first five verses of Surah Al-Alaq from Angel Jibrael (A.S) in Cave Hira on Mount Jabal-un-Noor near Makkah."
+  },
+  {
+    "Question": "In which Islamic month was the Holy Quran first revealed?",
+    "option1": "Sha'ban",
+    "option2": "Rajab",
+    "option3": "Ramadan",
+    "option4": "Rabi-ul-Awwal",
+    "correct": "Ramadan",
+    "explanation": "The Holy Quran was first revealed on Laylatul Qadr during the blessed month of Ramadan, as stated in Surah Al-Baqarah (2:185)."
+  },
+  {
+    "Question": "How many Rukus (sections) are in the Holy Quran?",
+    "option1": "566",
+    "option2": "574",
+    "option3": "558",
+    "option4": "540",
+    "correct": "558",
+    "explanation": "According to the widely used South Asian (Indo-Pak) Mushaf division tested in competitive exams, the Holy Quran contains 558 Rukus."
+  },
+  {
+    "Question": "Prophet Muhammad (PBUH) was born in which year?",
+    "option1": "571 AD",
+    "option2": "575 AD",
+    "option3": "569 AD",
+    "option4": "573 AD",
+    "correct": "571 AD",
+    "explanation": "Prophet Muhammad (PBUH) was born in 571 AD (some historians place it in 570 AD), known in Arab history as Aam-ul-Feel (the Year of the Elephant)."
+  },
+  {
+    "Question": "Where was Prophet Muhammad (PBUH) born?",
+    "option1": "Taif",
+    "option2": "Makkah",
+    "option3": "Madinah",
+    "option4": "Jeddah",
+    "correct": "Makkah",
+    "explanation": "Prophet Muhammad (PBUH) was born in Makkah on 12 Rabi-ul-Awwal (or 9 Rabi-ul-Awwal according to some biographers) in the Hashimite clan of Quraish."
+  },
+  {
+    "Question": "What was the name of Prophet Muhammad's (PBUH) father?",
+    "option1": "Hazrat Abu Talib",
+    "option2": "Hazrat Abdullah",
+    "option3": "Hazrat Abdul Muttalib",
+    "option4": "Hazrat Abbas",
+    "correct": "Hazrat Abdullah",
+    "explanation": "Hazrat Abdullah ibn Abdul Muttalib was the father of Prophet Muhammad (PBUH); he passed away in Madinah before the Prophet's birth."
+  },
+  {
+    "Question": "What was the name of Prophet Muhammad's (PBUH) mother?",
+    "option1": "Hazrat Amina",
+    "option2": "Hazrat Fatima bint Asad",
+    "option3": "Hazrat Khadija",
+    "option4": "Hazrat Halima Saadia",
+    "correct": "Hazrat Amina",
+    "explanation": "Hazrat Amina bint Wahb was the mother of Prophet Muhammad (PBUH); she passed away at Abwa when the Prophet was six years old."
+  },
+  {
+    "Question": "What was the name of Prophet Muhammad's (PBUH) grandfather?",
+    "option1": "Hazrat Abd Manaf",
+    "option2": "Hazrat Abu Talib",
+    "option3": "Hazrat Abdul Muttalib",
+    "option4": "Hazrat Hashim",
+    "correct": "Hazrat Abdul Muttalib",
+    "explanation": "Hazrat Abdul Muttalib was the grandfather of Prophet Muhammad (PBUH) and custodian of the Kaaba; he cared for the Prophet until his own death when the Prophet was eight."
+  },
+  {
+    "Question": "At what age did Prophet Muhammad (PBUH) receive the first revelation?",
+    "option1": "40 years",
+    "option2": "35 years",
+    "option3": "38 years",
+    "option4": "42 years",
+    "correct": "40 years",
+    "explanation": "Prophet Muhammad (PBUH) received his first revelation in 610 AD at the age of 40 while meditating in Cave Hira."
+  },
+  {
+    "Question": "In which year did Prophet Muhammad (PBUH) migrate (Hijrah) to Madinah?",
+    "option1": "624 AD",
+    "option2": "620 AD",
+    "option3": "625 AD",
+    "option4": "622 AD",
+    "correct": "622 AD",
+    "explanation": "The Hijrah (migration) from Makkah to Madinah took place in 622 AD, marking the starting point of the Islamic (Hijri) calendar."
+  },
+  {
+    "Question": "In which year did Prophet Muhammad (PBUH) pass away?",
+    "option1": "630 AD",
+    "option2": "634 AD",
+    "option3": "632 AD",
+    "option4": "631 AD",
+    "correct": "632 AD",
+    "explanation": "Prophet Muhammad (PBUH) passed away in Madinah in June 632 AD (12 Rabi-ul-Awwal, 11 AH)."
+  },
+  {
+    "Question": "What was the age of Prophet Muhammad (PBUH) at the time of his passing?",
+    "option1": "61 years",
+    "option2": "65 years",
+    "option3": "63 years",
+    "option4": "64 years",
+    "correct": "63 years",
+    "explanation": "Prophet Muhammad (PBUH) lived for 63 lunar years—40 years before prophethood, 13 years preaching in Makkah, and 10 years in Madinah."
+  },
+  {
+    "Question": "What does Prophet Muhammad's (PBUH) title 'Al-Amin' mean?",
+    "option1": "The Trustworthy",
+    "option2": "The Merciful",
+    "option3": "The Truthful",
+    "option4": "The Courageous",
+    "correct": "The Trustworthy",
+    "explanation": "Before prophethood, the people of Makkah honored Prophet Muhammad (PBUH) with the titles 'As-Sadiq' (The Truthful) and 'Al-Amin' (The Trustworthy)."
+  },
+  {
+    "Question": "Which was the first major battle of Islam?",
+    "option1": "Battle of Badr",
+    "option2": "Battle of Hunain",
+    "option3": "Battle of Khandaq",
+    "option4": "Battle of Uhud",
+    "correct": "Battle of Badr",
+    "explanation": "The Battle of Badr, fought on 17 Ramadan 2 AH (624 AD), was the first decisive military encounter between Muslims and the Quraish of Makkah."
+  },
+  {
+    "Question": "In which year was the Battle of Uhud fought?",
+    "option1": "626 AD",
+    "option2": "624 AD",
+    "option3": "627 AD",
+    "option4": "625 AD",
+    "correct": "625 AD",
+    "explanation": "The Battle of Uhud took place in Shawwal 3 AH (625 AD) near Mount Uhud outside Madinah, one year after the Battle of Badr."
+  },
+  {
+    "Question": "In which year was the Battle of Khandaq (Trench) fought?",
+    "option1": "625 AD",
+    "option2": "627 AD",
+    "option3": "628 AD",
+    "option4": "626 AD",
+    "correct": "627 AD",
+    "explanation": "The Battle of Khandaq (also called Ghazwa-e-Ahzab) was fought in 5 AH (627 AD), when allied tribes laid siege to Madinah."
+  },
+  {
+    "Question": "Who suggested digging the trench in the Battle of Khandaq?",
+    "option1": "Hazrat Salman Farsi (R.A)",
+    "option2": "Hazrat Khalid bin Walid (R.A)",
+    "option3": "Hazrat Saad bin Abi Waqqas (R.A)",
+    "option4": "Hazrat Amr bin Al-As (R.A)",
+    "correct": "Hazrat Salman Farsi (R.A)",
+    "explanation": "Hazrat Salman Farsi (R.A) proposed the Persian defensive strategy of digging a trench around the northern flank of Madinah, which Prophet Muhammad (PBUH) and the Muslims collectively dug."
+  },
+  {
+    "Question": "In which year did the Conquest of Makkah (Fatah Makkah) take place?",
+    "option1": "631 AD (9 AH)",
+    "option2": "628 AD (6 AH)",
+    "option3": "630 AD (8 AH)",
+    "option4": "629 AD (7 AH)",
+    "correct": "630 AD (8 AH)",
+    "explanation": "The peaceful Conquest of Makkah took place in Ramadan 8 AH (January 630 AD), when Muslims entered Makkah with an army of 10,000."
+  },
+  {
+    "Question": "Against whom did the Muslims fight in the Battle of Badr?",
+    "option1": "Byzantine Empire",
+    "option2": "Quraish of Makkah",
+    "option3": "Tribes of Hawazin",
+    "option4": "Jews of Khaybar",
+    "correct": "Quraish of Makkah",
+    "explanation": "In the Battle of Badr (624 AD), the Muslims of Madinah fought against the pagan Quraish army of Makkah led by Abu Jahl."
+  },
+  {
+    "Question": "How many Muslims fought in the Battle of Badr?",
+    "option1": "300",
+    "option2": "325",
+    "option3": "313",
+    "option4": "350",
+    "correct": "313",
+    "explanation": "Approximately 313 Muslim fighters (82 Muhajirun and 231 Ansar) participated in the Battle of Badr and achieved a decisive victory."
+  },
+  {
+    "Question": "Approximately how many enemy soldiers fought in the Battle of Badr?",
+    "option1": "1,500",
+    "option2": "700",
+    "option3": "1,000",
+    "option4": "3,000",
+    "correct": "1,000",
+    "explanation": "The Quraish army at the Battle of Badr numbered approximately 950 to 1,000 heavily armed soldiers, outnumbering the Muslims by more than three to one."
+  },
+  {
+    "Question": "What is the last Hajj of Prophet Muhammad (PBUH) called?",
+    "option1": "Umratul Qaza",
+    "option2": "Hajj-e-Tamattu",
+    "option3": "Hajj-e-Akbar",
+    "option4": "Hajjatul Wida",
+    "correct": "Hajjatul Wida",
+    "explanation": "The farewell pilgrimage performed by Prophet Muhammad (PBUH) in 10 AH is known as Hajjatul Wida, during which he delivered his famous Farewell Sermon."
+  },
+  {
+    "Question": "In which year did Hajjatul Wida take place?",
+    "option1": "631 AD (9 AH)",
+    "option2": "630 AD (8 AH)",
+    "option3": "633 AD (11 AH)",
+    "option4": "632 AD (10 AH)",
+    "correct": "632 AD (10 AH)",
+    "explanation": "Hajjatul Wida took place in Zil-Hajj 10 AH (March 632 AD), about three months before the passing of Prophet Muhammad (PBUH)."
+  },
+  {
+    "Question": "Who was the first Caliph of Islam?",
+    "option1": "Hazrat Umar Farooq (R.A)",
+    "option2": "Hazrat Ali Murtaza (R.A)",
+    "option3": "Hazrat Abu Bakr Siddiq (R.A)",
+    "option4": "Hazrat Uthman Ghani (R.A)",
+    "correct": "Hazrat Abu Bakr Siddiq (R.A)",
+    "explanation": "Hazrat Abu Bakr Siddiq (R.A) became the first Rightly Guided Caliph (Khalifa-e-Rashid) in 632 AD following the passing of Prophet Muhammad (PBUH)."
+  },
+  {
+    "Question": "Who was the second Caliph of Islam?",
+    "option1": "Hazrat Ali Murtaza (R.A)",
+    "option2": "Hazrat Abu Bakr Siddiq (R.A)",
+    "option3": "Hazrat Umar Farooq (R.A)",
+    "option4": "Hazrat Uthman Ghani (R.A)",
+    "correct": "Hazrat Umar Farooq (R.A)",
+    "explanation": "Hazrat Umar ibn Al-Khattab (R.A) served as the second Caliph of Islam from 634 AD to 644 AD, renowned for administrative reforms and justice."
+  },
+  {
+    "Question": "Who was the third Caliph of Islam?",
+    "option1": "Hazrat Uthman Ghani (R.A)",
+    "option2": "Hazrat Talha bin Ubaidullah (R.A)",
+    "option3": "Hazrat Umar Farooq (R.A)",
+    "option4": "Hazrat Ali Murtaza (R.A)",
+    "correct": "Hazrat Uthman Ghani (R.A)",
+    "explanation": "Hazrat Uthman ibn Affan (R.A), titled Zul-Noorain, served as the third Caliph of Islam from 644 AD to 656 AD."
+  },
+  {
+    "Question": "Who was the fourth Caliph of Islam?",
+    "option1": "Hazrat Zubair bin Awwam (R.A)",
+    "option2": "Hazrat Hasan (R.A)",
+    "option3": "Hazrat Ali (R.A)",
+    "option4": "Hazrat Uthman Ghani (R.A)",
+    "correct": "Hazrat Ali (R.A)",
+    "explanation": "Hazrat Ali ibn Abi Talib (R.A) served as the fourth Rightly Guided Caliph from 656 AD until his martyrdom in 661 AD."
+  },
+  {
+    "Question": "How long did Hazrat Abu Bakr's (R.A) caliphate last?",
+    "option1": "About 2 years (632–634 AD)",
+    "option2": "About 4 years (632–636 AD)",
+    "option3": "About 5 years (632–637 AD)",
+    "option4": "About 1 year (632–633 AD)",
+    "correct": "About 2 years (632–634 AD)",
+    "explanation": "Hazrat Abu Bakr Siddiq (R.A) ruled for approximately 2 years and 3 months (632–634 AD), consolidating Arabia and compiling the Quran."
+  },
+  {
+    "Question": "How long did Hazrat Umar's (R.A) caliphate last?",
+    "option1": "About 6 years (634–640 AD)",
+    "option2": "About 12 years (634–646 AD)",
+    "option3": "About 8 years (634–642 AD)",
+    "option4": "About 10 years (634–644 AD)",
+    "correct": "About 10 years (634–644 AD)",
+    "explanation": "Hazrat Umar Farooq (R.A) served as Caliph for about 10 years and 6 months (634–644 AD), during which the Islamic state expanded across Persia, Syria, and Egypt."
+  },
+  {
+    "Question": "During whose caliphate was the Holy Quran first compiled in book form?",
+    "option1": "Hazrat Umar (R.A)",
+    "option2": "Hazrat Abu Bakr (R.A)",
+    "option3": "Hazrat Uthman (R.A)",
+    "option4": "Hazrat Ali (R.A)",
+    "correct": "Hazrat Abu Bakr (R.A)",
+    "explanation": "Following the martyrdom of many Huffaz in the Battle of Yamama, Hazrat Abu Bakr (R.A), on Hazrat Umar's suggestion, commissioned Hazrat Zaid bin Thabit (R.A) to compile the Quran into a single book."
+  },
+  {
+    "Question": "During whose caliphate were standardized copies of the Holy Quran prepared and distributed?",
+    "option1": "Hazrat Uthman (R.A)",
+    "option2": "Hazrat Ali (R.A)",
+    "option3": "Hazrat Abu Bakr (R.A)",
+    "option4": "Hazrat Umar (R.A)",
+    "correct": "Hazrat Uthman (R.A)",
+    "explanation": "Hazrat Uthman (R.A), known as Jami-ul-Quran, prepared standardized copies in the Quraishi dialect and sent them to major Islamic provinces to prevent dialectical disputes."
+  },
+  {
+    "Question": "Who formally introduced the Islamic (Hijri) calendar?",
+    "option1": "Hazrat Abu Bakr (R.A)",
+    "option2": "Hazrat Uthman (R.A)",
+    "option3": "Hazrat Umar (R.A)",
+    "option4": "Hazrat Ali (R.A)",
+    "correct": "Hazrat Umar (R.A)",
+    "explanation": "Hazrat Umar Farooq (R.A) officially instituted the Hijri calendar in 17 AH (638 AD), setting the year of the Prophet's migration (622 AD) as Year 1 AH."
+  },
+  {
+    "Question": "Where was the first Islamic state established?",
+    "option1": "Taif",
+    "option2": "Makkah",
+    "option3": "Madinah",
+    "option4": "Kufa",
+    "correct": "Madinah",
+    "explanation": "Prophet Muhammad (PBUH) established the first Islamic state in Madinah after the Hijrah in 622 AD and drafted the Charter of Madinah (Mithaq-e-Madinah)."
+  },
+  {
+    "Question": "How many Prophets are mentioned by name in the Holy Quran?",
+    "option1": "26",
+    "option2": "25",
+    "option3": "28",
+    "option4": "24",
+    "correct": "25",
+    "explanation": "A total of 25 Prophets are explicitly mentioned by name in the Holy Quran, beginning with Hazrat Adam (A.S) and concluding with Hazrat Muhammad (PBUH)."
+  },
+  {
+    "Question": "Who was the first Prophet of Allah?",
+    "option1": "Hazrat Idris (A.S)",
+    "option2": "Hazrat Adam (A.S)",
+    "option3": "Hazrat Nuh (A.S)",
+    "option4": "Hazrat Sheeth (A.S)",
+    "correct": "Hazrat Adam (A.S)",
+    "explanation": "Hazrat Adam (A.S) was the first human being and the first Prophet of Allah, also titled Safiullah."
+  },
+  {
+    "Question": "Who is the last Prophet of Allah?",
+    "option1": "Hazrat Isa (A.S)",
+    "option2": "Hazrat Musa (A.S)",
+    "option3": "Hazrat Ibrahim (A.S)",
+    "option4": "Hazrat Muhammad (PBUH)",
+    "correct": "Hazrat Muhammad (PBUH)",
+    "explanation": "Hazrat Muhammad (PBUH) is Khatam-un-Nabiyyin (the Seal of the Prophets), after whom no prophet will ever come (Surah Al-Ahzab 33:40)."
+  },
+  {
+    "Question": "Which Prophet is known by the title 'Khalilullah' (Friend of Allah)?",
+    "option1": "Hazrat Nuh (A.S)",
+    "option2": "Hazrat Musa (A.S)",
+    "option3": "Hazrat Ismail (A.S)",
+    "option4": "Hazrat Ibrahim (A.S)",
+    "correct": "Hazrat Ibrahim (A.S)",
+    "explanation": "Hazrat Ibrahim (A.S) is honored with the title Khalilullah (Friend of Allah), as mentioned in Surah An-Nisa (4:125)."
+  },
+  {
+    "Question": "Which Prophet is known by the title 'Kalimullah' (One who spoke to Allah)?",
+    "option1": "Hazrat Musa (A.S)",
+    "option2": "Hazrat Dawood (A.S)",
+    "option3": "Hazrat Ibrahim (A.S)",
+    "option4": "Hazrat Haroon (A.S)",
+    "correct": "Hazrat Musa (A.S)",
+    "explanation": "Hazrat Musa (A.S) is known as Kalimullah because Allah spoke directly to him on Mount Tur (Sinai)."
+  },
+  {
+    "Question": "Which Prophet is known by the title 'Roohullah'?",
+    "option1": "Hazrat Isa (A.S)",
+    "option2": "Hazrat Yahya (A.S)",
+    "option3": "Hazrat Idris (A.S)",
+    "option4": "Hazrat Zakariya (A.S)",
+    "correct": "Hazrat Isa (A.S)",
+    "explanation": "Hazrat Isa (A.S) is titled Roohullah ('Spirit from Allah') due to his miraculous birth without a biological father."
+  },
+  {
+    "Question": "How many angels are explicitly mentioned by proper name in the Holy Quran?",
+    "option1": "2 (Jibrael and Mikaeel only)",
+    "option2": "4 (Jibrael, Mikaeel, Israfeel, Izraeel)",
+    "option3": "5 (Jibrael, Mikaeel, Malik, Harut, Marut)",
+    "option4": "3 (Jibrael, Mikaeel, Malik)",
+    "correct": "5 (Jibrael, Mikaeel, Malik, Harut, Marut)",
+    "explanation": "Corrected from the PDF's conflicting '2 / 4' note: five angels are explicitly named in the Quran—Jibrael, Mikaeel, Malik (keeper of Hell), Harut, and Marut. Israfeel and Izraeel are known from Hadith (the Quran refers to Izraeel by title as Malak-ul-Mawt, 32:11)."
+  },
+  {
+    "Question": "Which angel brought divine revelations (Wahi) to the Prophets?",
+    "option1": "Hazrat Israfeel (A.S)",
+    "option2": "Hazrat Mikaeel (A.S)",
+    "option3": "Hazrat Izraeel (A.S)",
+    "option4": "Hazrat Jibrael (A.S)",
+    "correct": "Hazrat Jibrael (A.S)",
+    "explanation": "Hazrat Jibrael (A.S), also called Ruh-ul-Amin and Ruh-ul-Qudus, was entrusted with delivering Allah's revelations to the Prophets."
+  },
+  {
+    "Question": "Which angel is responsible for rain and distribution of sustenance?",
+    "option1": "Hazrat Jibrael (A.S)",
+    "option2": "Hazrat Mikaeel (A.S)",
+    "option3": "Hazrat Israfeel (A.S)",
+    "option4": "Hazrat Rizwan (A.S)",
+    "correct": "Hazrat Mikaeel (A.S)",
+    "explanation": "Hazrat Mikaeel (A.S) is appointed by Allah to oversee rainfall, wind, and the provision of sustenance to living creatures."
+  },
+  {
+    "Question": "Which angel is appointed as the Angel of Death (Malak-ul-Mawt)?",
+    "option1": "Hazrat Malik (A.S)",
+    "option2": "Hazrat Izraeel (A.S)",
+    "option3": "Hazrat Mikaeel (A.S)",
+    "option4": "Hazrat Israfeel (A.S)",
+    "correct": "Hazrat Izraeel (A.S)",
+    "explanation": "Hazrat Izraeel (A.S) is known in Islamic tradition as Malak-ul-Mawt, responsible for taking souls at the appointed time of death."
+  },
+  {
+    "Question": "What does the Islamic term 'Hijra' refer to?",
+    "option1": "Night journey of the Prophet (PBUH) from Makkah to Jerusalem",
+    "option2": "Farewell pilgrimage of the Prophet (PBUH) to Makkah",
+    "option3": "Peace treaty signed between Muslims and Quraish",
+    "option4": "Migration of the Prophet (PBUH) from Makkah to Madinah",
+    "correct": "Migration of the Prophet (PBUH) from Makkah to Madinah",
+    "explanation": "Hijra refers to the historic migration of Prophet Muhammad (PBUH) and his followers from Makkah to Madinah in 622 AD to escape persecution."
+  },
+  {
+    "Question": "What does the Arabic word 'Jihad' literally mean?",
+    "option1": "Holy war or armed combat",
+    "option2": "Religious migration",
+    "option3": "Struggle or utmost effort",
+    "option4": "Legal consensus",
+    "correct": "Struggle or utmost effort",
+    "explanation": "Literally, Jihad means striving, struggling, or exerting utmost effort in the path of Allah, encompassing spiritual self-improvement as well as defense of faith."
+  },
+  {
+    "Question": "What does 'Ijma' mean in Islamic jurisprudence?",
+    "option1": "Consensus of Islamic scholars",
+    "option2": "Analogical reasoning in Islamic law",
+    "option3": "Independent legal interpretation",
+    "option4": "Public interest in legislation",
+    "correct": "Consensus of Islamic scholars",
+    "explanation": "Ijma is the third primary source of Islamic law (after the Quran and Sunnah), representing the unanimous agreement of qualified jurists on a legal issue."
+  },
+  {
+    "Question": "What does 'Qiyas' mean in Islamic jurisprudence?",
+    "option1": "Consensus of Islamic scholars",
+    "option2": "Recorded sayings of companions",
+    "option3": "Customary practice of a community",
+    "option4": "Analogical reasoning in Islamic law",
+    "correct": "Analogical reasoning in Islamic law",
+    "explanation": "Qiyas is the fourth primary source of Sunni Islamic jurisprudence, deriving legal rulings for new situations by analogy with established Quranic or Sunnah rulings."
+  },
+  {
+    "Question": "What does 'Sunnah' refer to in Islam?",
+    "option1": "Legal rulings derived solely by jurists",
+    "option2": "Practices, actions, and approvals of Prophet Muhammad (PBUH)",
+    "option3": "Commentary written on Quranic verses",
+    "option4": "Historical biographies of the four Caliphs",
+    "correct": "Practices, actions, and approvals of Prophet Muhammad (PBUH)",
+    "explanation": "Sunnah comprises the practical way of life, actions, habits, and tacit approvals of Prophet Muhammad (PBUH), serving as the second primary source of Islamic law."
+  },
+  {
+    "Question": "What does 'Hadith' refer to in Islam?",
+    "option1": "Exegesis and translation of the Holy Quran",
+    "option2": "Consensus of the companions of the Prophet",
+    "option3": "Collection of rulings by Islamic judges",
+    "option4": "Recorded sayings, actions, and approvals of Prophet Muhammad (PBUH)",
+    "correct": "Recorded sayings, actions, and approvals of Prophet Muhammad (PBUH)",
+    "explanation": "Hadith refers to the narrated and documented reports of the sayings, deeds, and silent approvals of Prophet Muhammad (PBUH), verified through chains of narrators (Isnad)."
+  },
+  {
+    "Question": "What does 'Fiqh' mean?",
+    "option1": "Science of Quranic recitation",
+    "option2": "Islamic theology and creed",
+    "option3": "Islamic mysticism and spirituality",
+    "option4": "Islamic jurisprudence (law)",
+    "correct": "Islamic jurisprudence (law)",
+    "explanation": "Fiqh literally means deep understanding and technically refers to Islamic jurisprudence—the human scholarly extraction of practical legal rulings from the Sharia."
+  },
+  {
+    "Question": "What is 'Wudu'?",
+    "option1": "Dry ablution using clean earth or sand",
+    "option2": "Full-body ritual bath for major impurity",
+    "option3": "Ritual ablution with water before prayer",
+    "option4": "Cleaning oneself after answering the call of nature",
+    "correct": "Ritual ablution with water before prayer",
+    "explanation": "Wudu is the prescribed washing of specific body parts (face, arms, head wiping, and feet) with clean water to achieve ritual purity before Salah."
+  },
+  {
+    "Question": "What is 'Tayammum'?",
+    "option1": "Wiping over leather socks during travel",
+    "option2": "Dry ablution using clean earth or sand",
+    "option3": "Ritual washing of limbs with water",
+    "option4": "Full-body bath required on Fridays",
+    "correct": "Dry ablution using clean earth or sand",
+    "explanation": "Tayammum is the concession of performing dry ablution with clean earth, dust, or stone when water is unavailable or its use is harmful to health."
+  },
+  {
+    "Question": "What is 'Ghusl'?",
+    "option1": "Partial ablution before daily prayers",
+    "option2": "Washing only hands and face before eating",
+    "option3": "Full-body ritual bath",
+    "option4": "Dry purification with clean sand",
+    "correct": "Full-body ritual bath",
+    "explanation": "Ghusl is the complete ritual washing of the entire body (including rinsing the mouth and nose) required to remove major ritual impurity (Janabah)."
+  },
+  {
+    "Question": "Where is Masjid Al-Haram located?",
+    "option1": "Jerusalem",
+    "option2": "Taif",
+    "option3": "Madinah",
+    "option4": "Makkah",
+    "correct": "Makkah",
+    "explanation": "Masjid Al-Haram (the Sacred Mosque), surrounding the Holy Kaaba, is located in Makkah, Saudi Arabia, and is the holiest mosque in Islam."
+  },
+  {
+    "Question": "Where is Masjid Al-Nabawi located?",
+    "option1": "Riyadh",
+    "option2": "Madinah",
+    "option3": "Makkah",
+    "option4": "Jerusalem",
+    "correct": "Madinah",
+    "explanation": "Masjid Al-Nabawi (the Prophet's Mosque) is located in Madinah, Saudi Arabia; it was built by Prophet Muhammad (PBUH) in 622 AD and houses his resting place."
+  },
+  {
+    "Question": "Where is Masjid Al-Aqsa located?",
+    "option1": "Amman (Jordan)",
+    "option2": "Cairo (Egypt)",
+    "option3": "Jerusalem (Palestine)",
+    "option4": "Damascus (Syria)",
+    "correct": "Jerusalem (Palestine)",
+    "explanation": "Masjid Al-Aqsa is located in the Old City of Jerusalem, Palestine; it was the first Qibla of Muslims and the third holiest site in Islam."
+  },
+  {
+    "Question": "What is the Holy Kaaba also called?",
+    "option1": "Bait-ul-Mamur",
+    "option2": "Bait-ul-Hikmah",
+    "option3": "Baitullah (House of Allah)",
+    "option4": "Bait-ul-Maqdis",
+    "correct": "Baitullah (House of Allah)",
+    "explanation": "The Kaaba is famously known as Baitullah ('House of Allah') and Bait-ul-Atiq ('The Ancient House'), situated at the center of Masjid Al-Haram."
+  },
+  {
+    "Question": "What does 'Tawaf' mean?",
+    "option1": "Circumambulating the Kaaba seven times",
+    "option2": "Standing in supplication on the plain of Arafat",
+    "option3": "Walking seven times between Safa and Marwa",
+    "option4": "Throwing pebbles at the Jamarat pillars",
+    "correct": "Circumambulating the Kaaba seven times",
+    "explanation": "Tawaf is the act of walking counter-clockwise around the Holy Kaaba seven times during Hajj, Umrah, or voluntary worship."
+  },
+  {
+    "Question": "Where are the hills of Safa and Marwa located?",
+    "option1": "Mina (near Jamarat)",
+    "option2": "Arafat (near Jabal-e-Rahmah)",
+    "option3": "Madinah (near Masjid Al-Nabawi)",
+    "option4": "Makkah (near the Kaaba)",
+    "correct": "Makkah (near the Kaaba)",
+    "explanation": "Safa and Marwa are two small hills located inside Masjid Al-Haram in Makkah, between which pilgrims perform Sa'i (walking seven times) commemorating Hazrat Hajra (A.S)."
+  },
+  {
+    "Question": "In which Islamic month does Laylatul Qadr (Night of Power) occur?",
+    "option1": "Zil-Hajj",
+    "option2": "Rajab",
+    "option3": "Ramadan",
+    "option4": "Sha'ban",
+    "correct": "Ramadan",
+    "explanation": "Laylatul Qadr falls during the odd nights of the last ten nights of Ramadan and is described in Surah Al-Qadr as better than a thousand months."
+  },
+  {
+    "Question": "On which Islamic date is Eid-ul-Fitr celebrated?",
+    "option1": "1st Shawwal",
+    "option2": "10th Shawwal",
+    "option3": "29th Ramadan",
+    "option4": "1st Zil-Qadah",
+    "correct": "1st Shawwal",
+    "explanation": "Eid-ul-Fitr is celebrated on the 1st of Shawwal, immediately marking the conclusion of the fasting month of Ramadan."
+  },
+  {
+    "Question": "On which Islamic date is Eid-ul-Adha celebrated?",
+    "option1": "9th Zil-Hajj",
+    "option2": "10th Zil-Hajj",
+    "option3": "1st Muharram",
+    "option4": "12th Zil-Hajj",
+    "correct": "10th Zil-Hajj",
+    "explanation": "Eid-ul-Adha (Festival of Sacrifice) is celebrated on the 10th of Zil-Hajj, following the Day of Arafah (9th Zil-Hajj), commemorating Hazrat Ibrahim's (A.S) devotion."
+  },
+  {
+    "Question": "When is Zakat-ul-Fitr (Fitrana) required to be paid?",
+    "option1": "Before the Eid-ul-Fitr prayer",
+    "option2": "Before the Eid-ul-Adha prayer",
+    "option3": "During the first ten days of Ramadan only",
+    "option4": "After the Eid-ul-Fitr prayer",
+    "correct": "Before the Eid-ul-Fitr prayer",
+    "explanation": "Zakat-ul-Fitr must be paid before the Eid-ul-Fitr congregational prayer so that the poor and needy can also participate in the Eid festivities."
+  },
+  {
+    "Question": "Which was the first mosque built in Islam?",
+    "option1": "Masjid Qiblatain",
+    "option2": "Masjid Al-Haram",
+    "option3": "Masjid Quba",
+    "option4": "Masjid Al-Nabawi",
+    "correct": "Masjid Quba",
+    "explanation": "Masjid Quba, located on the outskirts of Madinah, was the first mosque founded by Prophet Muhammad (PBUH) upon arriving in Madinah in 622 AD."
+  },
+  {
+    "Question": "What is the direction of prayer (Qibla) for Muslims?",
+    "option1": "Mount Arafat near Makkah",
+    "option2": "Masjid Al-Aqsa in Jerusalem",
+    "option3": "Masjid Al-Nabawi in Madinah",
+    "option4": "The Kaaba in Makkah",
+    "correct": "The Kaaba in Makkah",
+    "explanation": "Muslims face the Holy Kaaba in Makkah during Salah; the Qibla was changed from Masjid Al-Aqsa to the Kaaba in 2 AH (624 AD)."
+  },
+  {
+    "Question": "Which is the first month of the Islamic (Hijri) calendar?",
+    "option1": "Rabi-ul-Awwal",
+    "option2": "Muharram",
+    "option3": "Safar",
+    "option4": "Ramadan",
+    "correct": "Muharram",
+    "explanation": "Muharram is the first month of the Islamic lunar calendar and one of the four sacred months in Islam."
+  },
+  {
+    "Question": "Ramadan is which number month of the Islamic calendar?",
+    "option1": "7th month",
+    "option2": "10th month",
+    "option3": "9th month",
+    "option4": "8th month",
+    "correct": "9th month",
+    "explanation": "Ramadan is the 9th month of the Hijri calendar, falling between Sha'ban (8th) and Shawwal (10th)."
+  },
+  {
+    "Question": "Zil-Hajj is which number month of the Islamic calendar?",
+    "option1": "9th month",
+    "option2": "12th month",
+    "option3": "11th month",
+    "option4": "10th month",
+    "correct": "12th month",
+    "explanation": "Zil-Hajj is the 12th and final month of the Islamic calendar, during which Hajj and Eid-ul-Adha take place."
+  },
+  {
+    "Question": "How many Surahs of the Holy Quran begin with 'Bismillah'?",
+    "option1": "113",
+    "option2": "114",
+    "option3": "112",
+    "option4": "111",
+    "correct": "113",
+    "explanation": "Out of 114 Surahs, 113 start with Bismillah; Surah At-Taubah (Chapter 9) is the only Surah without Bismillah at its beginning, while Surah An-Naml contains an extra Bismillah within verse 30."
+  },
+  {
+    "Question": "Which Surah of the Holy Quran contains 'Bismillah' twice?",
+    "option1": "Surah An-Naml",
+    "option2": "Surah An-Nahl",
+    "option3": "Surah At-Taubah",
+    "option4": "Surah Al-Baqarah",
+    "correct": "Surah An-Naml",
+    "explanation": "Surah An-Naml (Chapter 27) has Bismillah once at its opening and a second time in verse 30 in the letter of Prophet Sulaiman (A.S) to Queen Bilqis."
+  },
+  {
+    "Question": "Which Surah is called the 'Heart of the Quran' (Qalb-ul-Quran)?",
+    "option1": "Surah Al-Fatiha",
+    "option2": "Surah Ar-Rahman",
+    "option3": "Surah Al-Mulk",
+    "option4": "Surah Yaseen",
+    "correct": "Surah Yaseen",
+    "explanation": "Surah Yaseen (Chapter 36) is famously known as the 'Heart of the Quran' (Qalb-ul-Quran), whereas Surah Ar-Rahman is called the 'Beauty/Bride of the Quran'."
+  },
+  {
+    "Question": "Which Surah is called 'Umm-ul-Quran' (Mother of the Quran)?",
+    "option1": "Surah Al-Baqarah",
+    "option2": "Surah Al-Fatiha",
+    "option3": "Surah Yaseen",
+    "option4": "Surah Al-Ikhlas",
+    "correct": "Surah Al-Fatiha",
+    "explanation": "Surah Al-Fatiha is titled Umm-ul-Quran (Mother of the Quran) and Umm-ul-Kitab because it encapsulates the core themes of the entire Quran."
+  },
+  {
+    "Question": "Which is the longest verse (Ayat) of the Holy Quran?",
+    "option1": "Ayat-ul-Birr (Surah Al-Baqarah, 2:177)",
+    "option2": "Ayat-un-Noor (Surah An-Noor, 24:35)",
+    "option3": "Ayat-ul-Kursi (Surah Al-Baqarah, 2:255)",
+    "option4": "Ayat-ul-Dayn (Surah Al-Baqarah, 2:282)",
+    "correct": "Ayat-ul-Dayn (Surah Al-Baqarah, 2:282)",
+    "explanation": "Corrected from the PDF's mistaken initial entry of Ayat-ul-Kursi: the longest single verse of the Quran is Ayat-ul-Dayn (Surah Al-Baqarah, 2:282), which deals with documenting financial debts; Ayat-ul-Kursi (2:255) is the greatest/most virtuous verse."
+  },
+  {
+    "Question": "In which Surah does Ayat-ul-Kursi appear?",
+    "option1": "Surah Al-Ma'idah",
+    "option2": "Surah An-Nisa",
+    "option3": "Surah Aal-e-Imran",
+    "option4": "Surah Al-Baqarah",
+    "correct": "Surah Al-Baqarah",
+    "explanation": "Ayat-ul-Kursi (Verse of the Throne) is verse 255 of Surah Al-Baqarah, located in the 3rd Para of the Holy Quran."
+  },
+  {
+    "Question": "Approximately how many words are in the Holy Quran?",
+    "option1": "77,439",
+    "option2": "72,850",
+    "option3": "66,439",
+    "option4": "84,210",
+    "correct": "77,439",
+    "explanation": "The Holy Quran contains approximately 77,439 words (commonly cited as 77,000+ words, with slight variations around 77,430–77,800 depending on word-boundary conventions)."
+  },
+  {
+    "Question": "Over how many years was the Holy Quran revealed?",
+    "option1": "18 years",
+    "option2": "25 years",
+    "option3": "23 years",
+    "option4": "20 years",
+    "correct": "23 years",
+    "explanation": "The Holy Quran was revealed gradually over approximately 23 years (specifically 22 years, 5 months, and 14 days), from 610 AD to 632 AD."
+  },
+  {
+    "Question": "How long did the Makkan period of Quranic revelation last?",
+    "option1": "13 years",
+    "option2": "15 years",
+    "option3": "12 years",
+    "option4": "10 years",
+    "correct": "13 years",
+    "explanation": "The Makkan phase of revelation lasted about 13 years (610–622 AD) before the Hijrah, followed by the 10-year Madinan phase (622–632 AD)."
+  },
+  {
+    "Question": "What is the total area of Pakistan (official constitutional figure excluding AJK and GB)?",
+    "option1": "796,095 sq km",
+    "option2": "803,940 sq km",
+    "option3": "782,450 sq km",
+    "option4": "790,512 sq km",
+    "correct": "796,095 sq km",
+    "explanation": "Pakistan's officially cited area in Pakistani textbooks and competitive exams is 796,095 sq km (around 881,913 sq km when Azad Jammu & Kashmir and Gilgit-Baltistan are included)."
+  },
+  {
+    "Question": "Pakistan shares land borders with how many countries?",
+    "option1": "3",
+    "option2": "5",
+    "option3": "4",
+    "option4": "6",
+    "correct": "4",
+    "explanation": "Pakistan shares land borders with four countries: India (east), Afghanistan (west/northwest), Iran (southwest), and China (northeast)."
+  },
+  {
+    "Question": "Which is the longest river of Pakistan?",
+    "option1": "Jhelum River",
+    "option2": "Chenab River",
+    "option3": "Indus River",
+    "option4": "Sutlej River",
+    "correct": "Indus River",
+    "explanation": "The Indus River (Darya-e-Sindh) is the longest river of Pakistan, spanning approximately 3,180 km in total length and flowing from Tibet through Pakistan into the Arabian Sea."
+  },
+  {
+    "Question": "Which is the largest province of Pakistan by area?",
+    "option1": "Balochistan",
+    "option2": "Sindh",
+    "option3": "Khyber Pakhtunkhwa",
+    "option4": "Punjab",
+    "correct": "Balochistan",
+    "explanation": "Balochistan is the largest province by area, covering roughly 347,190 sq km (about 43.6% of Pakistan's total area)."
+  },
+  {
+    "Question": "Which is the largest province of Pakistan by population?",
+    "option1": "Balochistan",
+    "option2": "Sindh",
+    "option3": "Punjab",
+    "option4": "Khyber Pakhtunkhwa",
+    "correct": "Punjab",
+    "explanation": "Punjab is the most populous province of Pakistan, accounting for over 127 million people (more than half of the country's population) as per the 2023 Census."
+  },
+  {
+    "Question": "Which is the smallest province of Pakistan by area?",
+    "option1": "Khyber Pakhtunkhwa (KPK)",
+    "option2": "Sindh",
+    "option3": "Balochistan",
+    "option4": "Punjab",
+    "correct": "Khyber Pakhtunkhwa (KPK)",
+    "explanation": "Even after the 2018 merger of FATA, Khyber Pakhtunkhwa remains the smallest province by area at approximately 101,741 sq km (compared to Sindh's 140,914 sq km)."
+  },
+  {
+    "Question": "Which is the highest mountain peak of Pakistan?",
+    "option1": "K2 (8,611 m)",
+    "option2": "Broad Peak (8,051 m)",
+    "option3": "Gasherbrum I (8,080 m)",
+    "option4": "Nanga Parbat (8,126 m)",
+    "correct": "K2 (8,611 m)",
+    "explanation": "K2 (Mount Godwin-Austen), standing at 8,611 meters (28,251 ft), is the highest peak in Pakistan and the second-highest mountain in the world."
+  },
+  {
+    "Question": "In which mountain range is K2 located?",
+    "option1": "Sulaiman Range",
+    "option2": "Hindu Kush Range",
+    "option3": "Karakoram Range",
+    "option4": "Himalaya Range",
+    "correct": "Karakoram Range",
+    "explanation": "K2 is situated in the Karakoram Range in Gilgit-Baltistan along the Pakistan–China border."
+  },
+  {
+    "Question": "Which is the largest desert of Pakistan?",
+    "option1": "Cholistan Desert",
+    "option2": "Kharan Desert",
+    "option3": "Thal Desert",
+    "option4": "Thar Desert",
+    "correct": "Thar Desert",
+    "explanation": "The Thar Desert, located primarily in southeastern Sindh (extending into India's Rajasthan), is the largest desert in Pakistan."
+  },
+  {
+    "Question": "Which is the largest natural freshwater lake of Pakistan?",
+    "option1": "Saif-ul-Malook Lake",
+    "option2": "Hanna Lake",
+    "option3": "Keenjhar Lake",
+    "option4": "Manchar Lake",
+    "correct": "Manchar Lake",
+    "explanation": "Manchar Lake, located west of the Indus River in Jamshoro/Dadu districts of Sindh, is the largest natural freshwater lake in Pakistan."
+  },
+  {
+    "Question": "Which is the largest dam of Pakistan by structural volume and original storage capacity?",
+    "option1": "Mangla Dam",
+    "option2": "Hub Dam",
+    "option3": "Tarbela Dam",
+    "option4": "Warsak Dam",
+    "correct": "Tarbela Dam",
+    "explanation": "Tarbela Dam on the Indus River in Khyber Pakhtunkhwa is the world's largest earth-filled dam and Pakistan's largest dam by structural volume and original live storage capacity (11.62 MAF, though reduced over time by silting)."
+  },
+  {
+    "Question": "Which is the highest completed operational dam of Pakistan?",
+    "option1": "Mangla Dam (147 m)",
+    "option2": "Tarbela Dam (143.26 m)",
+    "option3": "Gomal Zam Dam (133 m)",
+    "option4": "Warsak Dam (76 m)",
+    "correct": "Mangla Dam (147 m)",
+    "explanation": "Corrected from the PDF's reversed note: following the Mangla Dam Raising Project completed in 2009 (which raised its height by 30 ft to 147 m / 482 ft), Mangla Dam surpassed Tarbela Dam (143.26 m / 470 ft) as Pakistan's highest operational dam. Once completed, Diamer-Bhasha Dam (272 m) will take this title."
+  },
+  {
+    "Question": "Which is the largest city of Pakistan by population?",
+    "option1": "Karachi",
+    "option2": "Rawalpindi",
+    "option3": "Faisalabad",
+    "option4": "Lahore",
+    "correct": "Karachi",
+    "explanation": "Karachi, the provincial capital of Sindh, is Pakistan's largest city and main economic hub, with a population exceeding 20.3 million in the 2023 Census."
+  },
+  {
+    "Question": "Which is the capital city of Pakistan?",
+    "option1": "Karachi",
+    "option2": "Lahore",
+    "option3": "Islamabad",
+    "option4": "Rawalpindi",
+    "correct": "Islamabad",
+    "explanation": "Islamabad became the official capital of Pakistan in the 1960s (replacing Karachi, with Rawalpindi serving as interim capital from 1959 to 1967)."
+  },
+  {
+    "Question": "What is the approximate length of Pakistan's coastline?",
+    "option1": "1,046 km",
+    "option2": "990 km",
+    "option3": "1,150 km",
+    "option4": "1,280 km",
+    "correct": "1,046 km",
+    "explanation": "Pakistan's coastline along the Arabian Sea stretches approximately 1,046 km (650 miles), comprising roughly 771 km along Balochistan and 275 km along Sindh."
+  },
+  {
+    "Question": "The Khyber Pass connects Pakistan with which country?",
+    "option1": "Tajikistan",
+    "option2": "China",
+    "option3": "Iran",
+    "option4": "Afghanistan",
+    "correct": "Afghanistan",
+    "explanation": "The historic Khyber Pass in the Spin Ghar mountains connects Peshawar (Khyber Pakhtunkhwa, Pakistan) with Jalalabad and Kabul in Afghanistan."
+  },
+  {
+    "Question": "Which is the largest man-made (artificial) forest of Pakistan?",
+    "option1": "Chichawatni",
+    "option2": "Lal Suhanra",
+    "option3": "Kundian",
+    "option4": "Changa Manga",
+    "correct": "Changa Manga",
+    "explanation": "Clarified from the PDF: Changa Manga (Kasur, Punjab, ~12,510 acres) is the largest man-made planted forest in Pakistan; among natural forests, the Indus Delta Mangroves (coastal) and Ziarat Juniper Forest (inland) are far larger."
+  },
+  {
+    "Question": "Which is the largest district of Pakistan by area?",
+    "option1": "Bahawalpur",
+    "option2": "Chagai",
+    "option3": "Khuzdar",
+    "option4": "Tharparkar",
+    "correct": "Chagai",
+    "explanation": "Chagai district in Balochistan is the largest district in Pakistan by land area (approx. 44,748 sq km) and was the site of Pakistan's 1998 nuclear tests."
+  },
+  {
+    "Question": "Pakistan Standard Time (PST) is ahead of UTC by how many hours?",
+    "option1": "UTC+5:30",
+    "option2": "UTC+6",
+    "option3": "UTC+4",
+    "option4": "UTC+5",
+    "correct": "UTC+5",
+    "explanation": "Pakistan Standard Time (PST) is UTC+05:00, officially adopted on 15 September 1951 based on the 75° East meridian."
+  },
+  {
+    "Question": "How many provinces does Pakistan have?",
+    "option1": "3",
+    "option2": "6",
+    "option3": "5",
+    "option4": "4",
+    "correct": "4",
+    "explanation": "Pakistan has 4 provinces (Punjab, Sindh, Khyber Pakhtunkhwa, and Balochistan), in addition to 1 Federal Capital Territory (Islamabad) and 2 autonomous administrative territories (Azad Jammu & Kashmir and Gilgit-Baltistan)."
+  },
+  {
+    "Question": "On which date did Pakistan come into existence?",
+    "option1": "14 August 1947",
+    "option2": "23 March 1947",
+    "option3": "3 June 1947",
+    "option4": "15 August 1947",
+    "correct": "14 August 1947",
+    "explanation": "Pakistan gained independence from British colonial rule on 14 August 1947 (27 Ramadan 1366 AH) under the Indian Independence Act of 1947."
+  },
+  {
+    "Question": "Who is the Founder of Pakistan?",
+    "option1": "Allama Muhammad Iqbal",
+    "option2": "Sir Syed Ahmad Khan",
+    "option3": "Liaquat Ali Khan",
+    "option4": "Quaid-e-Azam Muhammad Ali Jinnah",
+    "correct": "Quaid-e-Azam Muhammad Ali Jinnah",
+    "explanation": "Quaid-e-Azam Muhammad Ali Jinnah led the All-India Muslim League and constitutional struggle that achieved the creation of Pakistan in 1947."
+  },
+  {
+    "Question": "Who was the first Prime Minister of Pakistan?",
+    "option1": "Khawaja Nazimuddin",
+    "option2": "Muhammad Ali Bogra",
+    "option3": "Liaquat Ali Khan",
+    "option4": "Chaudhry Muhammad Ali",
+    "correct": "Liaquat Ali Khan",
+    "explanation": "Nawabzada Liaquat Ali Khan served as Pakistan's first Prime Minister from 15 August 1947 until his assassination on 16 October 1951."
+  },
+  {
+    "Question": "Who was the first Governor-General of Pakistan?",
+    "option1": "Khawaja Nazimuddin",
+    "option2": "Malik Ghulam Muhammad",
+    "option3": "Iskander Mirza",
+    "option4": "Quaid-e-Azam Muhammad Ali Jinnah",
+    "correct": "Quaid-e-Azam Muhammad Ali Jinnah",
+    "explanation": "Quaid-e-Azam Muhammad Ali Jinnah served as the first Governor-General of Pakistan from 15 August 1947 until his passing on 11 September 1948."
+  },
+  {
+    "Question": "Who was the first President of Pakistan?",
+    "option1": "Khawaja Nazimuddin",
+    "option2": "Iskander Mirza",
+    "option3": "Ayub Khan",
+    "option4": "Malik Ghulam Muhammad",
+    "correct": "Iskander Mirza",
+    "explanation": "Major-General Iskander Mirza became the first President of Pakistan on 23 March 1956 when the first Constitution transformed the Dominion into an Islamic Republic."
+  },
+  {
+    "Question": "On which date was the Pakistan Resolution (Lahore Resolution) passed?",
+    "option1": "23 March 1942",
+    "option2": "22 March 1939",
+    "option3": "14 August 1940",
+    "option4": "23 March 1940",
+    "correct": "23 March 1940",
+    "explanation": "The historic Lahore Resolution (later known as the Pakistan Resolution) was adopted on 23 March 1940 during the 27th annual session of the All-India Muslim League."
+  },
+  {
+    "Question": "In which city was the Pakistan Resolution passed?",
+    "option1": "Aligarh",
+    "option2": "Dhaka",
+    "option3": "Lahore",
+    "option4": "Karachi",
+    "correct": "Lahore",
+    "explanation": "The Pakistan Resolution was passed at Minto Park (now Greater Iqbal Park, site of Minar-e-Pakistan) in Lahore."
+  },
+  {
+    "Question": "Who moved (presented) the Pakistan Resolution in 1940?",
+    "option1": "Chaudhry Khaliquzzaman",
+    "option2": "Liaquat Ali Khan",
+    "option3": "Sardar Abdur Rab Nishtar",
+    "option4": "A.K. Fazlul Haq",
+    "correct": "A.K. Fazlul Haq",
+    "explanation": "Maulvi Abul Kasem Fazlul Haq (Sher-e-Bengal), then Premier of Bengal, formally moved the Lahore Resolution on 23 March 1940, seconded by Chaudhry Khaliquzzaman."
+  },
+  {
+    "Question": "On which date did Quaid-e-Azam Muhammad Ali Jinnah pass away?",
+    "option1": "11 September 1948",
+    "option2": "14 August 1948",
+    "option3": "25 December 1948",
+    "option4": "11 September 1949",
+    "correct": "11 September 1948",
+    "explanation": "Quaid-e-Azam Muhammad Ali Jinnah passed away on 11 September 1948 in Karachi, just over a year after the creation of Pakistan."
+  },
+  {
+    "Question": "In which year was Liaquat Ali Khan assassinated?",
+    "option1": "1951",
+    "option2": "1952",
+    "option3": "1953",
+    "option4": "1950",
+    "correct": "1951",
+    "explanation": "Pakistan's first Prime Minister, Liaquat Ali Khan, was assassinated on 16 October 1951 while addressing a public rally at Company Bagh (now Liaquat Bagh) in Rawalpindi."
+  },
+  {
+    "Question": "In which year was the first Constitution of Pakistan enforced?",
+    "option1": "1954",
+    "option2": "1958",
+    "option3": "1956",
+    "option4": "1962",
+    "correct": "1956",
+    "explanation": "Pakistan's first Constitution was enacted on 23 March 1956 under Prime Minister Chaudhry Muhammad Ali, declaring Pakistan an Islamic Republic."
+  },
+  {
+    "Question": "In which year was the second Constitution of Pakistan promulgated?",
+    "option1": "1960",
+    "option2": "1965",
+    "option3": "1958",
+    "option4": "1962",
+    "correct": "1962",
+    "explanation": "The second Constitution of Pakistan, introducing a presidential system and Basic Democracies, was promulgated on 8 June 1962 under President Ayub Khan."
+  },
+  {
+    "Question": "In which year was the current Constitution of Pakistan enforced?",
+    "option1": "1972",
+    "option2": "1974",
+    "option3": "1971",
+    "option4": "1973",
+    "correct": "1973",
+    "explanation": "Pakistan's third and current Constitution was unanimously passed on 10 April 1973 and enforced on 14 August 1973."
+  },
+  {
+    "Question": "Under whose leadership was the 1973 Constitution of Pakistan passed?",
+    "option1": "Zulfikar Ali Bhutto",
+    "option2": "Muhammad Zia-ul-Haq",
+    "option3": "Ayub Khan",
+    "option4": "Yahya Khan",
+    "correct": "Zulfikar Ali Bhutto",
+    "explanation": "The 1973 Constitution was framed and unanimously approved by the National Assembly under the leadership of Zulfikar Ali Bhutto."
+  },
+  {
+    "Question": "In which year did East Pakistan separate to become Bangladesh?",
+    "option1": "1971",
+    "option2": "1972",
+    "option3": "1970",
+    "option4": "1969",
+    "correct": "1971",
+    "explanation": "Following political crisis, civil war, and the 1971 Indo-Pak war, East Pakistan separated and became independent Bangladesh on 16 December 1971."
+  },
+  {
+    "Question": "On which date did Pakistan conduct its nuclear tests at Chagai?",
+    "option1": "11 May 1998",
+    "option2": "30 May 1998",
+    "option3": "28 May 1998",
+    "option4": "28 May 1999",
+    "correct": "28 May 1998",
+    "explanation": "Pakistan conducted five underground nuclear tests (Chagai-I) at Ras Koh Hills in Chagai, Balochistan on 28 May 1998 (observed as Youm-e-Takbeer), followed by a sixth test at Kharan on 30 May 1998."
+  },
+  {
+    "Question": "In which month and year did Pakistan join the United Nations (UN)?",
+    "option1": "January 1948",
+    "option2": "October 1947",
+    "option3": "August 1947",
+    "option4": "September 1947",
+    "correct": "September 1947",
+    "explanation": "Pakistan became a member of the United Nations on 30 September 1947; Afghanistan cast the sole vote against its admission at the time."
+  },
+  {
+    "Question": "In which year did Pakistan join the OIC (Organisation of Islamic Cooperation)?",
+    "option1": "1965",
+    "option2": "1969",
+    "option3": "1974",
+    "option4": "1971",
+    "correct": "1969",
+    "explanation": "Pakistan is a founding member of the OIC, which was established on 25 September 1969 in Rabat, Morocco, following the arson attack on Masjid Al-Aqsa."
+  },
+  {
+    "Question": "In which years was the first war between Pakistan and India fought?",
+    "option1": "1949–1950",
+    "option2": "1954–1955",
+    "option3": "1947–1948",
+    "option4": "1951–1952",
+    "correct": "1947–1948",
+    "explanation": "Corrected from the PDF's simplified '1948': the First Kashmir War began in October 1947 over the princely state of Jammu and Kashmir and ended with a UN-brokered ceasefire on 1 January 1949."
+  },
+  {
+    "Question": "Which agreement formally ended the 1965 Indo-Pak War?",
+    "option1": "Lahore Declaration (1999)",
+    "option2": "Simla Agreement (1972)",
+    "option3": "Indus Waters Treaty (1960)",
+    "option4": "Tashkent Declaration (1966)",
+    "correct": "Tashkent Declaration (1966)",
+    "explanation": "The Tashkent Declaration was signed on 10 January 1966 in Tashkent (USSR) by President Ayub Khan and Indian PM Lal Bahadur Shastri, mediated by Soviet Premier Alexei Kosygin."
+  },
+  {
+    "Question": "What is the official constitutional form of Pakistan's state?",
+    "option1": "Secular Federal Republic",
+    "option2": "Islamic Federal Republic",
+    "option3": "Unitary Islamic Republic",
+    "option4": "Constitutional Parliamentary Monarchy",
+    "correct": "Islamic Federal Republic",
+    "explanation": "Under Article 1 of the 1973 Constitution, Pakistan is a Federal Republic officially named the Islamic Republic of Pakistan."
+  },
+  {
+    "Question": "What is the official constitutional name of the Parliament of Pakistan?",
+    "option1": "Wafaqi Majlis",
+    "option2": "Loya Jirga",
+    "option3": "Majlis-e-Aamla",
+    "option4": "Majlis-e-Shoora",
+    "correct": "Majlis-e-Shoora",
+    "explanation": "Under Article 50 of the 1973 Constitution, the Parliament of Pakistan is officially titled Majlis-e-Shoora, comprising the President, National Assembly, and Senate."
+  },
+  {
+    "Question": "Which is the Upper House of the Parliament of Pakistan?",
+    "option1": "Federal Shariat Court",
+    "option2": "Senate",
+    "option3": "National Assembly",
+    "option4": "Council of Common Interests",
+    "correct": "Senate",
+    "explanation": "The Senate is the permanent Upper House of Pakistan's bicameral Parliament, providing equal representation to all four provinces."
+  },
+  {
+    "Question": "Which is the Lower House of the Parliament of Pakistan?",
+    "option1": "Provincial Assembly",
+    "option2": "National Assembly",
+    "option3": "Senate",
+    "option4": "National Security Council",
+    "correct": "National Assembly",
+    "explanation": "The National Assembly is the directly elected Lower House of Parliament, whose seats are allocated among provinces and Islamabad based on population."
+  },
+  {
+    "Question": "What is the total number of seats in the National Assembly of Pakistan (post-25th Amendment)?",
+    "option1": "320",
+    "option2": "342",
+    "option3": "350",
+    "option4": "336",
+    "correct": "336",
+    "explanation": "Following the 25th Constitutional Amendment (merging FATA into KPK), effective from the 2024 election, the National Assembly consists of 336 seats (266 general, 60 reserved for women, and 10 reserved for non-Muslims)."
+  },
+  {
+    "Question": "What is the total number of seats in the Senate of Pakistan (post-25th Amendment)?",
+    "option1": "96",
+    "option2": "92",
+    "option3": "100",
+    "option4": "104",
+    "correct": "96",
+    "explanation": "After the retirement of the final FATA senators in March 2024 under the 25th Amendment, the Senate has 96 seats: 23 from each of the 4 provinces (92) plus 4 from Islamabad Capital Territory."
+  },
+  {
+    "Question": "What is the constitutional term of the National Assembly of Pakistan?",
+    "option1": "5 years",
+    "option2": "3 years",
+    "option3": "4 years",
+    "option4": "6 years",
+    "correct": "5 years",
+    "explanation": "Under Article 52 of the 1973 Constitution, the National Assembly continues for a term of 5 years from the day of its first meeting unless dissolved earlier."
+  },
+  {
+    "Question": "What is the constitutional term of a Senator in the Senate of Pakistan?",
+    "option1": "3 years",
+    "option2": "6 years",
+    "option3": "5 years",
+    "option4": "4 years",
+    "correct": "6 years",
+    "explanation": "The Senate is a permanent house not subject to dissolution; each Senator serves a 6-year term, with half of the members retiring and being elected every 3 years."
+  },
+  {
+    "Question": "What is the minimum legal voting age in Pakistan?",
+    "option1": "21 years",
+    "option2": "18 years",
+    "option3": "16 years",
+    "option4": "20 years",
+    "correct": "18 years",
+    "explanation": "Under Article 51 of the Constitution (lowered from 21 to 18 in 2002), any Pakistani citizen aged 18 years or older enrolled on the electoral roll is eligible to vote."
+  },
+  {
+    "Question": "Who formally appoints the Chief Justice of Pakistan?",
+    "option1": "The National Assembly Speaker",
+    "option2": "The outgoing Chief Justice alone",
+    "option3": "The President on the Prime Minister's advice",
+    "option4": "The Supreme Judicial Council directly",
+    "correct": "The President on the Prime Minister's advice",
+    "explanation": "Updated for the 26th Constitutional Amendment (October 2024): the President appoints the Chief Justice of Pakistan on the Prime Minister's advice, based on the nomination of a 12-member Special Parliamentary Committee choosing from the three most senior Supreme Court judges."
+  },
+  {
+    "Question": "Article 25 of the 1973 Constitution of Pakistan deals with which fundamental right?",
+    "option1": "Freedom of speech and press",
+    "option2": "Equality of citizens",
+    "option3": "Freedom of movement",
+    "option4": "Right to fair trial",
+    "correct": "Equality of citizens",
+    "explanation": "Article 25 guarantees that all citizens are equal before the law, entitled to equal protection of law, and prohibits discrimination on the basis of sex."
+  },
+  {
+    "Question": "Articles 62 and 63 of the 1973 Constitution of Pakistan deal with?",
+    "option1": "Distribution of revenues between federation and provinces",
+    "option2": "Qualifications and disqualifications of members of Parliament",
+    "option3": "Appointment and removal of Supreme Court judges",
+    "option4": "Powers and election of the President",
+    "correct": "Qualifications and disqualifications of members of Parliament",
+    "explanation": "Article 62 specifies the qualifications (such as being 'Sadiq' and 'Ameen') and Article 63 specifies the grounds for disqualification of members of Majlis-e-Shoora."
+  },
+  {
+    "Question": "What is the national language of Pakistan?",
+    "option1": "Sindhi",
+    "option2": "English",
+    "option3": "Punjabi",
+    "option4": "Urdu",
+    "correct": "Urdu",
+    "explanation": "Under Article 251 of the 1973 Constitution, Urdu is declared the national language of Pakistan, while English is used for official purposes until arrangements for Urdu are completed."
+  },
+  {
+    "Question": "What is the state religion of Pakistan under the 1973 Constitution?",
+    "option1": "No declared state religion",
+    "option2": "Islam",
+    "option3": "Sunni Hanafi Fiqh exclusively",
+    "option4": "Islam and Christianity jointly",
+    "correct": "Islam",
+    "explanation": "Article 2 of the 1973 Constitution explicitly declares that 'Islam shall be the State religion of Pakistan.'"
+  },
+  {
+    "Question": "Who wrote the lyrics of Pakistan's National Anthem (Qaumi Tarana)?",
+    "option1": "Josh Malihabadi",
+    "option2": "Hafeez Jalandhari",
+    "option3": "Faiz Ahmad Faiz",
+    "option4": "Allama Muhammad Iqbal",
+    "correct": "Hafeez Jalandhari",
+    "explanation": "Abul Asar Hafeez Jalandhari wrote the Persianized Urdu lyrics of Pakistan's National Anthem in 1952, which were officially adopted in August 1954."
+  },
+  {
+    "Question": "Who composed the music of Pakistan's National Anthem?",
+    "option1": "Sohail Rana",
+    "option2": "Nisar Bazmi",
+    "option3": "Ahmed Ghulamali Chagla",
+    "option4": "Master Inayat Hussain",
+    "correct": "Ahmed Ghulamali Chagla",
+    "explanation": "Ahmed Ghulamali Chagla composed the tune of Pakistan's National Anthem in 1949; the composition lasts 80 seconds and uses 21 musical instruments."
+  },
+  {
+    "Question": "What is the national flower of Pakistan?",
+    "option1": "Rose (Gulab)",
+    "option2": "Jasmine (Chambeli)",
+    "option3": "Lotus (Kanwal)",
+    "option4": "Tulip (Lala)",
+    "correct": "Jasmine (Chambeli)",
+    "explanation": "Corrected typo from the PDF ('Chambell'): the common white Jasmine (Jasminum officinale), locally known as Chambeli, is the national flower of Pakistan."
+  },
+  {
+    "Question": "What is the national animal of Pakistan?",
+    "option1": "Markhor",
+    "option2": "Indus River Dolphin",
+    "option3": "Chinkara Deer",
+    "option4": "Snow Leopard",
+    "correct": "Markhor",
+    "explanation": "The Markhor, a wild goat native to the mountainous regions of northern Pakistan and Balochistan, is the national animal of Pakistan."
+  },
+  {
+    "Question": "What is the national bird of Pakistan?",
+    "option1": "Chukar Partridge",
+    "option2": "Peacock",
+    "option3": "Shaheen Falcon",
+    "option4": "Houbara Bustard",
+    "correct": "Chukar Partridge",
+    "explanation": "The Chukar Partridge (Chakor) is the national bird of Pakistan, while the Shaheen Falcon is recognized as the state/heritage bird."
+  },
+  {
+    "Question": "What is the national sport of Pakistan?",
+    "option1": "Squash",
+    "option2": "Cricket",
+    "option3": "Polo",
+    "option4": "Field Hockey",
+    "correct": "Field Hockey",
+    "explanation": "Field Hockey is the national sport of Pakistan; Pakistan has won the Hockey World Cup a record four times (1971, 1978, 1982, 1994) and three Olympic gold medals."
+  },
+  {
+    "Question": "What is the official currency of Pakistan?",
+    "option1": "Pakistani Taka (PKT)",
+    "option2": "Pakistani Dinar (PKD)",
+    "option3": "Pakistani Rupee (PKR)",
+    "option4": "Pakistani Riyal (PKR)",
+    "correct": "Pakistani Rupee (PKR)",
+    "explanation": "The Pakistani Rupee (PKR), issued and regulated by the State Bank of Pakistan, has been Pakistan's official currency since 1948."
+  },
+  {
+    "Question": "Which sector accounts for Pakistan's largest share of merchandise exports?",
+    "option1": "Textiles and garments",
+    "option2": "Rice and agricultural grains",
+    "option3": "Surgical instruments and sports goods",
+    "option4": "Leather and footwear",
+    "correct": "Textiles and garments",
+    "explanation": "Textiles and apparel form the backbone of Pakistan's merchandise exports, typically contributing more than 55% of total export earnings."
+  },
+  {
+    "Question": "What is the full form of CPEC?",
+    "option1": "Central-Pakistan Energy Corridor",
+    "option2": "China-Pakistan Economic Corridor",
+    "option3": "Continental-Pakistan Economic Cooperation",
+    "option4": "China-Pakistan Export Council",
+    "correct": "China-Pakistan Economic Corridor",
+    "explanation": "CPEC stands for China-Pakistan Economic Corridor, a flagship infrastructure, energy, and trade network under China's Belt and Road Initiative."
+  },
+  {
+    "Question": "In which year was CPEC formally launched with bilateral investment agreements?",
+    "option1": "2015",
+    "option2": "2017",
+    "option3": "2019",
+    "option4": "2011",
+    "correct": "2015",
+    "explanation": "CPEC was officially launched on 20 April 2015 during Chinese President Xi Jinping's visit to Pakistan with $46 billion in agreements (following the initial proposal and MOU signed in 2013)."
+  },
+  {
+    "Question": "In which province is Gwadar Port located?",
+    "option1": "Khyber Pakhtunkhwa",
+    "option2": "Balochistan",
+    "option3": "Sindh",
+    "option4": "Punjab",
+    "correct": "Balochistan",
+    "explanation": "Gwadar deep-sea port is located on the southwestern coast of Balochistan along the Arabian Sea, serving as the maritime gateway of CPEC."
+  },
+  {
+    "Question": "What was the name of Pakistan's first indigenously built satellite?",
+    "option1": "Paksat-1R (2011)",
+    "option2": "PRSS-1 (2018)",
+    "option3": "Badr-1 (1990)",
+    "option4": "Badr-B (2001)",
+    "correct": "Badr-1 (1990)",
+    "explanation": "Badr-1 (also styled Badr-A), developed by SUPARCO, was Pakistan's first artificial satellite, launched on 16 July 1990 from Xichang, China."
+  },
+  {
+    "Question": "What is the full form of SUPARCO?",
+    "option1": "South Asian Planetary and Rocket Commission",
+    "option2": "Space and Upper Atmosphere Research Commission",
+    "option3": "Strategic Upper Atmosphere Research Center",
+    "option4": "Space and Universal Aerospace Research Council",
+    "correct": "Space and Upper Atmosphere Research Commission",
+    "explanation": "SUPARCO, Pakistan's national space agency founded in 1961 under Dr. Abdus Salam's initiative, stands for Space and Upper Atmosphere Research Commission."
+  },
+  {
+    "Question": "Under whose leadership was Pakistan's nuclear weapons program launched?",
+    "option1": "Yahya Khan",
+    "option2": "Liaquat Ali Khan",
+    "option3": "Ayub Khan",
+    "option4": "Zulfikar Ali Bhutto",
+    "correct": "Zulfikar Ali Bhutto",
+    "explanation": "Zulfikar Ali Bhutto launched Pakistan's nuclear weapons program at the Multan Conference in January 1972 (note: Pakistan's peaceful atomic energy agency, PAEC, was established earlier in 1956 under PM Chaudhry Muhammad Ali)."
+  },
+  {
+    "Question": "What is the full form of PAEC?",
+    "option1": "Pakistan Applied Engineering Council",
+    "option2": "Pakistan Atomic Exploration Center",
+    "option3": "Pakistan Aerospace and Energy Corporation",
+    "option4": "Pakistan Atomic Energy Commission",
+    "correct": "Pakistan Atomic Energy Commission",
+    "explanation": "PAEC stands for Pakistan Atomic Energy Commission, established in 1956 to oversee nuclear power generation, medical isotopes, and atomic research."
+  },
+  {
+    "Question": "Which is the largest university of Pakistan by student enrollment?",
+    "option1": "University of Karachi",
+    "option2": "University of the Punjab, Lahore",
+    "option3": "Allama Iqbal Open University (AIOU), Islamabad",
+    "option4": "Quaid-i-Azam University, Islamabad",
+    "correct": "Allama Iqbal Open University (AIOU), Islamabad",
+    "explanation": "Corrected from the PDF's entry of University of the Punjab: Allama Iqbal Open University (AIOU), established in 1974, is Pakistan's largest university by total enrollment (over 1 million distance-learning students), whereas University of the Punjab is the oldest and largest traditional on-campus university."
+  },
+  {
+    "Question": "Who was the first female Prime Minister of Pakistan?",
+    "option1": "Fatima Jinnah",
+    "option2": "Benazir Bhutto",
+    "option3": "Fehmida Mirza",
+    "option4": "Hina Rabbani Khar",
+    "correct": "Benazir Bhutto",
+    "explanation": "Benazir Bhutto became the first female Prime Minister of Pakistan—and of any Muslim-majority nation—when she took office in December 1988."
+  },
+  {
+    "Question": "In which year was Benazir Bhutto assassinated?",
+    "option1": "2006",
+    "option2": "2009",
+    "option3": "2008",
+    "option4": "2007",
+    "correct": "2007",
+    "explanation": "Benazir Bhutto was assassinated on 27 December 2007 after addressing an election rally at Liaquat Bagh in Rawalpindi."
+  },
+  {
+    "Question": "Which is the largest manufacturing industry of Pakistan?",
+    "option1": "Sugar Industry",
+    "option2": "Textile Industry",
+    "option3": "Automobile Industry",
+    "option4": "Cement Industry",
+    "correct": "Textile Industry",
+    "explanation": "The textile industry is Pakistan's largest manufacturing sector, employing roughly 40% of the industrial workforce and driving the majority of export revenue."
+  },
+  {
+    "Question": "What is the largest single source of foreign exchange inflows for Pakistan?",
+    "option1": "Foreign direct investment",
+    "option2": "Agricultural exports",
+    "option3": "IT and software exports",
+    "option4": "Workers' remittances",
+    "correct": "Workers' remittances",
+    "explanation": "Remittances sent home by overseas Pakistanis constitute Pakistan's largest and most resilient source of foreign exchange inflows, exceeding $30 billion annually in recent fiscal years."
+  },
+  {
+    "Question": "What is the full form of SBP?",
+    "option1": "Securities Board of Pakistan",
+    "option2": "State Bank of Pakistan",
+    "option3": "Supreme Bureau of Planning",
+    "option4": "Sindh Bank of Pakistan",
+    "correct": "State Bank of Pakistan",
+    "explanation": "SBP stands for State Bank of Pakistan, the country's central bank headquartered in Karachi."
+  },
+  {
+    "Question": "In which year was the State Bank of Pakistan (SBP) established?",
+    "option1": "1950",
+    "option2": "1949",
+    "option3": "1948",
+    "option4": "1947",
+    "correct": "1948",
+    "explanation": "The State Bank of Pakistan was formally inaugurated by Quaid-e-Azam Muhammad Ali Jinnah on 1 July 1948 in Karachi."
+  },
+  {
+    "Question": "In which year was the first population census of Pakistan conducted?",
+    "option1": "1951",
+    "option2": "1955",
+    "option3": "1948",
+    "option4": "1961",
+    "correct": "1951",
+    "explanation": "Pakistan conducted its first national population census in 1951, recording a combined East and West Pakistan population of roughly 75 million (33.7 million in West Pakistan)."
+  },
+  {
+    "Question": "In which year was the 7th Population and Housing Census of Pakistan held?",
+    "option1": "2017",
+    "option2": "2024",
+    "option3": "2021",
+    "option4": "2023",
+    "correct": "2023",
+    "explanation": "Pakistan's 7th Population and Housing Census—its first-ever digital census—was conducted in 2023 (the 6th census was held in 2017)."
+  },
+  {
+    "Question": "What was Pakistan's total population according to the 7th Census (2023)?",
+    "option1": "225.12 million",
+    "option2": "207.68 million",
+    "option3": "241.49 million",
+    "option4": "256.80 million",
+    "correct": "241.49 million",
+    "explanation": "According to the official 7th Population and Housing Census (2023) approved by the Council of Common Interests, Pakistan's population reached 241.49 million (241,499,431)."
+  },
+  {
+    "Question": "What is the approximate literacy rate of Pakistan as per the 2023 Census?",
+    "option1": "52.40%",
+    "option2": "73.15%",
+    "option3": "60.65%",
+    "option4": "68.90%",
+    "correct": "60.65%",
+    "explanation": "Updated from the PDF's older 58–60% estimate: Pakistan's 7th Population Census (2023) reported a national literacy rate of 60.65% (while PSLM/Pakistan Economic Survey figures have hovered around 60.7%–62.8%)."
+  },
+  {
+    "Question": "Motorway M-1 connects which two cities?",
+    "option1": "Lahore and Multan",
+    "option2": "Peshawar and Swat",
+    "option3": "Islamabad and Lahore",
+    "option4": "Islamabad and Peshawar",
+    "correct": "Islamabad and Peshawar",
+    "explanation": "Motorway M-1 is a 155-km six-lane motorway linking the federal capital Islamabad with Peshawar (Khyber Pakhtunkhwa)."
+  },
+  {
+    "Question": "Motorway M-2 connects which two cities?",
+    "option1": "Lahore and Abdul Hakeem",
+    "option2": "Islamabad and Peshawar",
+    "option3": "Islamabad and Lahore",
+    "option4": "Lahore and Sialkot",
+    "correct": "Islamabad and Lahore",
+    "explanation": "Motorway M-2, inaugurated in 1997 as Pakistan's first motorway, stretches 375 km connecting Islamabad and Lahore."
+  },
+  {
+    "Question": "Which is widely recognized as the largest and oldest public hospital of Pakistan?",
+    "option1": "PIMS Hospital, Islamabad",
+    "option2": "Mayo Hospital, Lahore",
+    "option3": "Nishtar Hospital, Multan",
+    "option4": "Lady Reading Hospital, Peshawar",
+    "correct": "Mayo Hospital, Lahore",
+    "explanation": "Mayo Hospital in Lahore, established in 1871 and affiliated with King Edward Medical University, is one of South Asia's oldest and Pakistan's largest teaching hospitals with over 2,300 beds."
+  },
+  {
+    "Question": "Which is the largest museum of Pakistan?",
+    "option1": "National Museum of Pakistan, Karachi",
+    "option2": "Lahore Museum",
+    "option3": "Lok Virsa Museum, Islamabad",
+    "option4": "Taxila Museum, Rawalpindi",
+    "correct": "Lahore Museum",
+    "explanation": "Corrected from the PDF's mistaken entry of National Museum Karachi: Lahore Museum (founded in 1865) is the largest and oldest museum in Pakistan by size and collections, including iconic Gandhara art."
+  },
+  {
+    "Question": "Which is the highest civil award of Pakistan?",
+    "option1": "Nishan-e-Pakistan",
+    "option2": "Tamgha-e-Pakistan",
+    "option3": "Sitara-e-Imtiaz",
+    "option4": "Hilal-e-Pakistan",
+    "correct": "Nishan-e-Pakistan",
+    "explanation": "Nishan-e-Pakistan is the highest civilian honor bestowed by the Government of Pakistan for services of the highest distinction to the state."
+  },
+  {
+    "Question": "Which is the highest military gallantry award of Pakistan?",
+    "option1": "Hilal-e-Jurat",
+    "option2": "Tamgha-e-Jurat",
+    "option3": "Sitara-e-Jurat",
+    "option4": "Nishan-e-Haider",
+    "correct": "Nishan-e-Haider",
+    "explanation": "Nishan-e-Haider ('Order of the Lion') is Pakistan's highest military award for extraordinary bravery in combat, awarded posthumously."
+  },
+  {
+    "Question": "Who was the first recipient of the Nishan-e-Haider?",
+    "option1": "Major Tufail Muhammad",
+    "option2": "Pilot Officer Rashid Minhas",
+    "option3": "Captain Raja Muhammad Sarwar",
+    "option4": "Major Raja Aziz Bhatti",
+    "correct": "Captain Raja Muhammad Sarwar",
+    "explanation": "Captain Raja Muhammad Sarwar Shaheed was the first recipient of the Nishan-e-Haider for his gallantry during the 1948 Kashmir War at Tilpatra (Uri sector)."
+  },
+  {
+    "Question": "How many total personnel have been awarded the Nishan-e-Haider (including Hilal-e-Kashmir equivalent)?",
+    "option1": "11",
+    "option2": "10",
+    "option3": "12",
+    "option4": "9",
+    "correct": "11",
+    "explanation": "A total of 11 martyrs hold this highest honor: 10 direct Nishan-e-Haider recipients plus Naik Saif Ali Janjua (1948), whose Hilal-e-Kashmir was declared equivalent to Nishan-e-Haider in 1995."
+  },
+  {
+    "Question": "Where is the headquarters of the Pakistan Stock Exchange (PSX) located?",
+    "option1": "Islamabad",
+    "option2": "Karachi",
+    "option3": "Faisalabad",
+    "option4": "Lahore",
+    "correct": "Karachi",
+    "explanation": "The Pakistan Stock Exchange (PSX), formed in January 2016 by merging the Karachi, Lahore, and Islamabad exchanges, is headquartered on I.I. Chundrigar Road, Karachi."
+  },
+  {
+    "Question": "Which is the largest and busiest seaport of Pakistan?",
+    "option1": "Port Qasim",
+    "option2": "Pasni Port",
+    "option3": "Karachi Port",
+    "option4": "Gwadar Port",
+    "correct": "Karachi Port",
+    "explanation": "Karachi Port is Pakistan's oldest, largest, and busiest deep-water seaport, handling roughly 60% of the nation's maritime cargo."
+  },
+  {
+    "Question": "Which is the second-largest seaport of Pakistan?",
+    "option1": "Ormara Port, Balochistan",
+    "option2": "Port Qasim, Karachi",
+    "option3": "Keti Bandar Port, Sindh",
+    "option4": "Gwadar Port, Balochistan",
+    "correct": "Port Qasim, Karachi",
+    "explanation": "Port Muhammad Bin Qasim (Port Qasim), located southeast of Karachi, is Pakistan's second-busiest and second-largest seaport, handling about 35–40% of seaborne trade."
+  },
+  {
+    "Question": "Which is the oldest chartered university of Pakistan?",
+    "option1": "University of Karachi (1951)",
+    "option2": "University of the Punjab (1882)",
+    "option3": "University of Peshawar (1950)",
+    "option4": "University of Sindh (1947)",
+    "correct": "University of the Punjab (1882)",
+    "explanation": "Founded on 14 October 1882 in Lahore, the University of the Punjab is the oldest formal chartered university in Pakistan."
+  },
+  {
+    "Question": "In which year did Pakistan join the Commonwealth of Nations?",
+    "option1": "1947",
+    "option2": "1956",
+    "option3": "1951",
+    "option4": "1948",
+    "correct": "1947",
+    "explanation": "Pakistan became a member of the British Commonwealth upon gaining independence on 14 August 1947."
+  },
+  {
+    "Question": "In which year did Pakistan leave the Commonwealth of Nations (before later rejoining)?",
+    "option1": "1974",
+    "option2": "1977",
+    "option3": "1972",
+    "option4": "1971",
+    "correct": "1972",
+    "explanation": "Pakistan withdrew from the Commonwealth on 30 January 1972 under Zulfikar Ali Bhutto after member nations recognized Bangladesh; Pakistan rejoined on 1 October 1989."
+  },
+  {
+    "Question": "Since which year has Pakistan been a member of SAARC?",
+    "option1": "1989",
+    "option2": "1985",
+    "option3": "1987",
+    "option4": "1983",
+    "correct": "1985",
+    "explanation": "Pakistan has been a founding member of the South Asian Association for Regional Cooperation (SAARC) since its establishment on 8 December 1985 in Dhaka."
+  },
+  {
+    "Question": "Where is the headquarters (Secretariat) of SAARC located?",
+    "option1": "Kathmandu, Nepal",
+    "option2": "Colombo, Sri Lanka",
+    "option3": "New Delhi, India",
+    "option4": "Dhaka, Bangladesh",
+    "correct": "Kathmandu, Nepal",
+    "explanation": "The SAARC Secretariat was established in Kathmandu, Nepal, on 16 January 1987."
+  },
+  {
+    "Question": "What is the full form of ECO?",
+    "option1": "Eastern Customs Organization",
+    "option2": "Economic Cooperation Organization",
+    "option3": "Eurasian Commercial Organization",
+    "option4": "Energy Cooperation Organization",
+    "correct": "Economic Cooperation Organization",
+    "explanation": "Completed missing answer from the PDF: ECO stands for Economic Cooperation Organization, founded in 1985 by Pakistan, Iran, and Turkey as the successor to RCD."
+  },
+  {
+    "Question": "Where is the headquarters of ECO (Economic Cooperation Organization) located?",
+    "option1": "Almaty, Kazakhstan",
+    "option2": "Islamabad, Pakistan",
+    "option3": "Ankara, Turkey",
+    "option4": "Tehran, Iran",
+    "correct": "Tehran, Iran",
+    "explanation": "Completed missing answer from the PDF: the permanent Secretariat (headquarters) of the Economic Cooperation Organization (ECO) is located in Tehran, Iran."
+  },
+  {
+    "Question": "Which is the largest continent in the world by area?",
+    "option1": "Europe",
+    "option2": "Asia",
+    "option3": "Africa",
+    "option4": "North America",
+    "correct": "Asia",
+    "explanation": "Asia is the world's largest continent by both land area (about 44.58 million sq km, ~30% of Earth's land) and population."
+  },
+  {
+    "Question": "Which is the smallest continent in the world by land area?",
+    "option1": "Europe",
+    "option2": "Australia",
+    "option3": "Antarctica",
+    "option4": "South America",
+    "correct": "Australia",
+    "explanation": "Australia (part of Oceania) is the smallest of the seven continents by land area, covering roughly 7.69 million sq km (or ~8.5 million sq km for Oceania)."
+  },
+  {
+    "Question": "Which is the largest country in the world by area?",
+    "option1": "Canada",
+    "option2": "United States",
+    "option3": "China",
+    "option4": "Russia",
+    "correct": "Russia",
+    "explanation": "Russia is the largest country on Earth by total area, spanning approximately 17.1 million sq km across Eastern Europe and Northern Asia."
+  },
+  {
+    "Question": "Which is the smallest independent country in the world by area?",
+    "option1": "Vatican City",
+    "option2": "San Marino",
+    "option3": "Nauru",
+    "option4": "Monaco",
+    "correct": "Vatican City",
+    "explanation": "Vatican City, an enclave within Rome, Italy, is the smallest sovereign state in the world, covering only about 0.44 sq km (44 hectares)."
+  },
+  {
+    "Question": "Which is the most populous country in the world?",
+    "option1": "China",
+    "option2": "India",
+    "option3": "Indonesia",
+    "option4": "United States",
+    "correct": "India",
+    "explanation": "India surpassed China in 2023 to become the world's most populous nation, with a population exceeding 1.44 billion."
+  },
+  {
+    "Question": "Which is traditionally recognized as the longest river in the world?",
+    "option1": "Nile River",
+    "option2": "Yangtze River",
+    "option3": "Mississippi River",
+    "option4": "Amazon River",
+    "correct": "Nile River",
+    "explanation": "The Nile River in northeastern Africa is traditionally recognized as the world's longest river at approximately 6,650 km, while the Amazon (~6,400 km) is the largest by water discharge."
+  },
+  {
+    "Question": "Which is the largest ocean in the world?",
+    "option1": "Indian Ocean",
+    "option2": "Atlantic Ocean",
+    "option3": "Pacific Ocean",
+    "option4": "Southern Ocean",
+    "correct": "Pacific Ocean",
+    "explanation": "The Pacific Ocean is the largest and deepest ocean on Earth, covering roughly 165 million sq km—more than 30% of the planet's surface."
+  },
+  {
+    "Question": "Which is the highest mountain peak in the world above sea level?",
+    "option1": "Lhotse (8,516 m)",
+    "option2": "K2 (8,611 m)",
+    "option3": "Kangchenjunga (8,586 m)",
+    "option4": "Mount Everest (8,848.86 m)",
+    "correct": "Mount Everest (8,848.86 m)",
+    "explanation": "Updated from the PDF's older 8,848 m figure: Mount Everest in the Himalayas is the world's highest peak, officially measured at 8,848.86 meters (29,031.7 ft) by a joint Nepal–China survey in December 2020."
+  },
+  {
+    "Question": "Which is the largest desert in the world by total area?",
+    "option1": "Antarctic Desert",
+    "option2": "Gobi Desert",
+    "option3": "Sahara Desert",
+    "option4": "Arabian Desert",
+    "correct": "Antarctic Desert",
+    "explanation": "Corrected from the PDF's entry of Sahara Desert: by strict meteorological definition (low precipitation), the Antarctic Polar Desert (~14.2 million sq km) is Earth's largest desert overall, whereas the Sahara (~9.2 million sq km) is the largest hot desert."
+  },
+  {
+    "Question": "Which is the largest lake in the world by surface area?",
+    "option1": "Lake Baikal",
+    "option2": "Lake Victoria",
+    "option3": "Caspian Sea",
+    "option4": "Lake Superior",
+    "correct": "Caspian Sea",
+    "explanation": "The Caspian Sea (an endorheic saltwater basin between Europe and Asia) is the world's largest lake by surface area at ~371,000 sq km; Lake Superior is the largest freshwater lake by area."
+  },
+  {
+    "Question": "On which date was the United Nations Organization (UNO) officially established?",
+    "option1": "10 December 1948",
+    "option2": "26 June 1945",
+    "option3": "24 October 1945",
+    "option4": "24 October 1946",
+    "correct": "24 October 1945",
+    "explanation": "The United Nations officially came into existence on 24 October 1945 after the UN Charter (signed on 26 June 1945 in San Francisco) was ratified by the five permanent Security Council members and a majority of signatories."
+  },
+  {
+    "Question": "Where is the headquarters of the United Nations (UNO) located?",
+    "option1": "Washington, D.C., USA",
+    "option2": "Geneva, Switzerland",
+    "option3": "Vienna, Austria",
+    "option4": "New York, USA",
+    "correct": "New York, USA",
+    "explanation": "The main headquarters of the United Nations is located in Manhattan, New York City, USA, on international territory overlooking the East River."
+  },
+  {
+    "Question": "How many member states does the United Nations (UNO) have?",
+    "option1": "192",
+    "option2": "190",
+    "option3": "193",
+    "option4": "195",
+    "correct": "193",
+    "explanation": "The UN currently has 193 sovereign member states (with South Sudan joining as the 193rd member in July 2011), plus two non-member observer states (Vatican City and Palestine)."
+  },
+  {
+    "Question": "What is the full form of WHO?",
+    "option1": "World Humanitarian Organization",
+    "option2": "World Hygiene Organization",
+    "option3": "World Heritage Organization",
+    "option4": "World Health Organization",
+    "correct": "World Health Organization",
+    "explanation": "WHO stands for World Health Organization, the specialized agency of the United Nations responsible for international public health, founded in 1948."
+  },
+  {
+    "Question": "Where is the headquarters of the World Health Organization (WHO) located?",
+    "option1": "Geneva, Switzerland",
+    "option2": "Zurich, Switzerland",
+    "option3": "Paris, France",
+    "option4": "Vienna, Austria",
+    "correct": "Geneva, Switzerland",
+    "explanation": "The World Health Organization (WHO) is headquartered in Geneva, Switzerland."
+  },
+  {
+    "Question": "What is the full form of IMF?",
+    "option1": "International Monetary Fund",
+    "option2": "International Market Federation",
+    "option3": "International Microfinance Forum",
+    "option4": "International Management Fund",
+    "correct": "International Monetary Fund",
+    "explanation": "IMF stands for International Monetary Fund, established in 1944 at the Bretton Woods Conference to promote global monetary cooperation and financial stability."
+  },
+  {
+    "Question": "Where is the headquarters of the International Monetary Fund (IMF) located?",
+    "option1": "London, UK",
+    "option2": "Geneva, Switzerland",
+    "option3": "Washington, D.C., USA",
+    "option4": "New York, USA",
+    "correct": "Washington, D.C., USA",
+    "explanation": "The headquarters of the International Monetary Fund (IMF) is located in Washington, D.C., United States."
+  },
+  {
+    "Question": "Where is the headquarters of the World Bank located?",
+    "option1": "New York, USA",
+    "option2": "Frankfurt, Germany",
+    "option3": "Washington, D.C., USA",
+    "option4": "Brussels, Belgium",
+    "correct": "Washington, D.C., USA",
+    "explanation": "Like its sister Bretton Woods institution the IMF, the World Bank Group is headquartered in Washington, D.C., USA."
+  },
+  {
+    "Question": "What is the full form of NATO?",
+    "option1": "National Atlantic Tactical Organization",
+    "option2": "North American Trade Organization",
+    "option3": "Northern Alliance Treaty Office",
+    "option4": "North Atlantic Treaty Organization",
+    "correct": "North Atlantic Treaty Organization",
+    "explanation": "NATO stands for North Atlantic Treaty Organization, an intergovernmental military alliance founded on 4 April 1949 with its headquarters in Brussels, Belgium."
+  },
+  {
+    "Question": "What is the full form of OIC?",
+    "option1": "Organisation of Islamic Councils",
+    "option2": "Organisation of Islamic Cooperation",
+    "option3": "Organization of Islamic Countries",
+    "option4": "Organization of International Commerce",
+    "correct": "Organisation of Islamic Cooperation",
+    "explanation": "OIC stands for Organisation of Islamic Cooperation (renamed in 2011 from its earlier name, Organisation of the Islamic Conference), representing 57 member states."
+  },
+  {
+    "Question": "Where is the headquarters of the OIC located?",
+    "option1": "Doha, Qatar",
+    "option2": "Cairo, Egypt",
+    "option3": "Jeddah, Saudi Arabia",
+    "option4": "Riyadh, Saudi Arabia",
+    "correct": "Jeddah, Saudi Arabia",
+    "explanation": "The General Secretariat (headquarters) of the Organisation of Islamic Cooperation (OIC) is located in Jeddah, Saudi Arabia."
+  },
+  {
+    "Question": "Where is the headquarters of OPEC located?",
+    "option1": "Vienna, Austria",
+    "option2": "Baghdad, Iraq",
+    "option3": "Geneva, Switzerland",
+    "option4": "Riyadh, Saudi Arabia",
+    "correct": "Vienna, Austria",
+    "explanation": "Although OPEC (Organization of the Petroleum Exporting Countries) was founded in Baghdad in 1960 and initially based in Geneva, its permanent headquarters has been in Vienna, Austria, since 1965."
+  },
+  {
+    "Question": "Where is the headquarters of the International Cricket Council (ICC) located?",
+    "option1": "Dubai, UAE",
+    "option2": "London, UK",
+    "option3": "Melbourne, Australia",
+    "option4": "Mumbai, India",
+    "correct": "Dubai, UAE",
+    "explanation": "The International Cricket Council (ICC) relocated its headquarters from Lord's in London to Dubai, United Arab Emirates, in 2005."
+  },
+  {
+    "Question": "Where is the headquarters of FIFA located?",
+    "option1": "Geneva, Switzerland",
+    "option2": "Zurich, Switzerland",
+    "option3": "Lausanne, Switzerland",
+    "option4": "Paris, France",
+    "correct": "Zurich, Switzerland",
+    "explanation": "FIFA (Fédération Internationale de Football Association), the global governing body of football, has been headquartered in Zurich, Switzerland, since 1932."
+  },
+  {
+    "Question": "Where is the headquarters of Interpol located?",
+    "option1": "The Hague, Netherlands",
+    "option2": "Lyon, France",
+    "option3": "Vienna, Austria",
+    "option4": "Paris, France",
+    "correct": "Lyon, France",
+    "explanation": "Interpol (International Criminal Police Organization) has its General Secretariat headquartered in Lyon, France."
+  },
+  {
+    "Question": "What is the approximate speed of light in a vacuum?",
+    "option1": "3 × 10^8 m/s",
+    "option2": "3 × 10^6 m/s",
+    "option3": "3 × 10^5 m/s",
+    "option4": "3 × 10^9 m/s",
+    "correct": "3 × 10^8 m/s",
+    "explanation": "Light travels through a vacuum at exactly 299,792,458 m/s, commonly rounded to 3 × 10^8 m/s (approximately 300,000 km/s)."
+  },
+  {
+    "Question": "What is the chemical formula of water?",
+    "option1": "H2O",
+    "option2": "H2O2",
+    "option3": "OH2",
+    "option4": "HO2",
+    "correct": "H2O",
+    "explanation": "Water consists of two hydrogen atoms covalently bonded to one oxygen atom, giving the chemical formula H2O (whereas H2O2 is hydrogen peroxide)."
+  },
+  {
+    "Question": "What is the chemical formula of common table salt?",
+    "option1": "Na2CO3",
+    "option2": "NaCl",
+    "option3": "NaHCO3",
+    "option4": "KCl",
+    "correct": "NaCl",
+    "explanation": "Common table salt is sodium chloride (NaCl), formed by ionic bonding between sodium (Na+) and chloride (Cl-) ions."
+  },
+  {
+    "Question": "What is the chemical formula of carbon dioxide?",
+    "option1": "CO2",
+    "option2": "C2O",
+    "option3": "CO",
+    "option4": "CO3",
+    "correct": "CO2",
+    "explanation": "Carbon dioxide has the formula CO2 (one carbon atom double-bonded to two oxygen atoms), whereas CO is carbon monoxide."
+  },
+  {
+    "Question": "What is the atomic number of Gold (Au)?",
+    "option1": "78",
+    "option2": "47",
+    "option3": "79",
+    "option4": "80",
+    "correct": "79",
+    "explanation": "Gold (chemical symbol Au, from Latin 'aurum') has an atomic number of 79, meaning every gold atom contains 79 protons (47 is Silver, 78 is Platinum, 80 is Mercury)."
+  },
+  {
+    "Question": "What is the atomic number of Iron (Fe)?",
+    "option1": "27",
+    "option2": "26",
+    "option3": "24",
+    "option4": "29",
+    "correct": "26",
+    "explanation": "Iron (chemical symbol Fe, from Latin 'ferrum') has an atomic number of 26 (24 is Chromium, 27 is Cobalt, 29 is Copper)."
+  },
+  {
+    "Question": "Which is the hardest naturally occurring mineral substance?",
+    "option1": "Diamond",
+    "option2": "Topaz",
+    "option3": "Quartz",
+    "option4": "Corundum",
+    "correct": "Diamond",
+    "explanation": "Diamond, an allotrope of carbon with a rigid tetrahedral crystal lattice, ranks at the top (10) of the Mohs scale of mineral hardness."
+  },
+  {
+    "Question": "Which is the lightest gas (element) in the periodic table?",
+    "option1": "Nitrogen",
+    "option2": "Lithium",
+    "option3": "Helium",
+    "option4": "Hydrogen",
+    "correct": "Hydrogen",
+    "explanation": "Hydrogen (H2) is the lightest gas and lightest chemical element, with an atomic number of 1 and an atomic mass of approximately 1.008 u."
+  },
+  {
+    "Question": "Which is the largest organ of the human body?",
+    "option1": "Liver",
+    "option2": "Small intestine",
+    "option3": "Skin",
+    "option4": "Lungs",
+    "correct": "Skin",
+    "explanation": "The skin is the largest organ of the human body by both surface area and weight, forming the outer protective barrier of the integumentary system."
+  },
+  {
+    "Question": "Which is the largest internal organ of the human body?",
+    "option1": "Lungs",
+    "option2": "Stomach",
+    "option3": "Heart",
+    "option4": "Liver",
+    "correct": "Liver",
+    "explanation": "The liver is the largest internal organ (and largest gland) in the human body, weighing about 1.4–1.6 kg in adults and performing detoxification, protein synthesis, and bile production."
+  },
+  {
+    "Question": "What is the normal average human body temperature?",
+    "option1": "38°C (100.4°F)",
+    "option2": "36°C (96.8°F)",
+    "option3": "35.5°C (95.9°F)",
+    "option4": "37°C (98.6°F)",
+    "correct": "37°C (98.6°F)",
+    "explanation": "Standard normal human body temperature is widely taken as 37°C (98.6°F), with healthy individual variation typically ranging between 36.1°C and 37.2°C."
+  },
+  {
+    "Question": "What is the standard normal resting blood pressure of a healthy adult?",
+    "option1": "140/80 mmHg",
+    "option2": "130/90 mmHg",
+    "option3": "120/80 mmHg",
+    "option4": "110/90 mmHg",
+    "correct": "120/80 mmHg",
+    "explanation": "Normal adult blood pressure is approximately 120/80 mmHg, where 120 mmHg represents systolic pressure (heart contracting) and 80 mmHg represents diastolic pressure (heart relaxing)."
+  },
+  {
+    "Question": "What is the normal resting heart rate of a healthy adult per minute?",
+    "option1": "100–140 beats per minute",
+    "option2": "80–120 beats per minute",
+    "option3": "40–60 beats per minute",
+    "option4": "60–100 beats per minute",
+    "correct": "60–100 beats per minute",
+    "explanation": "A normal resting heartbeat for healthy adults ranges from 60 to 100 beats per minute (averaging around 72 bpm)."
+  },
+  {
+    "Question": "How many bones are in an adult human body?",
+    "option1": "206",
+    "option2": "196",
+    "option3": "208",
+    "option4": "212",
+    "correct": "206",
+    "explanation": "An adult human skeleton consists of 206 bones (infants are born with roughly 270–300 bones, many of which fuse during growth)."
+  },
+  {
+    "Question": "Where are blood cells primarily produced in the human body?",
+    "option1": "Spleen",
+    "option2": "Bone marrow",
+    "option3": "Liver",
+    "option4": "Lymph nodes",
+    "correct": "Bone marrow",
+    "explanation": "Red blood cells, white blood cells, and platelets are primarily produced inside the red bone marrow through a process called hematopoiesis."
+  },
+  {
+    "Question": "Deficiency of Vitamin C causes which disease?",
+    "option1": "Scurvy",
+    "option2": "Beriberi",
+    "option3": "Pellagra",
+    "option4": "Rickets",
+    "correct": "Scurvy",
+    "explanation": "Vitamin C (ascorbic acid) deficiency causes scurvy, characterized by bleeding gums, poor wound healing, and weakness (Beriberi is Vitamin B1; Pellagra is Vitamin B3)."
+  },
+  {
+    "Question": "Deficiency of Vitamin D causes which disease in children?",
+    "option1": "Rickets",
+    "option2": "Scurvy",
+    "option3": "Night blindness",
+    "option4": "Goitre",
+    "correct": "Rickets",
+    "explanation": "Vitamin D deficiency impairs calcium absorption and bone mineralization, causing rickets in children and osteomalacia in adults."
+  },
+  {
+    "Question": "Deficiency of iron in the human body primarily causes which condition?",
+    "option1": "Diabetes",
+    "option2": "Osteoporosis",
+    "option3": "Anaemia",
+    "option4": "Goitre",
+    "correct": "Anaemia",
+    "explanation": "Iron is essential for producing hemoglobin in red blood cells; its deficiency leads to iron-deficiency anaemia, causing fatigue and reduced oxygen transport."
+  },
+  {
+    "Question": "Which organ produces the hormone insulin in the human body?",
+    "option1": "Liver",
+    "option2": "Kidney",
+    "option3": "Pancreas",
+    "option4": "Thyroid gland",
+    "correct": "Pancreas",
+    "explanation": "Insulin is secreted by the beta cells of the Islets of Langerhans in the pancreas to regulate blood glucose levels."
+  },
+  {
+    "Question": "What is the primary function of Red Blood Cells (RBCs)?",
+    "option1": "Producing digestive enzymes",
+    "option2": "Facilitating blood clotting at wounds",
+    "option3": "Fighting bacterial and viral infections",
+    "option4": "Transporting oxygen throughout the body",
+    "correct": "Transporting oxygen throughout the body",
+    "explanation": "Red blood cells (erythrocytes) contain the iron-rich protein hemoglobin, which binds oxygen in the lungs and delivers it to tissues across the body."
+  }
+]

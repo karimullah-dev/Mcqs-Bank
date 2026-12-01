@@ -1,0 +1,308 @@
+[
+  {
+    "question": "Choose the synonym of 'Reciprocate':",
+    "option1": "Grant",
+    "option2": "Receive",
+    "option3": "Interchange",
+    "option4": "Deliver",
+    "correct": "Interchange",
+    "explanation": "To reciprocate means to respond to a gesture or action by making a corresponding one, synonymous with interchange or mutual exchange."
+  },
+  {
+    "question": "Choose the antonym of 'Meager':",
+    "option1": "Plentiful",
+    "option2": "Average",
+    "option3": "Extravagant",
+    "option4": "Excessive",
+    "correct": "Plentiful",
+    "explanation": "Meager means lacking in quantity or quality. Its direct opposite (antonym) is plentiful or abundant."
+  },
+  {
+    "question": "Choose the antonym of 'Dormant':",
+    "option1": "Active",
+    "option2": "Modern",
+    "option3": "Permanent",
+    "option4": "Transient",
+    "correct": "Active",
+    "explanation": "Dormant means having normal physical functions suspended or slowed down. The opposite is active."
+  },
+  {
+    "question": "Choose the grammatically correct sentence:",
+    "option1": "The officer gave me some useful informations about the flight.",
+    "option2": "The officer gave me an useful information about the flight.",
+    "option3": "The officer gave me useful information about the flight.",
+    "option4": "The officer gave me a useful information about the flight.",
+    "correct": "The officer gave me useful information about the flight.",
+    "explanation": "'Information' is an uncountable noun in English. It does not take an 's' at the end, nor does it take the articles 'a' or 'an'."
+  },
+  {
+    "question": "Choose the correct passive voice of: 'The FIA has registered a case against the smuggler.'",
+    "option1": "A case is registered against the smuggler by the FIA.",
+    "option2": "A case has been registered against the smuggler by the FIA.",
+    "option3": "A case has registered against the smuggler by the FIA.",
+    "option4": "A case was registered against the smuggler by the FIA.",
+    "correct": "A case has been registered against the smuggler by the FIA.",
+    "explanation": "The present perfect active voice ('has registered') changes to present perfect passive ('has been registered') in this transformation."
+  },
+  {
+    "question": "Choose the correct indirect speech of: The officer said to the passenger, 'Where is your boarding pass?'",
+    "option1": "The officer asked the passenger that where his boarding pass was.",
+    "option2": "The officer asked the passenger where his boarding pass was.",
+    "option3": "The officer asked the passenger where was his boarding pass.",
+    "option4": "The officer told the passenger where his boarding pass is.",
+    "correct": "The officer asked the passenger where his boarding pass was.",
+    "explanation": "In indirect speech, a question is reported with 'asked', the word order becomes statement order, and the tense shifts to the past."
+  },
+  {
+    "question": "Neither the passengers nor the crew ___ injured in the emergency landing.",
+    "option1": "are",
+    "option2": "were",
+    "option3": "was",
+    "option4": "have been",
+    "correct": "was",
+    "explanation": "With 'neither/nor', the verb agrees with the nearer subject. 'Crew' is a collective singular noun here, so 'was' is correct."
+  },
+  {
+    "question": "Which gas is used in the manufacture of vanaspati ghee?",
+    "option1": "Hydrogen",
+    "option2": "Carbon dioxide",
+    "option3": "Oxygen",
+    "option4": "Nitrogen",
+    "correct": "Hydrogen",
+    "explanation": "Hydrogen is used in the process of hydrogenation to convert liquid vegetable oils into solid vanaspati ghee."
+  },
+  {
+    "question": "The Marala Headworks is built on which river?",
+    "option1": "Jhelum",
+    "option2": "Ravi",
+    "option3": "Chenab",
+    "option4": "Indus",
+    "correct": "Chenab",
+    "explanation": "Marala Headworks is a major water control structure built on the River Chenab in Punjab, Pakistan."
+  },
+  {
+    "question": "Section 366-B of the Pakistan Penal Code, which appears in the Schedule of the FIA Act, 1974, relates to:",
+    "option1": "Abduction of a married woman",
+    "option2": "Trafficking of a boy for labour",
+    "option3": "Importation of a girl from a foreign country",
+    "option4": "Exportation of a girl from Pakistan",
+    "correct": "Importation of a girl from a foreign country",
+    "explanation": "Section 366-B of the PPC specifically deals with the offence of importing a girl under the age of 21 from a foreign country."
+  },
+  {
+    "question": "NACTA (National Counter Terrorism Authority) was established under the Act of:",
+    "option1": "2010",
+    "option2": "2013",
+    "option3": "2015",
+    "option4": "2018",
+    "correct": "2013",
+    "explanation": "NACTA was formally established through the NACTA Act passed by the Parliament of Pakistan in 2013."
+  },
+  {
+    "question": "The Anti-Money Laundering Act (AMLA) was passed in Pakistan in:",
+    "option1": "2000",
+    "option2": "2001",
+    "option3": "2010",
+    "option4": "2015",
+    "correct": "2010",
+    "explanation": "The Anti-Money Laundering Act (AMLA) was enacted in Pakistan in the year 2010 to combat financial crimes."
+  },
+  {
+    "question": "Which article of the Constitution of Pakistan 1973 ensures a fair trial and due process?",
+    "option1": "Article 9",
+    "option2": "Article 10",
+    "option3": "Article 10A",
+    "option4": "Article 11",
+    "correct": "Article 10A",
+    "explanation": "Article 10A was inserted via the 18th Amendment and guarantees the right to a fair trial and due process for all citizens."
+  },
+  {
+    "question": "The Universal Declaration of Human Rights (UDHR) was adopted by the UN General Assembly on:",
+    "option1": "10 March 1949",
+    "option2": "15 March 1948",
+    "option3": "10 December 1948",
+    "option4": "24 October 1945",
+    "correct": "10 December 1948",
+    "explanation": "The UDHR was adopted by the UN General Assembly in Paris on 10 December 1948 (now celebrated as Human Rights Day)."
+  },
+  {
+    "question": "What does CCTV stand for?",
+    "option1": "Close Circuit Television",
+    "option2": "Closed Circuit Television",
+    "option3": "Clamped Circuit Television",
+    "option4": "Central Control Television",
+    "correct": "Closed Circuit Television",
+    "explanation": "CCTV stands for Closed Circuit Television, a system where cameras transmit signals to a specific, limited set of monitors."
+  },
+  {
+    "question": "Aviation security in Pakistan is primarily based on the principle of:",
+    "option1": "Tangible Deterrence",
+    "option2": "Visible Deterrence",
+    "option3": "Armed Deterrence",
+    "option4": "Covert Deterrence",
+    "correct": "Visible Deterrence",
+    "explanation": "ASF operations emphasize 'Visible Deterrence' to psychologically discourage any attempts at unlawful interference."
+  },
+  {
+    "question": "Choose the synonym of 'Candid':",
+    "option1": "Secretive",
+    "option2": "Frank",
+    "option3": "Deceptive",
+    "option4": "Ambiguous",
+    "correct": "Frank",
+    "explanation": "Candid means truthful and straightforward; frank is its closest synonym."
+  },
+  {
+    "question": "Choose the antonym of 'Adherent':",
+    "option1": "Follower",
+    "option2": "Supporter",
+    "option3": "Detractor",
+    "option4": "Ally",
+    "correct": "Detractor",
+    "explanation": "An adherent is someone who supports a party or cause. A detractor is someone who criticizes or opposes it."
+  },
+  {
+    "question": "Choose the antonym of 'Equanimity':",
+    "option1": "Calmness",
+    "option2": "Composure",
+    "option3": "Agitation",
+    "option4": "Patience",
+    "correct": "Agitation",
+    "explanation": "Equanimity means mental calmness and composure. Agitation (a state of anxiety or nervous excitement) is its opposite."
+  },
+  {
+    "question": "The country that will provide natural gas to Pakistan through the TAPI pipeline is:",
+    "option1": "Iran",
+    "option2": "Russia",
+    "option3": "Turkmenistan",
+    "option4": "Qatar",
+    "correct": "Turkmenistan",
+    "explanation": "TAPI stands for Turkmenistan-Afghanistan-Pakistan-India pipeline, with Turkmenistan as the primary gas supplier."
+  },
+  {
+    "question": "The 'Kohat Tunnel Project' was completed with the financial assistance of:",
+    "option1": "China",
+    "option2": "Japan",
+    "option3": "South Korea",
+    "option4": "USA",
+    "correct": "Japan",
+    "explanation": "The Kohat Tunnel, a significant infrastructure project in Pakistan, was funded with financial assistance from the Government of Japan (JICA)."
+  },
+  {
+    "question": "Ahmed Khan Kharal of Neeli Bar was a famous:",
+    "option1": "Punjabi Poet",
+    "option2": "Freedom Fighter",
+    "option3": "Mughal Architect",
+    "option4": "Historian",
+    "correct": "Freedom Fighter",
+    "explanation": "Ahmed Khan Kharal was a renowned Punjabi Muslim freedom fighter who led the resistance against the British in the Neeli Bar region."
+  },
+  {
+    "question": "The Battle of Plassey was fought in 1757 by Robert Clive against:",
+    "option1": "Tipu Sultan",
+    "option2": "Siraj-ud-Daulah",
+    "option3": "Mir Qasim",
+    "option4": "Shah Alam II",
+    "correct": "Siraj-ud-Daulah",
+    "explanation": "The Battle of Plassey (1757) was a decisive victory for the British East India Company, led by Robert Clive, over the Nawab of Bengal, Siraj-ud-Daulah."
+  },
+  {
+    "question": "Aden is a major port city located in:",
+    "option1": "Oman",
+    "option2": "Eritrea",
+    "option3": "Yemen",
+    "option4": "Djibouti",
+    "correct": "Yemen",
+    "explanation": "Aden is a historic and strategic port city located in southern Yemen, near the Bab-el-Mandeb strait."
+  },
+  {
+    "question": "The country to the East of India that has faced internal strife involving the Rohingya Muslims is:",
+    "option1": "Cambodia",
+    "option2": "Myanmar",
+    "option3": "Laos",
+    "option4": "Thailand",
+    "correct": "Myanmar",
+    "explanation": "Myanmar (Burma), located east of India, has been the site of severe internal conflict and human rights issues involving the Rohingya Muslim minority."
+  },
+  {
+    "question": "Pakistan’s five major rivers of Punjab converge at Panjnad, which then flows into the:",
+    "option1": "Sutlej River",
+    "option2": "Chenab River",
+    "option3": "Indus River",
+    "option4": "Ravi River",
+    "correct": "Indus River",
+    "explanation": "After the five rivers merge at Panjnad, the combined water flows into the Indus River, which continues south to the Arabian Sea."
+  },
+  {
+    "question": "The former United Nations chief weapons inspector Hans Blix belongs to:",
+    "option1": "Norway",
+    "option2": "Sweden",
+    "option3": "Italy",
+    "option4": "France",
+    "correct": "Sweden",
+    "explanation": "Hans Blix, who famously led the UNMOVIC inspections in Iraq, is a Swedish diplomat and lawyer."
+  },
+  {
+    "question": "A 'Pre-emptive attack' is defined as:",
+    "option1": "An attack with chemical weapons",
+    "option2": "An attack before the enemy's attack",
+    "option3": "An attack with conventional weapons only",
+    "option4": "Diplomatic pressure on the rival country",
+    "correct": "An attack before the enemy's attack",
+    "explanation": "A pre-emptive attack is a military strike launched in anticipation of an imminent attack by the enemy, to gain a strategic advantage."
+  },
+  {
+    "question": "In South Asia, the country with the highest per capita income is:",
+    "option1": "Pakistan",
+    "option2": "India",
+    "option3": "Sri Lanka",
+    "option4": "Maldives",
+    "correct": "Maldives",
+    "explanation": "Due to its highly developed tourism industry and small population, the Maldives consistently has the highest GDP per capita in the South Asian region."
+  },
+  {
+    "question": "The Economic Cooperation Organization (ECO) secretariat is located in:",
+    "option1": "Istanbul",
+    "option2": "Tehran",
+    "option3": "Islamabad",
+    "option4": "Ashgabat",
+    "correct": "Tehran",
+    "explanation": "The headquarters and secretariat of the ECO are situated in Tehran, the capital of Iran."
+  },
+  {
+    "question": "The hottest place in Pakistan, known for extreme summer temperatures, is:",
+    "option1": "Sibi",
+    "option2": "Jacobabad",
+    "option3": "Turbat",
+    "option4": "Lahore",
+    "correct": "Jacobabad",
+    "explanation": "Jacobabad in Sindh is historically and meteorologically recorded as one of the hottest inhabited places in Pakistan and the world."
+  },
+  {
+    "question": "Which of the following rivers does NOT flow in Africa?",
+    "option1": "Nile",
+    "option2": "Congo",
+    "option3": "Zambezi",
+    "option4": "Tigris",
+    "correct": "Tigris",
+    "explanation": "The Tigris River flows through the Middle East (Turkey, Syria, Iraq), whereas the Nile, Congo, and Zambezi are major African rivers."
+  },
+  {
+    "question": "The ancient city of Byzantium is known today as:",
+    "option1": "Ankara",
+    "option2": "Istanbul",
+    "option3": "Izmir",
+    "option4": "Antalya",
+    "correct": "Istanbul",
+    "explanation": "Byzantium was renamed Constantinople by the Romans and is known as Istanbul in modern-day Turkey."
+  },
+  {
+    "question": "The headquarters of the Gulf Cooperation Council (GCC) is located in:",
+    "option1": "Doha",
+    "option2": "Kuwait City",
+    "option3": "Riyadh",
+    "option4": "Abu Dhabi",
+    "correct": "Riyadh",
+    "explanation": "The GCC secretariat and headquarters are officially located in Riyadh, Saudi Arabia."
+  }
+]

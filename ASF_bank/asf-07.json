@@ -1,0 +1,659 @@
+[
+  {
+    "question": "RESIDE (CHOOSE THE MOST APPROPRIATE SIMILAR MEANING WORD)",
+    "option1": "DWELL",
+    "option2": "MIGRATE",
+    "option3": "RECEIVE",
+    "option4": "NONE OF THESE",
+    "correct": "DWELL",
+    "explanation": "Reside means to dwell in a place permanently."
+  },
+  {
+    "question": "SERENE (CHOOSE THE MOST APPROPRIATE SIMILAR MEANING WORD)",
+    "option1": "QUICK",
+    "option2": "CALM",
+    "option3": "SUPPOSE",
+    "option4": "NONE OF THESE",
+    "correct": "CALM",
+    "explanation": "Serene means calm, peaceful, and untroubled."
+  },
+  {
+    "question": "ESTIMATE (CHOOSE THE MOST APPROPRIATE OPPOSITE MEANING WORD)",
+    "option1": "ACCURATE",
+    "option2": "DEVALUATE",
+    "option3": "SUBSTRACT",
+    "option4": "NONE OF THESE",
+    "correct": "ACCURATE",
+    "explanation": "Estimate implies a rough calculation, while accurate implies exactness."
+  },
+  {
+    "question": "TIMID (CHOOSE THE MOST APPROPRIATE OPPOSITE MEANING WORD)",
+    "option1": "WEAK",
+    "option2": "INTELLIGENT",
+    "option3": "BOLD",
+    "option4": "NONE OF THESE",
+    "correct": "BOLD",
+    "explanation": "Timid means showing a lack of courage or confidence; bold is the opposite."
+  },
+  {
+    "question": "FISH JUMPED FROM ONE POND ___ THE OTHER POND. (SELECT THE APPROPRIATE OPTION)",
+    "option1": "IN",
+    "option2": "INTO",
+    "option3": "TO",
+    "option4": "NONE OF THESE",
+    "correct": "INTO",
+    "explanation": "Movement from outside to inside requires the preposition 'into'."
+  },
+  {
+    "question": "EXAMINER MONITORED THE PAPER DISTRIBUTION ___ 10 MINUTES. (SELECT THE APPROPRIATE OPTION)",
+    "option1": "SINCE",
+    "option2": "FROM",
+    "option3": "FOR",
+    "option4": "NONE OF THESE",
+    "correct": "FOR",
+    "explanation": "'For' is used to indicate a duration of time."
+  },
+  {
+    "question": "HE HAS EXPERIENCE ___ DRIVING ALL TYPES OF MOTOR VEHICLES. (SELECT THE APPROPRIATE OPTION)",
+    "option1": "IN",
+    "option2": "TO",
+    "option3": "OF",
+    "option4": "NONE OF THESE",
+    "correct": "IN",
+    "explanation": "One has experience 'in' doing something."
+  },
+  {
+    "question": "SOUR (FIND THE SUPERLATIVE DEGREE DEGREE)",
+    "option1": "MORE SOUR",
+    "option2": "SOUREST",
+    "option3": "SOUR MOST",
+    "option4": "NONE OF THESE",
+    "correct": "SOUREST",
+    "explanation": "The superlative form of sour is sourest."
+  },
+  {
+    "question": "BITTER (FIND THE COMPARATIVE DEGREE)",
+    "option1": "BITTERER",
+    "option2": "MORE BITTER",
+    "option3": "MOST BITTER",
+    "option4": "NONE OF THESE",
+    "correct": "MORE BITTER",
+    "explanation": "For two-syllable adjectives ending in -er, -le, -ow, -y, comparative can be -er or more. 'More bitter' is standard."
+  },
+  {
+    "question": "HE SAID TO ME 'I WILL CALL YOU'. (CHANGE INTO INDIRECT SPEECH)",
+    "option1": "HE SAID TO ME THAT HE WOULD CALL ME.",
+    "option2": "HE TOLD ME THAT HE WILL CALL ME.",
+    "option3": "HE ASKED ME THAT HE WOULD CALL ME.",
+    "option4": "NONE OF THESE",
+    "correct": "HE SAID TO ME THAT HE WOULD CALL ME.",
+    "explanation": "In indirect speech, 'will' changes to 'would' and pronouns adjust accordingly."
+  },
+  {
+    "question": "HOSPITAL IS THE PLACE FOR (MEDICAL) AND SURGICAL CARE AND TREATMENT. THE WORD IN BRACKET IS ___",
+    "option1": "ADJECTIVE",
+    "option2": "ADVERB",
+    "option3": "NOUN",
+    "option4": "NONE OF THESE",
+    "correct": "ADJECTIVE",
+    "explanation": "Medical describes the type of care, so it functions as an adjective here."
+  },
+  {
+    "question": "CHOOSE THE WORD WITH CORRECT SPELLING.",
+    "option1": "SCENERW",
+    "option2": "SCENARY",
+    "option3": "CENAERY",
+    "option4": "NONE OF THESE",
+    "correct": "NONE OF THESE",
+    "explanation": "The correct spelling is 'Scenery'."
+  },
+  {
+    "question": "___ WAS THE FIRST PRESIDENT OF PAKISTAN.",
+    "option1": "ISKANDAR MIRZA",
+    "option2": "GEN AYUB KHAN",
+    "option3": "ZULFIQAR ALI BHUTTO",
+    "option4": "NONE OF THESE",
+    "correct": "ISKANDAR MIRZA",
+    "explanation": "Iskander Mirza was the first President of Pakistan (1956-1958)."
+  },
+  {
+    "question": "AIRPORTS SECURITY FORCE IS EXECUTIVE DEPARTMENT OF MINISTRY OF ___",
+    "option1": "DEFENCE",
+    "option2": "INTERIOR",
+    "option3": "TRADE AND COMMERCE",
+    "option4": "NONE OF THESE",
+    "correct": "INTERIOR",
+    "explanation": "ASF operates under the Ministry of Interior."
+  },
+  {
+    "question": "ASF UNDER ASF ACT 1975 IS RESPONSIBLE TO SAFEGUARD AVIATION INDUSTRY AGAINST ___",
+    "option1": "ACTS OF UNLAWFUL INTERFERENCE WITHIN LIMITS",
+    "option2": "AERIAL ATTACKS FROM OTHER STATES",
+    "option3": "CHEMICAL ATTACKS FROM OUTSIDE THE AIRPORTS",
+    "option4": "NONE OF THESE",
+    "correct": "ACTS OF UNLAWFUL INTERFERENCE WITHIN LIMITS",
+    "explanation": "The ASF Act 1975 mandates protection against unlawful interference within airport limits."
+  },
+  {
+    "question": "___ IS THE PRESIDENT OF BRAZIL.",
+    "option1": "SCOTT MORRISON",
+    "option2": "SEBASTIAN KURZ",
+    "option3": "JAIR BOLSONARO",
+    "option4": "NONE OF THESE",
+    "correct": "JAIR BOLSONARO",
+    "explanation": "Jair Bolsonaro was the President of Brazil during the 2022 recruitment period."
+  },
+  {
+    "question": "___ WAS THE FIRST CHIEF JUSTICE OF FEDERAL SHARIAT COURT OF PAKISTAN.",
+    "option1": "JUSTICE ABDUL RASHID",
+    "option2": "JUSTICE AFTAB HUSSAIN",
+    "option3": "JUSTICE SALAHUDDIN",
+    "option4": "NONE OF THESE",
+    "correct": "NONE OF THESE",
+    "explanation": "The first Chief Justice of the Federal Shariat Court was Justice Tanzil-ur-Rehman."
+  },
+  {
+    "question": "CAPITAL OF TAJIKISTAN IS ___",
+    "option1": "DUSHANBE",
+    "option2": "BAKU",
+    "option3": "DAMASCUS",
+    "option4": "NONE OF THESE",
+    "correct": "DUSHANBE",
+    "explanation": "Dushanbe is the capital of Tajikistan."
+  },
+  {
+    "question": "WORLD WAR-II WAS FOUGHT BETWEEN ___",
+    "option1": "1937-1945",
+    "option2": "1936-1942",
+    "option3": "1942-1947",
+    "option4": "NONE OF THESE",
+    "correct": "NONE OF THESE",
+    "explanation": "World War II was fought between 1939 and 1945."
+  },
+  {
+    "question": "LENGTH OF SILK HIGHWAY IS ___",
+    "option1": "3000 KM",
+    "option2": "6000 KM",
+    "option3": "9000 KM",
+    "option4": "NONE OF THESE",
+    "correct": "6000 KM",
+    "explanation": "The Silk Road was approximately 6,400 km long, making 6000 km the closest option."
+  },
+  {
+    "question": "THE PERIOD OF BRONZE AGE IS SPREAD BETWEEN ___",
+    "option1": "3000-100 BC",
+    "option2": "3000-3000 BC",
+    "option3": "100 BC-300 AD",
+    "option4": "NONE OF THESE",
+    "correct": "NONE OF THESE",
+    "explanation": "The Bronze Age is generally considered to be from 3300 BC to 1200 BC."
+  },
+  {
+    "question": "UNITED NATION'S SECURITY COUNCIL HAS ___ PERMANENT MEMBERS.",
+    "option1": "05",
+    "option2": "10",
+    "option3": "20",
+    "option4": "NONE OF THESE",
+    "correct": "05",
+    "explanation": "The UNSC has 5 permanent members (P5)."
+  },
+  {
+    "question": "ALL ARE OFFICIAL LANGUAGES OF UNITED NATION'S EXCEPT, ___",
+    "option1": "FRENCH",
+    "option2": "PERSIAN",
+    "option3": "ENGLISH",
+    "option4": "NONE OF THESE",
+    "correct": "PERSIAN",
+    "explanation": "The official UN languages are Arabic, Chinese, English, French, Russian, and Spanish. Persian is not one."
+  },
+  {
+    "question": "The antonym of VICARIOUS is:",
+    "option1": "Indirect",
+    "option2": "Direct",
+    "option3": "Straight",
+    "option4": "None of these",
+    "correct": "Direct",
+    "explanation": "Vicarious means experienced in the imagination through the feelings or actions of another person (indirect). The opposite is direct."
+  },
+  {
+    "question": "The antonym of TICKLISH is:",
+    "option1": "Prickly",
+    "option2": "Trying",
+    "option3": "Stable",
+    "option4": "None of these",
+    "correct": "Stable",
+    "explanation": "Ticklish can mean requiring careful handling or unstable. Stable is the opposite."
+  },
+  {
+    "question": "Idiom 'Wool gathering' means:",
+    "option1": "Dreamy imagination",
+    "option2": "Alert",
+    "option3": "Aim full",
+    "option4": "None of these",
+    "correct": "Dreamy imagination",
+    "explanation": "Wool-gathering means indulging in aimless thoughts or dreamy imagination."
+  },
+  {
+    "question": "Idiom 'Under the harrow' means:",
+    "option1": "Conquer",
+    "option2": "Protect",
+    "option3": "Amalely",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "Under the harrow means undergoing hardship or suffering. None of the options fit."
+  },
+  {
+    "question": "If you had not ___ me, I would have been in great trouble.",
+    "option1": "Help",
+    "option2": "Trying",
+    "option3": "Helped",
+    "option4": "None of these",
+    "correct": "Helped",
+    "explanation": "Third conditional structure requires the past participle 'helped'."
+  },
+  {
+    "question": "The dispute can easily be settled between you and ___.",
+    "option1": "I",
+    "option2": "We",
+    "option3": "Me",
+    "option4": "None of these",
+    "correct": "Me",
+    "explanation": "The objective pronoun 'me' is required after the preposition 'between'."
+  },
+  {
+    "question": "The synonym of PRISTINE is:",
+    "option1": "Traditional",
+    "option2": "Expensive",
+    "option3": "Original",
+    "option4": "None of these",
+    "correct": "Original",
+    "explanation": "Pristine means in its original condition; unspoiled."
+  },
+  {
+    "question": "The synonym of EXONERATE is:",
+    "option1": "Charge",
+    "option2": "Absolve",
+    "option3": "Convict",
+    "option4": "None of these",
+    "correct": "Absolve",
+    "explanation": "Exonerate means to absolve someone from blame for a fault or wrongdoing."
+  },
+  {
+    "question": "Who won the FIFA World Cup 2022?",
+    "option1": "Argentina",
+    "option2": "Spain",
+    "option3": "Germany",
+    "option4": "None of these",
+    "correct": "Argentina",
+    "explanation": "Argentina won the 2022 FIFA World Cup."
+  },
+  {
+    "question": "The Indus Water Treaty between India and Pakistan was brokered by the:",
+    "option1": "IMF",
+    "option2": "World Bank",
+    "option3": "Asian Development Bank",
+    "option4": "None of these",
+    "correct": "World Bank",
+    "explanation": "The World Bank brokered the Indus Waters Treaty in 1960."
+  },
+  {
+    "question": "It is nothing ___ but pride.",
+    "option1": "Else",
+    "option2": "Either",
+    "option3": "Neither",
+    "option4": "None of these",
+    "correct": "Else",
+    "explanation": "The phrase is 'nothing else but'."
+  },
+  {
+    "question": "His proposal fell out for ___ of support.",
+    "option1": "Require",
+    "option2": "Need",
+    "option3": "Demand",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "The correct idiom is 'for want of support'. 'Need' is close but 'want' is the specific word used in this idiom meaning lack."
+  },
+  {
+    "question": "Who coined the name United Nations?",
+    "option1": "Franklin D. Roosevelt",
+    "option2": "Winston Churchill",
+    "option3": "Trygve Lie",
+    "option4": "None of these",
+    "correct": "Franklin D. Roosevelt",
+    "explanation": "Franklin D. Roosevelt coined the term 'United Nations'."
+  },
+  {
+    "question": "The most abundant metal in the Earth's crust is:",
+    "option1": "Iron",
+    "option2": "Silicon",
+    "option3": "Carbon",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "Aluminum is the most abundant metal in the Earth's crust. Silicon is a metalloid."
+  },
+  {
+    "question": "The term of OIC Secretary General is:",
+    "option1": "3 years",
+    "option2": "4 years",
+    "option3": "5 years",
+    "option4": "None of these",
+    "correct": "4 years",
+    "explanation": "The term of the OIC Secretary General is 4 years."
+  },
+  {
+    "question": "Tipu Sultan had diplomatic relations with which French king?",
+    "option1": "Napoleon",
+    "option2": "Charles",
+    "option3": "Henry II",
+    "option4": "None of these",
+    "correct": "Napoleon",
+    "explanation": "Tipu Sultan sought an alliance with Napoleon Bonaparte."
+  },
+  {
+    "question": "Adam's Peak is located in which country?",
+    "option1": "Thailand",
+    "option2": "Sri Lanka",
+    "option3": "Cambodia",
+    "option4": "None of these",
+    "correct": "Sri Lanka",
+    "explanation": "Adam's Peak (Sri Pada) is a mountain in Sri Lanka."
+  },
+  {
+    "question": "1 BTU is equal to ___ Joules.",
+    "option1": "1060",
+    "option2": "1100",
+    "option3": "1200",
+    "option4": "None of these",
+    "correct": "1060",
+    "explanation": "1 BTU is approximately 1055 Joules, so 1060 is the closest option."
+  },
+  {
+    "question": "Who invented the steam engine?",
+    "option1": "James Watt",
+    "option2": "Faraday",
+    "option3": "Besel",
+    "option4": "None of these",
+    "correct": "James Watt",
+    "explanation": "James Watt is credited with inventing the modern steam engine (improving Newcomen's engine)."
+  },
+  {
+    "question": "If a large number of people suffer from a disease at one place and time, it is known as:",
+    "option1": "Pandemic",
+    "option2": "Epidemic",
+    "option3": "Endemic",
+    "option4": "None of these",
+    "correct": "Epidemic",
+    "explanation": "An epidemic is a widespread occurrence of an infectious disease in a community at a particular time."
+  },
+  {
+    "question": "Hemoglobin in blood is a complex protein rich in:",
+    "option1": "Iron (Fe)",
+    "option2": "Gold (Au)",
+    "option3": "Copper (Cu)",
+    "option4": "None of these",
+    "correct": "Iron (Fe)",
+    "explanation": "Hemoglobin contains iron, which binds to oxygen."
+  },
+  {
+    "question": "The unit of frequency is:",
+    "option1": "Metre",
+    "option2": "Metre per second",
+    "option3": "Hertz",
+    "option4": "None of these",
+    "correct": "Hertz",
+    "explanation": "Hertz (Hz) is the SI unit of frequency."
+  },
+  {
+    "question": "Cholera is caused by ___.",
+    "option1": "Virus",
+    "option2": "Fungal",
+    "option3": "Bacteria",
+    "option4": "None of these",
+    "correct": "Bacteria",
+    "explanation": "Cholera is caused by the bacterium Vibrio cholerae."
+  },
+  {
+    "question": "Gandhara civilization is in ___.",
+    "option1": "Iran",
+    "option2": "Pakistan",
+    "option3": "Afghanistan",
+    "option4": "None of these",
+    "correct": "Pakistan",
+    "explanation": "The Gandhara civilization was centered in the Peshawar Valley of modern-day Pakistan."
+  },
+  {
+    "question": "Objectives Resolution was passed in:",
+    "option1": "March 1949",
+    "option2": "April 1949",
+    "option3": "May 1949",
+    "option4": "None of these",
+    "correct": "March 1949",
+    "explanation": "The Objectives Resolution was passed on March 12, 1949."
+  },
+  {
+    "question": "Identify the Viceroy who made the 'August Offer' in 1940?",
+    "option1": "Lord Wavell",
+    "option2": "Lord Linlithgow",
+    "option3": "Lord Ripon",
+    "option4": "None of these",
+    "correct": "Lord Linlithgow",
+    "explanation": "Lord Linlithgow made the August Offer in 1940."
+  },
+  {
+    "question": "The quantity of fresh water present on earth is only about:",
+    "option1": "0.04%",
+    "option2": "2.5%",
+    "option3": "2.2%",
+    "option4": "None of these",
+    "correct": "2.5%",
+    "explanation": "About 2.5% to 3% of Earth's water is fresh water."
+  },
+  {
+    "question": "The shape of our Milky Way galaxy is:",
+    "option1": "Spiral",
+    "option2": "Elliptical",
+    "option3": "Lenticular",
+    "option4": "None of these",
+    "correct": "Spiral",
+    "explanation": "The Milky Way is a barred spiral galaxy."
+  },
+  {
+    "question": "The name of the daughter of Quaid-e-Azam was:",
+    "option1": "Maryam",
+    "option2": "Dina",
+    "option3": "Khadija",
+    "option4": "None of these",
+    "correct": "Dina",
+    "explanation": "Quaid-e-Azam's daughter was Dina Wadia."
+  },
+  {
+    "question": "Which city of Punjab is known for handierfla, glazed pottery, and camel skin work?",
+    "option1": "Bahawalpur",
+    "option2": "Multan",
+    "option3": "Gujranwala",
+    "option4": "None of these",
+    "correct": "Multan",
+    "explanation": "Multan is famous for its handicrafts, glazed pottery (blue pottery), and camel skin work."
+  },
+  {
+    "question": "1962 elections in Pakistan were of which type?",
+    "option1": "Direct",
+    "option2": "Indirect",
+    "option3": "General",
+    "option4": "None of these",
+    "correct": "Indirect",
+    "explanation": "The 1962 elections were based on the Basic Democracies system, which was an indirect electoral college system."
+  },
+  {
+    "question": "Aga Khan University was founded in:",
+    "option1": "1975",
+    "option2": "1979",
+    "option3": "1985",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "Aga Khan University was founded in 1983."
+  },
+  {
+    "question": "Delhi pact was signed between Nehru and Liaquat Ali Khan in:",
+    "option1": "1955",
+    "option2": "1916",
+    "option3": "1928",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "The Liaquat-Nehru Pact (Delhi Pact) was signed in 1950."
+  },
+  {
+    "question": "The youngest mountain range on the earth is:",
+    "option1": "Hindu Kush",
+    "option2": "Karakoram",
+    "option3": "Himalayas",
+    "option4": "None of these",
+    "correct": "Himalayas",
+    "explanation": "The Himalayas are the youngest fold mountain range in the world."
+  },
+  {
+    "question": "Shah Abdul Latif wrote his poetry in:",
+    "option1": "Punjabi",
+    "option2": "Pushto",
+    "option3": "Balochi",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "Shah Abdul Latif Bhittai wrote in Sindhi."
+  },
+  {
+    "question": "The world's second-highest peak K-2 is located in:",
+    "option1": "Karakoram Range",
+    "option2": "Himalayan Range",
+    "option3": "Kohistan Range",
+    "option4": "None of these",
+    "correct": "Karakoram Range",
+    "explanation": "K-2 is located in the Karakoram range."
+  },
+  {
+    "question": "The direction of Hindu Kush is from:",
+    "option1": "North-West",
+    "option2": "South-West",
+    "option3": "North East",
+    "option4": "None of these",
+    "correct": "North East",
+    "explanation": "The Hindu Kush range extends from the Pamir Knot (North East) towards Afghanistan (South West)."
+  },
+  {
+    "question": "What is the maximum height of Kirthar Range?",
+    "option1": "2150 metres",
+    "option2": "2900 metres",
+    "option3": "2275 metres",
+    "option4": "None of these",
+    "correct": "2275 metres",
+    "explanation": "The highest peak of the Kirthar Range is Zardak Peak at approximately 2,275 metres."
+  },
+  {
+    "question": "'Talees ki Majlis-e-Shura' is a poem written by:",
+    "option1": "Allama Iqbal",
+    "option2": "Akbar Allahabadi",
+    "option3": "Anwar Masood",
+    "option4": "None of these",
+    "correct": "Akbar Allahabadi",
+    "explanation": "Akbar Allahabadi wrote the poem 'Talees ki Majlis-e-Shura'."
+  },
+  {
+    "question": "Allama Muhammad Iqbal joined Muslim League in:",
+    "option1": "1916",
+    "option2": "1920",
+    "option3": "1923",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "Allama Iqbal joined the Muslim League in 1908 (London branch) or 1913 (India branch). Neither 1916, 1920, nor 1923 fits perfectly, though 1913 is closest to options. Usually 1908 is cited for initial joining."
+  },
+  {
+    "question": "What percentage of 720 is 36?",
+    "option1": "5%",
+    "option2": "10%",
+    "option3": "15%",
+    "option4": "None of these",
+    "correct": "5%",
+    "explanation": "(36 / 720) * 100 = 5%."
+  },
+  {
+    "question": "In a dairy farm, 40 cows eat 40 bags of husk in 40 days. In how many days will one cow eat one bag of husk?",
+    "option1": "1 day",
+    "option2": "20 days",
+    "option3": "40 days",
+    "option4": "None of these",
+    "correct": "40 days",
+    "explanation": "If 40 cows eat 40 bags in 40 days, then 1 cow eats 1 bag in 40 days."
+  },
+  {
+    "question": "If the cost of a loaf is Rs 5.50, what is the cost of 2½ loaves of bread?",
+    "option1": "Rs 15.75",
+    "option2": "Rs 11.75",
+    "option3": "Rs 13.75",
+    "option4": "None of these",
+    "correct": "Rs 13.75",
+    "explanation": "5.50 * 2.5 = 13.75."
+  },
+  {
+    "question": "A is B's sister, C is B's mother, D is C's father, E is D's mother. Then how is A related to D?",
+    "option1": "Grand Father",
+    "option2": "Daughter",
+    "option3": "Grand Daughter",
+    "option4": "None of these",
+    "correct": "Grand Daughter",
+    "explanation": "D is C's father (Grandfather of A). A is female (sister of B). So A is the Grand Daughter of D."
+  },
+  {
+    "question": "Which is the greatest number?",
+    "option1": "1/4 of 236",
+    "option2": "1/16 of 1028",
+    "option3": "1/3 of 741",
+    "option4": "None of these",
+    "correct": "1/3 of 741",
+    "explanation": "1/4 of 236 = 59. 1/16 of 1028 = 64.25. 1/3 of 741 = 247. 247 is the greatest."
+  },
+  {
+    "question": "The battle of 'Badr' occurred in:",
+    "option1": "1 Hijri",
+    "option2": "2 Hijri",
+    "option3": "10 Hijri",
+    "option4": "None of these",
+    "correct": "2 Hijri",
+    "explanation": "The Battle of Badr took place in 2 Hijri (624 CE)."
+  },
+  {
+    "question": "4 mat weavers can weave 4 mats in 4 days. At the same rate, how many mats would be woven by 8 mat weavers?",
+    "option1": "12",
+    "option2": "14",
+    "option3": "16",
+    "option4": "None of these",
+    "correct": "16",
+    "explanation": "4 weavers weave 4 mats in 4 days -> 1 weaver weaves 1 mat in 4 days. 8 weavers weave 8 mats in 4 days. To get 16 mats, it would take 8 days. Assuming the question implies 'in 8 days' based on the options, the answer is 16."
+  },
+  {
+    "question": "'Salat-e-Istisqa' is offered on the occasion of:",
+    "option1": "Shortage of rain",
+    "option2": "Solar eclipse",
+    "option3": "Famine",
+    "option4": "None of these",
+    "correct": "Shortage of rain",
+    "explanation": "Salat-e-Istisqa is the prayer for rain."
+  },
+  {
+    "question": "The book revealed on Hazrat Daud (AS) was:",
+    "option1": "Zaboor",
+    "option2": "Taurat",
+    "option3": "Injeel",
+    "option4": "None of these",
+    "correct": "Zaboor",
+    "explanation": "The Zaboor (Psalms) was revealed to Hazrat Daud (AS)."
+  },
+  {
+    "question": "5 men can do work in 50 days. How long will it take 3 men to complete the work?",
+    "option1": "83 days",
+    "option2": "85 days",
+    "option3": "90 days",
+    "option4": "None of these",
+    "correct": "83 days",
+    "explanation": "Total work = 5 * 50 = 250 man-days. Time for 3 men = 250 / 3 = 83.33 days."
+  }
+]

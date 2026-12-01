@@ -1,0 +1,452 @@
+[
+  {
+    "question": "The opponent ran him _______ in public.",
+    "option1": "off",
+    "option2": "over",
+    "option3": "for",
+    "option4": "on",
+    "correct": "over",
+    "explanation": "'Ran him over' implies defeating him thoroughly or physically running over, though 'ran him down' (criticize) is also common. Given options, 'over' fits best in a competitive or physical context."
+  },
+  {
+    "question": "He struggled and gained a victory _______ his enemies.",
+    "option1": "with",
+    "option2": "at",
+    "option3": "over",
+    "option4": "between",
+    "correct": "over",
+    "explanation": "One gains victory 'over' an enemy."
+  },
+  {
+    "question": "The supervisor thought _______ the most suitable person to do the job.",
+    "option1": "over",
+    "option2": "at",
+    "option3": "of",
+    "option4": "out",
+    "correct": "of",
+    "explanation": "'Thought of' means to consider or have in mind."
+  },
+  {
+    "question": "Once he came _______ his senses, he understood the logic.",
+    "option1": "in",
+    "option2": "forward",
+    "option3": "to",
+    "option4": "on",
+    "correct": "to",
+    "explanation": "'Come to one's senses' is an idiom meaning to regain consciousness or rationality."
+  },
+  {
+    "question": "A good tree _______ good fruit.",
+    "option1": "brings forth",
+    "option2": "brings in",
+    "option3": "brings out",
+    "option4": "brings away",
+    "correct": "brings forth",
+    "explanation": "'Brings forth' means to produce or yield (fruit/results)."
+  },
+  {
+    "question": "The thief _______ his house last night.",
+    "option1": "broke away",
+    "option2": "broke into",
+    "option3": "broke forth",
+    "option4": "broke off",
+    "correct": "broke into",
+    "explanation": "'Broke into' means to enter a building illegally by force."
+  },
+  {
+    "question": "Tentative (Choose the most appropriate similar word)",
+    "option1": "Tested",
+    "option2": "Mercenary",
+    "option3": "Experimental",
+    "option4": "None of these",
+    "correct": "Experimental",
+    "explanation": "Tentative means not certain or fixed; provisional. Experimental is similar in the sense of being a trial."
+  },
+  {
+    "question": "Rising prices _______ immediate measures.",
+    "option1": "call forth",
+    "option2": "call over",
+    "option3": "call in",
+    "option4": "call for",
+    "correct": "call for",
+    "explanation": "'Call for' means to require or demand."
+  },
+  {
+    "question": "Laudable (Choose the most appropriate similar word)",
+    "option1": "Recrenable",
+    "option2": "Hurt",
+    "option3": "Praiseworthy",
+    "option4": "None of these",
+    "correct": "Praiseworthy",
+    "explanation": "Laudable means deserving praise and commendation."
+  },
+  {
+    "question": "Key (Choose the most appropriate similar word)",
+    "option1": "Solution",
+    "option2": "Akin",
+    "option3": "Unrelated",
+    "option4": "None of these",
+    "correct": "Solution",
+    "explanation": "A key can be the solution to a problem or puzzle."
+  },
+  {
+    "question": "Paternity (Choose the most appropriate opposite word)",
+    "option1": "Posterity",
+    "option2": "Successors",
+    "option3": "Ancestors",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "Paternity means fatherhood. The opposite is Maternity. None of the options fit perfectly as a direct antonym."
+  },
+  {
+    "question": "Cajole (Choose the most appropriate opposite word)",
+    "option1": "Dissuade",
+    "option2": "Detract",
+    "option3": "Disclose",
+    "option4": "None of these",
+    "correct": "Dissuade",
+    "explanation": "Cajole means to persuade someone to do something. Dissuade means to persuade someone not to do something."
+  },
+  {
+    "question": "What is the height of the wickets used in the game of cricket in inches?",
+    "option1": "26 inches",
+    "option2": "27 inches",
+    "option3": "28 inches",
+    "option4": "None of these",
+    "correct": "28 inches",
+    "explanation": "The stumps (wickets) are 28 inches (71.1 cm) tall."
+  },
+  {
+    "question": "Insatiable (Choose the most appropriate opposite word)",
+    "option1": "Satisfied",
+    "option2": "Greedy",
+    "option3": "Glowing",
+    "option4": "None of these",
+    "correct": "Satisfied",
+    "explanation": "Insatiable means impossible to satisfy. Satisfied is the opposite."
+  },
+  {
+    "question": "Jahangir Khan won _______ Squash Championship for 10 times.",
+    "option1": "World Open",
+    "option2": "British Open",
+    "option3": "Olympics",
+    "option4": "None of these",
+    "correct": "World Open",
+    "explanation": "Jahangir Khan won the World Open Squash Championship 10 times."
+  },
+  {
+    "question": "Nanga Parbat, the 9th highest peak of the World, is in which mountain range?",
+    "option1": "Himalaya",
+    "option2": "Karakoram",
+    "option3": "Hindu Kush",
+    "option4": "None of these",
+    "correct": "Himalaya",
+    "explanation": "Nanga Parbat is part of the Himalayan range."
+  },
+  {
+    "question": "Lack of vitamin D can cause _______",
+    "option1": "Kidney stones",
+    "option2": "Muscle spasm",
+    "option3": "Bone problems",
+    "option4": "None of these",
+    "correct": "Bone problems",
+    "explanation": "Vitamin D deficiency leads to rickets in children and osteomalacia in adults (bone problems)."
+  },
+  {
+    "question": "'Kapra ka Phool' is written by:",
+    "option1": "Khadija Mastoor",
+    "option2": "Snadat Hassan Manto",
+    "option3": "Allama Iqbal",
+    "option4": "None of these",
+    "correct": "Khadija Mastoor",
+    "explanation": "'Kapra ka Phool' is a famous short story by Khadija Mastoor."
+  },
+  {
+    "question": "One inch is equal to _______",
+    "option1": "2.34 CM",
+    "option2": "2.44 CM",
+    "option3": "2.54 CM",
+    "option4": "None of these",
+    "correct": "2.54 CM",
+    "explanation": "1 inch is exactly 2.54 centimeters."
+  },
+  {
+    "question": "There are _______ official languages of United Nations.",
+    "option1": "3",
+    "option2": "5",
+    "option3": "7",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "There are 6 official languages of the UN (Arabic, Chinese, English, French, Russian, Spanish)."
+  },
+  {
+    "question": "Dome of the Rock is located in",
+    "option1": "Jerusalem",
+    "option2": "Lebanon",
+    "option3": "Jordan",
+    "option4": "None of these",
+    "correct": "Jerusalem",
+    "explanation": "The Dome of the Rock is an Islamic shrine located on the Temple Mount in the Old City of Jerusalem."
+  },
+  {
+    "question": "What is the total length of coastline of Pakistan?",
+    "option1": "1020 km",
+    "option2": "1046 km",
+    "option3": "1095 km",
+    "option4": "None of these",
+    "correct": "1046 km",
+    "explanation": "The coastline of Pakistan is approximately 1046 km long."
+  },
+  {
+    "question": "Study of Life in outer space is known as",
+    "option1": "Endo biology",
+    "option2": "Exobiology",
+    "option3": "Enter biology",
+    "option4": "None of these",
+    "correct": "Exobiology",
+    "explanation": "Exobiology (or astrobiology) is the study of life in outer space."
+  },
+  {
+    "question": "How many countries are members of SAARC?",
+    "option1": "6",
+    "option2": "8",
+    "option3": "10",
+    "option4": "None of these",
+    "correct": "8",
+    "explanation": "SAARC has 8 member states."
+  },
+  {
+    "question": "Which is the oldest organization of the world?",
+    "option1": "UN",
+    "option2": "African Unity",
+    "option3": "League of Nations",
+    "option4": "None of these",
+    "correct": "League of Nations",
+    "explanation": "The League of Nations (1920) is older than the UN (1945) and African Union (2002)."
+  },
+  {
+    "question": "What is the name for a webpage address, select from following?",
+    "option1": "Directory",
+    "option2": "Domain",
+    "option3": "URL",
+    "option4": "None of these",
+    "correct": "URL",
+    "explanation": "URL stands for Uniform Resource Locator, which is the web address."
+  },
+  {
+    "question": "The largest ocean of the world is",
+    "option1": "Indian Ocean",
+    "option2": "Arctic Ocean",
+    "option3": "Atlantic Ocean",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "The Pacific Ocean is the largest ocean."
+  },
+  {
+    "question": "Rocks that contain fossils are",
+    "option1": "Familiant rocks",
+    "option2": "Monzonite rocks",
+    "option3": "Sedimentary rocks",
+    "option4": "None of these",
+    "correct": "Sedimentary rocks",
+    "explanation": "Fossils are primarily found in sedimentary rocks."
+  },
+  {
+    "question": "Sir Ganga Ram, in whose name the Ganga Ram Hospital exists in Lahore, was by education a/an",
+    "option1": "Doctor",
+    "option2": "Lawyer",
+    "option3": "Engineer",
+    "option4": "None of these",
+    "correct": "Engineer",
+    "explanation": "Sir Ganga Ram was a civil engineer."
+  },
+  {
+    "question": "The idea of Civil Defence originated from?",
+    "option1": "WWII",
+    "option2": "French Revolution",
+    "option3": "WWI",
+    "option4": "None of these",
+    "correct": "WWI",
+    "explanation": "Civil defence concepts originated during World War I due to aerial bombing."
+  },
+  {
+    "question": "The length of LOC (Line of Control) in Kashmir is about",
+    "option1": "600 km",
+    "option2": "720 km",
+    "option3": "780 km",
+    "option4": "None of these",
+    "correct": "780 km",
+    "explanation": "The Line of Control is approximately 740-780 km long."
+  },
+  {
+    "question": "When the Shimla Accord was signed?",
+    "option1": "January 1970",
+    "option2": "March 1971",
+    "option3": "July 1972",
+    "option4": "None of these",
+    "correct": "July 1972",
+    "explanation": "The Simla Agreement was signed on July 2, 1972."
+  },
+  {
+    "question": "S.H.O. is an abbreviation of",
+    "option1": "Senior House Officer",
+    "option2": "Station House Officer",
+    "option3": "Superior House Officer",
+    "option4": "None of these",
+    "correct": "Station House Officer",
+    "explanation": "SHO stands for Station House Officer in police terminology."
+  },
+  {
+    "question": "Presidential form of government was introduced under the Constitution of",
+    "option1": "1956",
+    "option2": "1962",
+    "option3": "1973",
+    "option4": "None of these",
+    "correct": "1962",
+    "explanation": "The 1962 Constitution of Pakistan introduced a presidential system."
+  },
+  {
+    "question": "Which area of Punjab with Muslim majority was awarded to India by the Boundary Commission in 1947?",
+    "option1": "Firozpur",
+    "option2": "Jalandhur",
+    "option3": "Amritsar",
+    "option4": "None of these",
+    "correct": "Firozpur",
+    "explanation": "Firozpur district had a Muslim majority but was awarded to India. (Gurdaspur is also a famous case, but Firozpur fits the options)."
+  },
+  {
+    "question": "Gomal University is in",
+    "option1": "Dera Ismail Khan",
+    "option2": "Peshawar",
+    "option3": "Quetta",
+    "option4": "None of these",
+    "correct": "Dera Ismail Khan",
+    "explanation": "Gomal University is located in Dera Ismail Khan, KPK."
+  },
+  {
+    "question": "Sher Shah Suri died in",
+    "option1": "1540 AD",
+    "option2": "1550 AD",
+    "option3": "1560 AD",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "Sher Shah Suri died in 1545 AD."
+  },
+  {
+    "question": "Who became the Governor General of Pakistan after the death of Quaid-e-Azam Muhammad Ali Jinnah?",
+    "option1": "Liaquat Ali Khan",
+    "option2": "Khwaja Nazimuddin",
+    "option3": "Ghulam Mohammad",
+    "option4": "None of these",
+    "correct": "Khwaja Nazimuddin",
+    "explanation": "Khwaja Nazimuddin became the second Governor General after Jinnah's death."
+  },
+  {
+    "question": "Sultan Mahmood Ghaznavi's hometown was",
+    "option1": "Nishapur",
+    "option2": "Ghazni",
+    "option3": "Samarkand",
+    "option4": "None of these",
+    "correct": "Ghazni",
+    "explanation": "Mahmud of Ghazni was the ruler of the Ghaznavid Empire, centered in Ghazni."
+  },
+  {
+    "question": "Aurangzeb Alamgir built Badshahi Mosque at",
+    "option1": "Lahore",
+    "option2": "Thatta",
+    "option3": "Delhi",
+    "option4": "None of these",
+    "correct": "Lahore",
+    "explanation": "The Badshahi Mosque was built by Aurangzeb in Lahore."
+  },
+  {
+    "question": "50 miles is equal to how many kilometers?",
+    "option1": "79",
+    "option2": "80",
+    "option3": "81",
+    "option4": "None of these",
+    "correct": "80",
+    "explanation": "1 mile is approx 1.609 km. 50 * 1.609 = 80.45 km. 80 is the closest option."
+  },
+  {
+    "question": "The number, whose 3% is 60, is",
+    "option1": "2000",
+    "option2": "3000",
+    "option3": "6000",
+    "option4": "None of these",
+    "correct": "2000",
+    "explanation": "3% of X = 60 => 0.03X = 60 => X = 2000."
+  },
+  {
+    "question": "If 15 men can manufacture 27 baskets in an hour, how many baskets would 45 men can manufacture in 40 minutes?",
+    "option1": "54",
+    "option2": "50",
+    "option3": "45",
+    "option4": "None of these",
+    "correct": "54",
+    "explanation": "15 men -> 27 baskets/60 min. 45 men (3x men) -> 81 baskets/60 min. In 40 mins (2/3 hour): 81 * (2/3) = 54 baskets."
+  },
+  {
+    "question": "Multiply: 9.5 x 4 =",
+    "option1": "36.5",
+    "option2": "37.5",
+    "option3": "38.5",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "9.5 * 4 = 38.0. This is not in the options."
+  },
+  {
+    "question": "_______ is the fundamental document of aviation security applied across the world.",
+    "option1": "11",
+    "option2": "13",
+    "option3": "15",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "Annex 17 to the Chicago Convention is the fundamental document for aviation security. The options are numbers, likely referring to Annex numbers but 17 is missing."
+  },
+  {
+    "question": "5 men can do a work in 50 days. How long will it take 3 men to complete the work?",
+    "option1": "83 days",
+    "option2": "85 days",
+    "option3": "90 days",
+    "option4": "None of these",
+    "correct": "83 days",
+    "explanation": "Total work = 5 * 50 = 250 man-days. Time for 3 men = 250 / 3 = 83.33 days."
+  },
+  {
+    "question": "When did Fasting become a Farz (obligation) in Islam?",
+    "option1": "2 AH",
+    "option2": "3 AH",
+    "option3": "4 AH",
+    "option4": "None of these",
+    "correct": "2 AH",
+    "explanation": "Fasting in Ramadan was made obligatory in the 2nd year of Hijri."
+  },
+  {
+    "question": "The name of the third Kalimah is",
+    "option1": "Kalimah-e-Tayyaba",
+    "option2": "Kalimah-e-Tauheed",
+    "option3": "Kalimah-e-Tamjeed",
+    "option4": "None of these",
+    "correct": "Kalimah-e-Tamjeed",
+    "explanation": "The third Kalimah is Tamjeed (SubhanAllahi walhamdu lillahi...)."
+  },
+  {
+    "question": "Which of the followings divine book is called the 'Old Testament'?",
+    "option1": "Zuboor",
+    "option2": "Taurat",
+    "option3": "Injeel",
+    "option4": "None of these",
+    "correct": "Taurat",
+    "explanation": "The Taurat (Torah) corresponds to the Old Testament (specifically the first five books)."
+  },
+  {
+    "question": "The Islamic calendar started in the year",
+    "option1": "622 AD",
+    "option2": "620 AD",
+    "option3": "611 AD",
+    "option4": "None of these",
+    "correct": "622 AD",
+    "explanation": "The Islamic calendar (Hijri) starts from 622 AD, the year of the Hijrah (migration) to Medina."
+  }
+]

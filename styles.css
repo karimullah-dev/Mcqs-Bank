@@ -226,6 +226,11 @@ p {
   background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
 }
 
+.tile-rose {
+  color: #881337;
+  background: linear-gradient(135deg, #fecdd3 0%, #fda4af 100%);
+}
+
 .tile-content {
   display: flex;
   flex-direction: column;
@@ -247,7 +252,8 @@ p {
 .tile-green .tile-tag,
 .tile-orange .tile-tag,
 .tile-purple .tile-tag,
-.tile-teal .tile-tag {
+.tile-teal .tile-tag,
+.tile-rose .tile-tag {
   background: rgba(15, 23, 42, 0.08);
 }
 
@@ -279,7 +285,8 @@ p {
 .tile-green .tile-progress,
 .tile-orange .tile-progress,
 .tile-purple .tile-progress,
-.tile-teal .tile-progress {
+.tile-teal .tile-progress,
+.tile-rose .tile-progress {
   background: rgba(255, 255, 255, 0.55);
 }
 
@@ -2024,6 +2031,17 @@ html[data-theme="dark"] .tile-slate {
   color: #f8fafc;
 }
 
+html[data-theme="dark"] .tile-rose {
+  background: linear-gradient(135deg, #881337 0%, #be123c 100%);
+  color: #fff1f2;
+}
+
+html[data-theme="dark"] .tile-rose .tile-tag,
+html[data-theme="dark"] .tile-rose .tile-progress {
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff1f2;
+}
+
 html[data-theme="dark"] .tile-progress.has-progress {
   background: rgba(255, 255, 255, 0.95);
   color: #0f172a;
@@ -3748,6 +3766,18 @@ html[data-theme="dark"] .topbar-badge {
   border: 1px solid rgba(71, 85, 105, 0.18);
 }
 
+.tile-rose {
+  background: linear-gradient(135deg, #fff5f7 0%, #ffe8ee 100%);
+  border: 1px solid #fecdd3;
+  color: #1e293b;
+}
+.tile-rose .tile-tag,
+.tile-rose .tile-progress {
+  background: rgba(225, 29, 72, 0.1);
+  color: #be123c;
+  border: 1px solid rgba(225, 29, 72, 0.18);
+}
+
 .tile-progress.has-progress {
   background: #ffffff !important;
   color: #1e293b !important;
@@ -3911,6 +3941,18 @@ html[data-theme="dark"] .tile-slate .tile-progress {
   border: 1px solid rgba(148, 163, 184, 0.28);
 }
 
+html[data-theme="dark"] .tile-rose {
+  background: linear-gradient(135deg, #2a1620 0%, #361b28 100%);
+  border: 1px solid #7a2d4c;
+  color: #f1f5f9;
+}
+html[data-theme="dark"] .tile-rose .tile-tag,
+html[data-theme="dark"] .tile-rose .tile-progress {
+  background: rgba(244, 63, 94, 0.18);
+  color: #fda4af;
+  border: 1px solid rgba(251, 113, 133, 0.28);
+}
+
 html[data-theme="dark"] .tile-progress.has-progress {
   background: rgba(241, 245, 249, 0.92) !important;
   color: #1e293b !important;
@@ -3953,7 +3995,7 @@ html[data-theme="dark"] .mp-paper-title {
 
 .hub-cards-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 

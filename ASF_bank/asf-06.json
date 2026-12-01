@@ -1,0 +1,245 @@
+[
+  {
+    "question": "At an airport, a boarding pass is issued to a passenger after he has:",
+    "option1": "Completed check-in formalities",
+    "option2": "Passed through immigration only",
+    "option3": "Collected his baggage",
+    "option4": "Boarded the aircraft",
+    "correct": "Completed check-in formalities",
+    "explanation": "A boarding pass is issued after check-in formalities are completed, not after immigration, baggage collection, or boarding."
+  },
+  {
+    "question": "Choose the correct antonym of 'Ancient':",
+    "option1": "Antique",
+    "option2": "Modern",
+    "option3": "Old",
+    "option4": "Aged",
+    "correct": "Modern",
+    "explanation": "The antonym of ancient is modern, while antique, old, and aged are similar in meaning to ancient."
+  },
+  {
+    "question": "Choose the correct antonym of 'Cruel':",
+    "option1": "Kind",
+    "option2": "Rude",
+    "option3": "Mean",
+    "option4": "Harsh",
+    "correct": "Kind",
+    "explanation": "Cruel means unkind, so its antonym is 'Kind', while 'Rude', 'Mean', and 'Harsh' are all close in meaning to cruel."
+  },
+  {
+    "question": "The first revealed verses of the Holy Quran belong to which Surah?",
+    "option1": "Surah Yaseen",
+    "option2": "Surah Al-Baqarah",
+    "option3": "Surah Al-Fatiha",
+    "option4": "Surah Al-Alaq",
+    "correct": "Surah Al-Alaq",
+    "explanation": "The first revealed verses of the Holy Quran belong to Surah Al-Alaq, beginning with 'Iqra', while Al-Fatiha is the opening chapter."
+  },
+  {
+    "question": "اردو قوائد کے رو سے لفظ 'محافظ' کا ہم معنی (متضاد نہیں، ہم معنی) کیا ہے؟",
+    "option1": "مجرم",
+    "option2": "نگہبان / پاسبان",
+    "option3": "مسافر",
+    "option4": "تاجر",
+    "correct": "نگہبان / پاسبان",
+    "explanation": "The word 'Muhafiz' means a guard or protector, so 'Nigehban / Pasban' is its synonym."
+  },
+  {
+    "question": "The Earth takes ___ to complete one revolution around the Sun.",
+    "option1": "One day",
+    "option2": "One week",
+    "option3": "One month",
+    "option4": "One year",
+    "correct": "One year",
+    "explanation": "The Earth takes one year to complete one revolution around the Sun, while one day is the time for one rotation on its axis."
+  },
+  {
+    "question": "The national animal of Pakistan is:",
+    "option1": "Markhor",
+    "option2": "Ibex",
+    "option3": "Snow Leopard",
+    "option4": "Chinkara",
+    "correct": "Markhor",
+    "explanation": "The Markhor is the national animal of Pakistan, while the ibex, snow leopard, and chinkara are other wild animals of the region."
+  },
+  {
+    "question": "Which of the following is a pointing device?",
+    "option1": "Speaker",
+    "option2": "Monitor",
+    "option3": "Printer",
+    "option4": "Mouse",
+    "correct": "Mouse",
+    "explanation": "A mouse is a pointing device because it moves a pointer on the screen, while a speaker, monitor, and printer do not point or select items."
+  },
+  {
+    "question": "Choose the word closest in meaning to 'SEARCH'.",
+    "option1": "Ignore",
+    "option2": "Look for",
+    "option3": "Destroy",
+    "option4": "Hide",
+    "correct": "Look for",
+    "explanation": "To search means to look for something, so 'look for' is the closest meaning, while ignore, destroy, and hide are opposite or unrelated."
+  },
+  {
+    "question": "She is interested ___ music.",
+    "option1": "with",
+    "option2": "on",
+    "option3": "at",
+    "option4": "in",
+    "correct": "in",
+    "explanation": "The adjective 'interested' takes the preposition 'in', so 'interested in music' is correct, not with, on, or at."
+  },
+  {
+    "question": "Choose the word opposite in meaning to 'REFUSE'.",
+    "option1": "Reject",
+    "option2": "Decline",
+    "option3": "Deny",
+    "option4": "Accept",
+    "correct": "Accept",
+    "explanation": "To refuse means to decline, so its opposite is 'Accept', while 'Reject', 'Decline', and 'Deny' are synonyms of refuse."
+  },
+  {
+    "question": "A letter sent to remind an office about a pending reply or matter is called a:",
+    "option1": "Reminder",
+    "option2": "Application",
+    "option3": "Notice",
+    "option4": "Circular",
+    "correct": "Reminder",
+    "explanation": "A letter sent to remind an office about a pending reply or matter is called a reminder, while an application requests something and a circular goes to many offices."
+  },
+  {
+    "question": "The literal meaning of the word 'Islam' is:",
+    "option1": "Peace",
+    "option2": "Prayer",
+    "option3": "War",
+    "option4": "Religion",
+    "correct": "Peace",
+    "explanation": "The word 'Islam' comes from a root meaning peace and submission, so its literal meaning is given as 'Peace'."
+  },
+  {
+    "question": "'محنت' کس قسم کا اسم ہے؟",
+    "option1": "اسم اشارہ",
+    "option2": "اسم آلہ",
+    "option3": "اسم علم",
+    "option4": "اسم کیفیت",
+    "correct": "اسم کیفیت",
+    "explanation": "The word 'Mehnat' (hard work) is an abstract noun, called 'ism-e-kaifiyat' in Urdu grammar, because it names a quality rather than a person or thing."
+  },
+  {
+    "question": "Choose the correct passive voice of: 'The guard noted the visitor's name in the register.'",
+    "option1": "The visitor's name has noted in the register by the guard.",
+    "option2": "The visitor's name is noted in the register by the guard.",
+    "option3": "The visitor's name was noting in the register by the guard.",
+    "option4": "The visitor's name was noted in the register by the guard.",
+    "correct": "The visitor's name was noted in the register by the guard.",
+    "explanation": "The past simple passive of 'noted' is 'was noted', so the correct form is 'The visitor's name was noted in the register by the guard'."
+  },
+  {
+    "question": "Choose the one word for: 'A large enclosure or building where birds are kept'.",
+    "option1": "Apiary",
+    "option2": "Kennel",
+    "option3": "Aviary",
+    "option4": "Stable",
+    "correct": "Aviary",
+    "explanation": "A large enclosure where birds are kept is an aviary, while a kennel is for dogs and a stable is for horses."
+  },
+  {
+    "question": "The passenger said, 'I have lost my boarding pass.' Choose the correct indirect speech:",
+    "option1": "The passenger told that he has lost his boarding pass.",
+    "option2": "The passenger said that I have lost my boarding pass.",
+    "option3": "The passenger said that he had lost his boarding pass.",
+    "option4": "The passenger asked if he had lost his boarding pass.",
+    "correct": "The passenger said that he had lost his boarding pass.",
+    "explanation": "In indirect speech, the present perfect 'have lost' shifts back to the past perfect 'had lost' with the pronoun changed to 'he'."
+  },
+  {
+    "question": "His conduct during the emergency was exemplary. The word 'exemplary' here means:",
+    "option1": "Worthy of being imitated",
+    "option2": "Worthy of being punished",
+    "option3": "Hard to believe",
+    "option4": "Difficult to understand",
+    "correct": "Worthy of being imitated",
+    "explanation": "Exemplary conduct is conduct worthy of being imitated, while conduct worthy of being punished would be described as blameworthy."
+  },
+  {
+    "question": "The main function of the control tower at an airport is to:",
+    "option1": "Check the passports and visas of arriving passengers",
+    "option2": "Sell tickets and reserve seats for passengers",
+    "option3": "Weigh and tag the baggage of departing passengers",
+    "option4": "Direct the movement of aircraft on the ground and in the air near the airport",
+    "correct": "Direct the movement of aircraft on the ground and in the air near the airport",
+    "explanation": "The control tower directs the movement of aircraft on the ground and in the air near the airport, while checking passports is the work of immigration staff."
+  },
+  {
+    "question": "The officer is responsible ___ the checking of passengers at the departure gate.",
+    "option1": "with",
+    "option2": "about",
+    "option3": "of",
+    "option4": "for",
+    "correct": "for",
+    "explanation": "The correct preposition after 'responsible' is 'for', while 'with' and 'about' do not pair with it in this sense."
+  },
+  {
+    "question": "Choose the correct passive voice of: 'The dog squad detected the hidden explosive material.'",
+    "option1": "The hidden explosive material was detecting by the dog squad.",
+    "option2": "The hidden explosive material has detected by the dog squad.",
+    "option3": "The hidden explosive material is detected by the dog squad.",
+    "option4": "The hidden explosive material was detected by the dog squad.",
+    "correct": "The hidden explosive material was detected by the dog squad.",
+    "explanation": "The past simple passive is 'was detected by the dog squad', while 'was detecting' wrongly uses the active participle in a passive form."
+  },
+  {
+    "question": "'دفتر' کی درست جمع کون سی ہے؟",
+    "option1": "دفتروں",
+    "option2": "دفاتر",
+    "option3": "دفترات",
+    "option4": "دفتریں",
+    "correct": "دفاتر",
+    "explanation": "The correct Arabic plural of 'daftar' is 'dafatir' (دفاتر), while 'daftaroon' is an oblique plural form, not the direct plural."
+  },
+  {
+    "question": "A passenger who reaches the airport without a confirmed reservation and waits for a seat to become vacant on a flight is known as a:",
+    "option1": "Charter passenger",
+    "option2": "Transit passenger",
+    "option3": "Standby passenger",
+    "option4": "Seasonal passenger",
+    "correct": "Standby passenger",
+    "explanation": "A passenger waiting without a confirmed reservation for a vacant seat is a standby passenger, while a transit passenger is continuing on a connecting flight."
+  },
+  {
+    "question": "The movement of aircraft on the ground and in the airspace around an airport is controlled by:",
+    "option1": "Air traffic control",
+    "option2": "The airline station manager",
+    "option3": "The customs collectorate",
+    "option4": "The terminal manager",
+    "correct": "Air traffic control",
+    "explanation": "Air traffic control directs the movement of aircraft on the ground and in the airspace around an airport."
+  },
+  {
+    "question": "The flight data and cockpit voice recorders of an aircraft, commonly called 'black boxes', are actually painted:",
+    "option1": "Silver",
+    "option2": "Black",
+    "option3": "Bright orange",
+    "option4": "Dark grey",
+    "correct": "Bright orange",
+    "explanation": "Flight recorders are painted bright orange so that wreckage can be found easily, despite the popular name 'black box'."
+  },
+  {
+    "question": "Choose the correct indirect speech: The ASI said to the jawan, 'Close the gate at once.'",
+    "option1": "The ASI said the jawan that he closes the gate at once.",
+    "option2": "The ASI ordered the jawan that close the gate at once.",
+    "option3": "The ASI asked the jawan if he closes the gate at once.",
+    "option4": "The ASI ordered the jawan to close the gate at once.",
+    "correct": "The ASI ordered the jawan to close the gate at once.",
+    "explanation": "An imperative is reported with 'ordered' plus the infinitive, so the correct form is 'ordered the jawan to close the gate at once'."
+  },
+  {
+    "question": "One word: 'A person who draws maps' is called a:",
+    "option1": "Lexicographer",
+    "option2": "Cartographer",
+    "option3": "Calligrapher",
+    "option4": "Bibliophile",
+    "correct": "Cartographer",
+    "explanation": "A person who draws maps is called a cartographer, while a calligrapher writes beautifully and a lexicographer compiles dictionaries."
+  }
+]

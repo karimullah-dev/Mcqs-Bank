@@ -1,0 +1,452 @@
+[
+  {
+    "question": "Poisonous gases were allegedly used in certain parts of Damascus against civilians by the:",
+    "option1": "Government forces",
+    "option2": "Revolutioners",
+    "option3": "United Nations",
+    "option4": "None of these",
+    "correct": "Government forces",
+    "explanation": "This is a direct past paper GK question referencing the reported use of chemical weapons during the Syrian civil war."
+  },
+  {
+    "question": "The country to the East of India having internal strife involving Muslims is:",
+    "option1": "Cambodia",
+    "option2": "Myanmar",
+    "option3": "Laos",
+    "option4": "None of these",
+    "correct": "Myanmar",
+    "explanation": "Myanmar (Burma) is located east of India and has faced well-documented internal strife involving the Rohingya Muslim minority."
+  },
+  {
+    "question": "The Capital of South Africa is:",
+    "option1": "Lesotho",
+    "option2": "Botswana",
+    "option3": "Cape Town",
+    "option4": "None of these",
+    "correct": "Cape Town",
+    "explanation": "South Africa has three capital cities; Cape Town is the legislative capital, making it the correct choice among the options provided in this past paper."
+  },
+  {
+    "question": "The country that will provide natural gas to Pakistan through the pipeline currently under construction:",
+    "option1": "Iran",
+    "option2": "Afghanistan",
+    "option3": "Turkmenistan",
+    "option4": "None of these",
+    "correct": "Iran",
+    "explanation": "This past paper question refers to the Iran-Pakistan (IP) gas pipeline project."
+  },
+  {
+    "question": "The country that does not keep any standing armies is:",
+    "option1": "Switzerland",
+    "option2": "Philippines",
+    "option3": "Canada",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "All the listed countries maintain standing armies. Countries without standing armies include Costa Rica or Iceland, hence 'None of these' is correct."
+  },
+  {
+    "question": "The country that had internal strife due to Tamil Tigers in the 1980s and 1990s is:",
+    "option1": "Nepal",
+    "option2": "Karnataka",
+    "option3": "Sri Lanka",
+    "option4": "None of these",
+    "correct": "Sri Lanka",
+    "explanation": "The Liberation Tigers of Tamil Eelam (LTTE) were a militant organization that operated in Sri Lanka."
+  },
+  {
+    "question": "Hawaii and Guam in the Pacific are the states/territories of:",
+    "option1": "USA",
+    "option2": "Canada",
+    "option3": "Mexico",
+    "option4": "None of these",
+    "correct": "USA",
+    "explanation": "Hawaii is a US state, and Guam is an unincorporated territory of the United States."
+  },
+  {
+    "question": "Pakistan imports Palm Oil and tin from:",
+    "option1": "Vietnam",
+    "option2": "Maldives",
+    "option3": "Malaysia",
+    "option4": "None of these",
+    "correct": "Malaysia",
+    "explanation": "Malaysia is one of the world's largest producers and exporters of palm oil and tin, and a key trading partner of Pakistan."
+  },
+  {
+    "question": "Paktiya, on Pakistan’s border, is a province of:",
+    "option1": "Iran",
+    "option2": "Afghanistan",
+    "option3": "Tajikistan",
+    "option4": "None of these",
+    "correct": "Afghanistan",
+    "explanation": "Paktia (or Paktiya) is a province in eastern Afghanistan, bordering Pakistan."
+  },
+  {
+    "question": "Pakistan’s five major rivers get together at:",
+    "option1": "Mithan Kot",
+    "option2": "Sukkur",
+    "option3": "Panjnad",
+    "option4": "None of these",
+    "correct": "Panjnad",
+    "explanation": "The Panjnad River is formed by the confluence of the five major rivers of Punjab (Jhelum, Chenab, Ravi, Beas, and Sutlej)."
+  },
+  {
+    "question": "In Pakistan, the largest share of electricity comes from the source of:",
+    "option1": "Hydel",
+    "option2": "Nuclear",
+    "option3": "Thermal",
+    "option4": "Coal",
+    "correct": "Thermal",
+    "explanation": "Thermal power (including gas, oil, and coal) constitutes the largest share of electricity generation in Pakistan."
+  },
+  {
+    "question": "United Nations chief weapons inspector Hans Blix belongs to:",
+    "option1": "Norway",
+    "option2": "Sweden",
+    "option3": "Italy",
+    "option4": "France",
+    "correct": "Sweden",
+    "explanation": "Hans Blix, who famously led the UNMOVIC inspections in Iraq, is a Swedish diplomat and lawyer."
+  },
+  {
+    "question": "‘Pre-emptive attack’ is an:",
+    "option1": "attack with chemical weapons",
+    "option2": "attack before enemy’s attack",
+    "option3": "attack with conventional weapons",
+    "option4": "diplomatic pressure on the rival country",
+    "correct": "attack before enemy’s attack",
+    "explanation": "A pre-emptive attack is a military strike launched in anticipation of an imminent attack by the enemy to gain a strategic advantage."
+  },
+  {
+    "question": "Which of the following gases is mainly causing global warming?",
+    "option1": "Nitrogen",
+    "option2": "Methane",
+    "option3": "Carbon Dioxide",
+    "option4": "Hydrogen",
+    "correct": "Carbon Dioxide",
+    "explanation": "Carbon Dioxide (CO2) is the primary greenhouse gas emitted through human activities that drives global warming."
+  },
+  {
+    "question": "In South Asia, the highest per capita income is in:",
+    "option1": "Pakistan",
+    "option2": "India",
+    "option3": "Sri Lanka",
+    "option4": "Maldives",
+    "correct": "Maldives",
+    "explanation": "Due to its highly developed tourism industry and small population, the Maldives consistently has the highest GDP per capita in South Asia."
+  },
+  {
+    "question": "The Headquarters of GCC (Gulf Cooperation Council) is in:",
+    "option1": "Riyadh",
+    "option2": "Jeddah",
+    "option3": "Bahrain",
+    "option4": "Kuwait",
+    "correct": "Riyadh",
+    "explanation": "The secretariat and headquarters of the GCC are located in Riyadh, Saudi Arabia."
+  },
+  {
+    "question": "The old name of Sri Lanka is:",
+    "option1": "Ceylon",
+    "option2": "Lacca deep",
+    "option3": "Ravan",
+    "option4": "Maldives",
+    "correct": "Ceylon",
+    "explanation": "Sri Lanka was officially known as Ceylon until it changed its name in 1972."
+  },
+  {
+    "question": "The Headquarters of World Trade Organization is in:",
+    "option1": "Lausanne",
+    "option2": "Geneva",
+    "option3": "Bale",
+    "option4": "Strasburg",
+    "correct": "Geneva",
+    "explanation": "The WTO headquarters is located in Geneva, Switzerland."
+  },
+  {
+    "question": "Dmitry Medvedev is ____ of Russia.",
+    "option1": "Prime Minister",
+    "option2": "President",
+    "option3": "Business tycoon",
+    "option4": "Film Director",
+    "correct": "Prime Minister",
+    "explanation": "Dmitry Medvedev served as Prime Minister of Russia from 2012 to 2020, which matches the context of this past paper question."
+  },
+  {
+    "question": "Area-wise the largest country in the world is:",
+    "option1": "Canada",
+    "option2": "Russia",
+    "option3": "China",
+    "option4": "USA",
+    "correct": "Russia",
+    "explanation": "Russia is the largest country in the world by total land area."
+  },
+  {
+    "question": "Ancient city of Byzantium is today known as:",
+    "option1": "Ankara",
+    "option2": "Istanbul",
+    "option3": "Izmir",
+    "option4": "Antalya",
+    "correct": "Istanbul",
+    "explanation": "Byzantium was later renamed Constantinople and is known today as Istanbul, Turkey."
+  },
+  {
+    "question": "Chinese currency is known as:",
+    "option1": "Yuan",
+    "option2": "Yen",
+    "option3": "Dong",
+    "option4": "Ringgit",
+    "correct": "Yuan",
+    "explanation": "The official currency of the People's Republic of China is the Renminbi (RMB), with the Yuan as its primary unit."
+  },
+  {
+    "question": "UN General Assembly meets every year for the new session in which month?",
+    "option1": "August",
+    "option2": "September",
+    "option3": "October",
+    "option4": "November",
+    "correct": "September",
+    "explanation": "The regular session of the UN General Assembly traditionally opens on the third Tuesday of September each year."
+  },
+  {
+    "question": "The capital city of Cuba is:",
+    "option1": "Mar del Plata",
+    "option2": "Cape town",
+    "option3": "Brasilia",
+    "option4": "Havana",
+    "correct": "Havana",
+    "explanation": "Havana (La Habana) is the capital and largest city of Cuba."
+  },
+  {
+    "question": "ECO (Economic Cooperation Organization) secretariat is located in:",
+    "option1": "Tabrez",
+    "option2": "Istanbul",
+    "option3": "Tehran",
+    "option4": "Ashgabat",
+    "correct": "Tehran",
+    "explanation": "The headquarters of the Economic Cooperation Organization (ECO) is located in Tehran, Iran."
+  },
+  {
+    "question": "The Headquarters of The Arab League is situated at:",
+    "option1": "Doha",
+    "option2": "Cairo",
+    "option3": "Abu Dhabi",
+    "option4": "Riyadh",
+    "correct": "Cairo",
+    "explanation": "The headquarters of the League of Arab States (Arab League) is located in Cairo, Egypt. (Note: Original paper had a typo 'Ciaro')."
+  },
+  {
+    "question": "Which International Organization was founded on 25th May 1981?",
+    "option1": "The Arab League",
+    "option2": "OIC",
+    "option3": "SAARC",
+    "option4": "Gulf Cooperation Council",
+    "correct": "Gulf Cooperation Council",
+    "explanation": "The Gulf Cooperation Council (GCC) was established on May 25, 1981, in Riyadh."
+  },
+  {
+    "question": "Pakistan has how many seasons?",
+    "option1": "Two seasons",
+    "option2": "Four seasons",
+    "option3": "Five seasons",
+    "option4": "Eight seasons",
+    "correct": "Four seasons",
+    "explanation": "Pakistan geographically experiences four distinct seasons: Winter, Spring, Summer, and Autumn."
+  },
+  {
+    "question": "The Hottest place in Pakistan is:",
+    "option1": "Sibi",
+    "option2": "Jacobabad",
+    "option3": "Kashmore",
+    "option4": "Lahore",
+    "correct": "Jacobabad",
+    "explanation": "Jacobabad in Sindh is historically and meteorologically recorded as one of the hottest places in Pakistan and the world."
+  },
+  {
+    "question": "Which of the following Rivers do not flow in Africa?",
+    "option1": "Nile",
+    "option2": "Congo",
+    "option3": "Zambezi",
+    "option4": "Tigris",
+    "correct": "Tigris",
+    "explanation": "The Tigris River flows in the Middle East (Asia), while the Nile, Congo, and Zambezi are major African rivers."
+  },
+  {
+    "question": "The lower Indus plain starts from:",
+    "option1": "Mithan Kot",
+    "option2": "Mianwali",
+    "option3": "Sahiwal",
+    "option4": "Thatta",
+    "correct": "Mithan Kot",
+    "explanation": "The Lower Indus Plain geographically begins from Mithan Kot and extends down to the Arabian Sea."
+  },
+  {
+    "question": "Name the author who created ‘The Adventure of Tom Sawyer’?",
+    "option1": "Chaucer",
+    "option2": "Sinclair Lewis",
+    "option3": "Mark Twain",
+    "option4": "James Barrie",
+    "correct": "Mark Twain",
+    "explanation": "Mark Twain (Samuel Clemens) is the renowned American author of 'The Adventures of Tom Sawyer'. (Note: Original paper typo 'Mark Twin')."
+  },
+  {
+    "question": "Canterbury Tales was written by:",
+    "option1": "Ernest Hemingway",
+    "option2": "Geoffrey Chaucer",
+    "option3": "Harold Robbins",
+    "option4": "Jane Austen",
+    "correct": "Geoffrey Chaucer",
+    "explanation": "Geoffrey Chaucer, often called the 'Father of English literature', wrote the famous 'Canterbury Tales'."
+  },
+  {
+    "question": "The Picture printed on the back of Rs. 5000 Pakistani Note is:",
+    "option1": "Lahore Fort",
+    "option2": "Faisal Mosque",
+    "option3": "Shalimar Garden",
+    "option4": "Harappa",
+    "correct": "Faisal Mosque",
+    "explanation": "The iconic Faisal Mosque in Islamabad is featured on the reverse side of the Pakistani Rs. 5000 note."
+  },
+  {
+    "question": "Which state of the USA is called ‘Mother of States’?",
+    "option1": "Alaska",
+    "option2": "Virginia",
+    "option3": "Texas",
+    "option4": "California",
+    "correct": "Virginia",
+    "explanation": "Virginia is known as the 'Mother of States' because many other US states were carved out of its original territory."
+  },
+  {
+    "question": "DeWitt Wallace was the founder of the magazine:",
+    "option1": "Time",
+    "option2": "Forbes",
+    "option3": "Newsweek",
+    "option4": "Reader’s Digest",
+    "correct": "Reader’s Digest",
+    "explanation": "DeWitt Wallace and his wife Lila Bell Wallace founded Reader's Digest in 1922."
+  },
+  {
+    "question": "Reader’s Digest magazine was first published in:",
+    "option1": "1898",
+    "option2": "1900",
+    "option3": "1920",
+    "option4": "1922",
+    "correct": "1922",
+    "explanation": "The first issue of Reader's Digest was published in February 1922."
+  },
+  {
+    "question": "February 5 is observed annually as:",
+    "option1": "Black Day",
+    "option2": "Maritime Day",
+    "option3": "Accession Day",
+    "option4": "Kashmir Solidarity Day",
+    "correct": "Kashmir Solidarity Day",
+    "explanation": "February 5 is observed as Kashmir Solidarity Day in Pakistan to show support for the people of Indian-administered Kashmir."
+  },
+  {
+    "question": "Who was the founder of the oil company Shell?",
+    "option1": "Marcus Samuel",
+    "option2": "Charles Saatchi",
+    "option3": "Darryl W. Handy",
+    "option4": "Norman Kittson",
+    "correct": "Marcus Samuel",
+    "explanation": "Marcus Samuel, 1st Viscount Bearsted, founded the Shell Transport and Trading Company."
+  },
+  {
+    "question": "Which is the shortest river in the world?",
+    "option1": "Mekong",
+    "option2": "Lena",
+    "option3": "Congo",
+    "option4": "Roe River",
+    "correct": "Roe River",
+    "explanation": "The Roe River in Montana, USA, is recognized by the Guinness Book of World Records as the shortest river in the world."
+  },
+  {
+    "question": "What is the length of the shortest river in the world ‘Roe River’?",
+    "option1": "61 meters",
+    "option2": "65 meters",
+    "option3": "69 meters",
+    "option4": "71 meters",
+    "correct": "61 meters",
+    "explanation": "The Roe River is approximately 61 meters (200 feet) long."
+  },
+  {
+    "question": "Rome, the capital of Italy is located beside the river:",
+    "option1": "Danube",
+    "option2": "Tiber",
+    "option3": "Rhine",
+    "option4": "Po",
+    "correct": "Tiber",
+    "explanation": "The city of Rome was historically founded on the banks of the Tiber River."
+  },
+  {
+    "question": "Which Continent is without glaciers?",
+    "option1": "Asia",
+    "option2": "Africa",
+    "option3": "Europe",
+    "option4": "Australia",
+    "correct": "Australia",
+    "explanation": "Australia is the only continent that does not have any current glacial ice."
+  },
+  {
+    "question": "Burgeon glacier is located in:",
+    "option1": "China",
+    "option2": "Nepal",
+    "option3": "India",
+    "option4": "Chile",
+    "correct": "Chile",
+    "explanation": "The Burgeon (or Jorge Montt/Borge) glacier is located in the Patagonia region of Chile."
+  },
+  {
+    "question": "The highest peak of Koh-e-Sulaiman range is:",
+    "option1": "Tirich Mir",
+    "option2": "K-2",
+    "option3": "Takhat-e-Sulaiman",
+    "option4": "Sakar",
+    "correct": "Takhat-e-Sulaiman",
+    "explanation": "Takhat-e-Sulaiman (also known as Shinghar) is the highest peak of the Sulaiman Mountains in Pakistan."
+  },
+  {
+    "question": "Which among the following is regarded as the ‘Father of Russian Revolution’?",
+    "option1": "Lenin",
+    "option2": "Karl Marx",
+    "option3": "Trotsky",
+    "option4": "Kerensky",
+    "correct": "Lenin",
+    "explanation": "Vladimir Lenin was the primary leader and is widely regarded as the father of the Russian Revolution of 1917."
+  },
+  {
+    "question": "Which of the following Pass connects Peshawar with Chitral?",
+    "option1": "Malakand Pass",
+    "option2": "Dargai Pass",
+    "option3": "Bolan Pass",
+    "option4": "Baroghil Pass",
+    "correct": "Malakand Pass",
+    "explanation": "The Malakand Pass is the historic mountain pass that connects the Peshawar valley with the Chitral region."
+  },
+  {
+    "question": "Who said these words ‘I want to die in an independent country instead of a slave Hindustan’?",
+    "option1": "Ch. Rahmat Ali",
+    "option2": "Maulana Hafeez Jalandhari",
+    "option3": "Maulana Muhammad Ali Johar",
+    "option4": "None of these",
+    "correct": "Maulana Muhammad Ali Johar",
+    "explanation": "Maulana Muhammad Ali Johar, a prominent leader of the Khilafat Movement, expressed this strong sentiment for a separate homeland."
+  },
+  {
+    "question": "Saudi Billionaire Osama bin Laden made his money through which business?",
+    "option1": "Weapons trading",
+    "option2": "Construction",
+    "option3": "Petroleum trading",
+    "option4": "Drug trafficking",
+    "correct": "Construction",
+    "explanation": "Osama bin Laden inherited his wealth from his father's highly successful construction business, the Saudi Binladin Group."
+  },
+  {
+    "question": "Who was the Prime Minister of the UK at the time of the creation of Pakistan?",
+    "option1": "Attlee",
+    "option2": "Lord Chelmsford",
+    "option3": "Churchill",
+    "option4": "None of these",
+    "correct": "Attlee",
+    "explanation": "Clement Attlee was the British Prime Minister when the Indian Independence Act 1947 was passed, leading to the creation of Pakistan."
+  }
+]

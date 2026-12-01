@@ -23,7 +23,7 @@
         </div>
         <div class="portal-header-actions">
           <div class="portal-stats" id="portal-stats">
-            <span class="stat-chip"><strong>3</strong> Core Tracks</span>
+            <span class="stat-chip"><strong>4</strong> Core Tracks</span>
             <span class="stat-chip" id="saved-sessions-chip">Auto-save enabled</span>
           </div>
           <button class="theme-toggle-button" id="theme-toggle" type="button" aria-label="Toggle dark theme" title="Toggle dark mode">
@@ -40,15 +40,15 @@
             <p class="eyebrow">Overview</p>
             <h2 class="category-title">Select a Track</h2>
           </div>
-          <span class="category-count">3 Tracks</span>
+          <span class="category-count">4 Tracks</span>
         </div>
 
         <div class="hub-cards-grid">
           <button class="quiz-tile tile-blue hub-main-card" type="button" data-hub-target="academic">
             <span class="tile-content">
-              <span class="tile-tag">6 Subjects</span>
+              <span class="tile-tag">7 Subjects</span>
               <strong>Academic</strong>
-              <span class="tile-meta">835 MCQs across core subjects</span>
+              <span class="tile-meta">1,072 MCQs across core subjects</span>
             </span>
             <span class="tile-progress" id="hub-badge-academic">Explore →</span>
           </button>
@@ -70,6 +70,15 @@
             </span>
             <span class="tile-progress" id="hub-badge-attempt">Start →</span>
           </button>
+
+          <button class="quiz-tile tile-orange hub-main-card" type="button" data-hub-target="asf-prep">
+            <span class="tile-content">
+              <span class="tile-tag">9 Sets</span>
+              <strong>ASF Prep</strong>
+              <span class="tile-meta">415 MCQs across ASF prep sets</span>
+            </span>
+            <span class="tile-progress" id="hub-badge-asf">Explore →</span>
+          </button>
         </div>
       </section>
 
@@ -86,7 +95,7 @@
               <p class="eyebrow">Learning collection</p>
               <h2 class="category-title" id="academic-title">Academic</h2>
             </div>
-            <span class="category-count">6 subjects</span>
+            <span class="category-count">7 subjects</span>
           </div>
 
           <div class="quiz-grid" aria-label="Academic MCQ sections">
@@ -140,6 +149,15 @@
                 <span class="tile-tag">MCQs</span>
                 <strong>Computer</strong>
                 <span class="tile-meta">100 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-rose" href="quiz.html?subject=mixmcqs" data-academic-key="mixmcqs" data-total="237">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>Mix MCQs</strong>
+                <span class="tile-meta">237 questions</span>
               </span>
               <span class="tile-progress" data-progress-badge>Start →</span>
             </a>
@@ -326,6 +344,107 @@
           </section>
         </div>
       </div>
+
+      <!-- DETAIL VIEW 4: ASF PREP -->
+      <div class="hub-detail-view hidden" id="view-asf-prep" aria-labelledby="asf-prep-title">
+        <div class="hub-detail-header">
+          <button class="hub-back-button" type="button" data-back-to-hub>← Back to Main Categories</button>
+          <span class="hub-breadcrumb">Dashboard / <strong>ASF Prep</strong></span>
+        </div>
+
+        <section class="category-card category-asf">
+          <div class="category-header">
+            <div>
+              <p class="eyebrow">Airport Security Force · MCQs</p>
+              <h2 class="category-title" id="asf-prep-title">ASF Prep</h2>
+            </div>
+            <span class="category-count">9 sets · 415 MCQs</span>
+          </div>
+
+          <div class="quiz-grid" aria-label="ASF Prep MCQ sets">
+            <a class="quiz-tile tile-blue" href="quiz.html?subject=asf-01" data-asf-key="asf-01" data-total="43">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>ASF Set 01</strong>
+                <span class="tile-meta">43 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-green" href="quiz.html?subject=asf-02" data-asf-key="asf-02" data-total="34">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>ASF Set 02</strong>
+                <span class="tile-meta">34 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-orange" href="quiz.html?subject=asf-03" data-asf-key="asf-03" data-total="50">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>ASF Set 03</strong>
+                <span class="tile-meta">50 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-purple" href="quiz.html?subject=asf-04" data-asf-key="asf-04" data-total="50">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>ASF Set 04</strong>
+                <span class="tile-meta">50 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-teal" href="quiz.html?subject=asf-05" data-asf-key="asf-05" data-total="49">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>ASF Set 05</strong>
+                <span class="tile-meta">49 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-slate" href="quiz.html?subject=asf-06" data-asf-key="asf-06" data-total="27">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>ASF Set 06</strong>
+                <span class="tile-meta">27 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-rose" href="quiz.html?subject=asf-07" data-asf-key="asf-07" data-total="73">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>ASF Set 07</strong>
+                <span class="tile-meta">73 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-blue" href="quiz.html?subject=asf-08" data-asf-key="asf-08" data-total="50">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>ASF Set 08</strong>
+                <span class="tile-meta">50 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-green" href="quiz.html?subject=asf-09" data-asf-key="asf-09" data-total="39">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>ASF Set 09</strong>
+                <span class="tile-meta">39 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+          </div>
+        </section>
+      </div>
     </main>
 
     <script>
@@ -335,6 +454,7 @@
           academic: document.getElementById("view-academic"),
           "issb-practice": document.getElementById("view-issb-practice"),
           "attempt-issb": document.getElementById("view-attempt-issb"),
+          "asf-prep": document.getElementById("view-asf-prep"),
         };
 
         function showSection(sectionKey, updateHash = true) {
@@ -384,6 +504,7 @@
         let academicActive = 0;
         let practiceActive = 0;
         let attemptActive = 0;
+        let asfActive = 0;
 
         // Migrate legacy OPI storage if present
         try {
@@ -465,7 +586,7 @@
           } catch (_) {}
         });
 
-        // Update Academic cards
+        // Update Academic & ASF Prep cards
         try {
           const academicSaved = JSON.parse(localStorage.getItem("academic-quiz-progress-v1") || "null");
           if (academicSaved && academicSaved.answers) {
@@ -480,6 +601,22 @@
                   activeSessions += 1;
                   academicActive += 1;
                   const pct = total ? Math.round((answered / total) * 100) : 0;
+                  badge.textContent = answered >= total ? `✓ Done (${answered}/${total})` : `${answered}/${total} saved (${pct}%)`;
+                  badge.classList.add("has-progress");
+                }
+              }
+            });
+            document.querySelectorAll("[data-asf-key]").forEach((tile) => {
+              const key = tile.getAttribute("data-asf-key");
+              const total = Number(tile.getAttribute("data-total")) || 0;
+              const badge = tile.querySelector("[data-progress-badge]");
+              const subjAnswers = academicSaved.answers[key];
+              if (total > 0 && Array.isArray(subjAnswers)) {
+                const answered = subjAnswers.filter(Boolean).length;
+                if (answered > 0) {
+                  activeSessions += 1;
+                  asfActive += 1;
+                  const pct = Math.round((answered / total) * 100);
                   badge.textContent = answered >= total ? `✓ Done (${answered}/${total})` : `${answered}/${total} saved (${pct}%)`;
                   badge.classList.add("has-progress");
                 }
@@ -528,12 +665,15 @@
           }
         } catch (_) {}
 
-        // Update main 3 hub card badges
+        // Update main hub card badges
         const hubAcademic = document.getElementById("hub-badge-academic");
         const hubPractice = document.getElementById("hub-badge-practice");
         const hubAttempt = document.getElementById("hub-badge-attempt");
+        const hubAsf = document.getElementById("hub-badge-asf");
+        const academicTotal = document.querySelectorAll("[data-academic-key]").length || 7;
+        const asfTotal = document.querySelectorAll("[data-asf-key]").length || 9;
         if (hubAcademic && academicActive > 0) {
-          hubAcademic.textContent = `${academicActive}/6 active →`;
+          hubAcademic.textContent = `${academicActive}/${academicTotal} active →`;
           hubAcademic.classList.add("has-progress");
         }
         if (hubPractice && practiceActive > 0) {
@@ -543,6 +683,10 @@
         if (hubAttempt && attemptActive > 0) {
           hubAttempt.textContent = `${attemptActive}/8 active →`;
           hubAttempt.classList.add("has-progress");
+        }
+        if (hubAsf && asfActive > 0) {
+          hubAsf.textContent = `${asfActive}/${asfTotal} active →`;
+          hubAsf.classList.add("has-progress");
         }
 
         const chip = document.getElementById("saved-sessions-chip");

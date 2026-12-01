@@ -1,0 +1,443 @@
+[
+  {
+    "question": "When was the Airport Security Force (ASF) established in Pakistan?",
+    "option1": "1974",
+    "option2": "1976",
+    "option3": "1978",
+    "option4": "1980",
+    "correct": "1976",
+    "explanation": "The Airport Security Force (ASF) was officially established in Pakistan in the year 1976 to handle aviation security."
+  },
+  {
+    "question": "Who is the current Director-General of Airport Security Force (ASF)?",
+    "option1": "Major General Sohail Ahmad Khan",
+    "option2": "Major General Shoaib Bin Akram",
+    "option3": "Major General Abid Latif Khan",
+    "option4": "Major General Adnan Asif",
+    "correct": "Major General Shoaib Bin Akram",
+    "explanation": "Major General Shoaib Bin Akram is the current Director General (DG) of the Airport Security Force (ASF) in Pakistan."
+  },
+  {
+    "question": "ASF is a _____ department.",
+    "option1": "Autonomous body",
+    "option2": "Corporation",
+    "option3": "Federal",
+    "option4": "Provincial",
+    "correct": "Federal",
+    "explanation": "The Airport Security Force (ASF) is a federal department under the administrative control of the Aviation Division."
+  },
+  {
+    "question": "What is the role of ASF's Crisis Response Unit at airports?",
+    "option1": "Crew coordination",
+    "option2": "Passenger safety and security",
+    "option3": "Cargo handling",
+    "option4": "Aircraft maintenance",
+    "correct": "Passenger safety and security",
+    "explanation": "The Crisis Response Unit is specifically tasked with ensuring passenger safety and security during emergencies or threats."
+  },
+  {
+    "question": "What equipment is primarily used for detecting explosives in baggage?",
+    "option1": "X-ray machines",
+    "option2": "Metal detectors",
+    "option3": "Explosive Trace Detectors (ETDs)",
+    "option4": "Liquid scanners",
+    "correct": "Explosive Trace Detectors (ETDs)",
+    "explanation": "ETDs are specialized devices used by ASF to detect microscopic traces of explosive materials on baggage and persons."
+  },
+  {
+    "question": "Which unit is responsible for responding to security threats and emergencies at airports?",
+    "option1": "Providing first aid to passengers",
+    "option2": "Responding to security threats and emergencies",
+    "option3": "Conducting routine patrols",
+    "option4": "Handling baggage claims",
+    "correct": "Responding to security threats and emergencies",
+    "explanation": "The Quick Response Force (QRF) and specialized ASF units are deployed specifically to respond to immediate security threats and emergencies."
+  },
+  {
+    "question": "What is the primary function of ASF's Behavioral Analysis Units (BAUs)?",
+    "option1": "Passenger tracking",
+    "option2": "Aircraft navigation",
+    "option3": "Surveillance and security monitoring",
+    "option4": "Cargo inspection",
+    "correct": "Surveillance and security monitoring",
+    "explanation": "BAUs are trained to observe and analyze human behavior to identify potential security risks and enhance surveillance."
+  },
+  {
+    "question": "Which international organization's standards does ASF implement for aviation security?",
+    "option1": "UNICEF",
+    "option2": "ICAO",
+    "option3": "WHO",
+    "option4": "WTO",
+    "correct": "ICAO",
+    "explanation": "ASF implements the standards and recommended practices laid down by the International Civil Aviation Organization (ICAO)."
+  },
+  {
+    "question": "What is the main responsibility of ASF regarding aircraft on the runway and apron?",
+    "option1": "Cargo handling",
+    "option2": "Aircraft security on the runway and apron",
+    "option3": "Passenger profiling",
+    "option4": "Airport terminal security",
+    "correct": "Aircraft security on the runway and apron",
+    "explanation": "ASF is directly responsible for securing aircraft while they are on the runway and apron areas to prevent unlawful interference."
+  },
+  {
+    "question": "Which city hosts the headquarters of the Airport Security Force (ASF)?",
+    "option1": "Lahore",
+    "option2": "Karachi",
+    "option3": "Islamabad",
+    "option4": "Rawalpindi",
+    "correct": "Karachi",
+    "explanation": "The national headquarters of the Airport Security Force (ASF) is located in Karachi, Pakistan."
+  },
+  {
+    "question": "What is the role of the Compliance Monitoring Unit in ASF?",
+    "option1": "Quick Response Force",
+    "option2": "Supervising security operations",
+    "option3": "Counter Terrorism Unit",
+    "option4": "Airport Security Guards",
+    "correct": "Supervising security operations",
+    "explanation": "The Compliance Monitoring Unit ensures that all ASF security operations strictly adhere to established protocols and regulations."
+  },
+  {
+    "question": "What technology is used for perimeter security at major airports?",
+    "option1": "CCTV surveillance",
+    "option2": "Metal detectors",
+    "option3": "Thermal scanners",
+    "option4": "Laser fencing",
+    "correct": "Laser fencing",
+    "explanation": "Laser fencing is an advanced perimeter security technology used to detect unauthorized intrusions around airport boundaries."
+  },
+  {
+    "question": "Annex ___ is the fundamental document of aviation security applied across.",
+    "option1": "17",
+    "option2": "15",
+    "option3": "11",
+    "option4": "9",
+    "correct": "17",
+    "explanation": "ICAO Annex 17 is the primary international standard document dedicated to safeguarding civil aviation against acts of unlawful interference."
+  },
+  {
+    "question": "Radioactivity is the emission of ____.",
+    "option1": "Decibel",
+    "option2": "Radiation",
+    "option3": "CO2",
+    "option4": "Sound waves",
+    "correct": "Radiation",
+    "explanation": "Radioactivity is the spontaneous emission of radiation (alpha, beta, or gamma rays) from an unstable atomic nucleus."
+  },
+  {
+    "question": "In the geographic map, ____ is not a neighboring country of Pakistan.",
+    "option1": "China",
+    "option2": "Turkey",
+    "option3": "Afghanistan",
+    "option4": "Iran",
+    "correct": "Turkey",
+    "explanation": "Pakistan shares borders with China, Afghanistan, Iran, and India. Turkey is not a neighboring country."
+  },
+  {
+    "question": "____ has been discovered at Kalabagh.",
+    "option1": "Salt",
+    "option2": "Oil",
+    "option3": "Iron",
+    "option4": "Gold",
+    "correct": "Iron",
+    "explanation": "Significant iron ore deposits have been discovered in the Kalabagh region of Punjab, Pakistan."
+  },
+  {
+    "question": "ASF is responsible for the security of ____.",
+    "option1": "Air Bases",
+    "option2": "Airports/Aerodromes",
+    "option3": "Off-Site Air Facility",
+    "option4": "Military Cantonments",
+    "correct": "Airports/Aerodromes",
+    "explanation": "The primary mandate of the ASF is to provide security to all civil airports and aerodromes in Pakistan."
+  },
+  {
+    "question": "In 1905, the Partition of Bengal was made into ____.",
+    "option1": "South and East Bengal",
+    "option2": "South and North Bengal",
+    "option3": "West and East Bengal",
+    "option4": "North and East Bengal",
+    "correct": "West and East Bengal",
+    "explanation": "In 1905, Lord Curzon partitioned Bengal into two separate provinces: West Bengal and East Bengal."
+  },
+  {
+    "question": "____ was the third Governor General of Pakistan.",
+    "option1": "Liaquat Ali Khan",
+    "option2": "Ghulam Muhammad",
+    "option3": "Khawaja Nazimuddin",
+    "option4": "Iskander Mirza",
+    "correct": "Ghulam Muhammad",
+    "explanation": "Ghulam Muhammad served as the third Governor-General of Pakistan from 1951 to 1955."
+  },
+  {
+    "question": "The 2nd highest peak in the world is ____.",
+    "option1": "Mount Everest",
+    "option2": "Nanga Parbat",
+    "option3": "Koh-e-Sulaiman",
+    "option4": "K2",
+    "correct": "K2",
+    "explanation": "K2 (Mount Godwin-Austen) is the second-highest mountain in the world, located in the Karakoram range in Pakistan."
+  },
+  {
+    "question": "Capital of Thailand is ____.",
+    "option1": "Hongkong",
+    "option2": "Sydney",
+    "option3": "Bangkok",
+    "option4": "Manila",
+    "correct": "Bangkok",
+    "explanation": "Bangkok is the capital and most populous city of Thailand."
+  },
+  {
+    "question": "Hazrat Yaqoob A.S used to raise ____.",
+    "option1": "Goat and Sheep",
+    "option2": "Camels",
+    "option3": "Cows",
+    "option4": "Horses",
+    "correct": "Goat and Sheep",
+    "explanation": "Historical and Islamic references indicate that Hazrat Yaqoob (Jacob) A.S was a shepherd who raised goats and sheep."
+  },
+  {
+    "question": "Aligarh School was founded by ____.",
+    "option1": "Liaquat Ali Khan",
+    "option2": "Allama Iqbal",
+    "option3": "Sir Syed Ahmad Khan",
+    "option4": "Maulana Muhammad Ali Johar",
+    "correct": "Sir Syed Ahmad Khan",
+    "explanation": "Sir Syed Ahmad Khan founded the Muhammadan Anglo-Oriental (MAO) College in Aligarh, which later became Aligarh Muslim University."
+  },
+  {
+    "question": "Men’s Asia Cup 2022 was won by ____.",
+    "option1": "Sri Lanka",
+    "option2": "India",
+    "option3": "Pakistan",
+    "option4": "Bangladesh",
+    "correct": "Sri Lanka",
+    "explanation": "Sri Lanka defeated Pakistan in the final to win the Men's Asia Cup cricket tournament in 2022."
+  },
+  {
+    "question": "____ is the atmospheric layer of the earth.",
+    "option1": "Mantle",
+    "option2": "Outer Core",
+    "option3": "Stratosphere",
+    "option4": "Inner Core",
+    "correct": "Stratosphere",
+    "explanation": "The Stratosphere is the second major layer of Earth's atmosphere, located above the troposphere."
+  },
+  {
+    "question": "____ is the currency name of Algeria.",
+    "option1": "Riyal",
+    "option2": "Dinar",
+    "option3": "Rupiah",
+    "option4": "Dirham",
+    "correct": "Dinar",
+    "explanation": "The Algerian Dinar (DZD) is the official currency of Algeria."
+  },
+  {
+    "question": "Except ___, all are not permanent members of the UN Security Council.",
+    "option1": "China",
+    "option2": "Turkey",
+    "option3": "Germany",
+    "option4": "Japan",
+    "correct": "China",
+    "explanation": "China is one of the five permanent members of the UN Security Council. Turkey, Germany, and Japan are not."
+  },
+  {
+    "question": "He said, 'I saw him today' (Change into indirect speech).",
+    "option1": "He said that he has seen him today",
+    "option2": "He said that he has seen him yesterday",
+    "option3": "He said that he had seen him that day",
+    "option4": "He said that he saw him today",
+    "correct": "He said that he had seen him that day",
+    "explanation": "In indirect speech, present tense changes to past perfect ('had seen'), and 'today' changes to 'that day'."
+  },
+  {
+    "question": "Choose the correct spelling word:",
+    "option1": "Demonsterate",
+    "option2": "Dimonstrate",
+    "option3": "Demonstrate",
+    "option4": "Demonstrat",
+    "correct": "Demonstrate",
+    "explanation": "The correct English spelling of the word meaning to show clearly is 'Demonstrate'."
+  },
+  {
+    "question": "Preserve (Choose the most appropriate similar meaning word).",
+    "option1": "Consume",
+    "option2": "Conserve",
+    "option3": "Cut",
+    "option4": "Destroy",
+    "correct": "Conserve",
+    "explanation": "To preserve means to maintain something in its original state, which is synonymous with 'conserve'."
+  },
+  {
+    "question": "The (Sun) rises in the east and sets in the west. The word in bracket is a:",
+    "option1": "Noun",
+    "option2": "Adverb",
+    "option3": "Adjective",
+    "option4": "Verb",
+    "correct": "Noun",
+    "explanation": "'Sun' is a proper noun representing a specific celestial body."
+  },
+  {
+    "question": "Healthy (Find the comparative degree).",
+    "option1": "More Healthy",
+    "option2": "Healthier",
+    "option3": "Most Healthy",
+    "option4": "Healthiest",
+    "correct": "Healthier",
+    "explanation": "The comparative degree of the adjective 'healthy' is formed by changing 'y' to 'i' and adding 'er', making it 'healthier'."
+  },
+  {
+    "question": "Far (Find the superlative degree).",
+    "option1": "Farest",
+    "option2": "Farther most",
+    "option3": "More Far",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "The correct superlative degrees of 'far' are 'farthest' or 'furthest', neither of which is listed in the first three options."
+  },
+  {
+    "question": "Logical (Choose a similar meaning word).",
+    "option1": "Scientific",
+    "option2": "Simplest",
+    "option3": "Analytical",
+    "option4": "Emotional",
+    "correct": "Analytical",
+    "explanation": "Logical reasoning involves analysis, making 'analytical' the closest synonym among the choices."
+  },
+  {
+    "question": "Brief (Choose the most opposite word).",
+    "option1": "Elaboration",
+    "option2": "Precise",
+    "option3": "Visible",
+    "option4": "None of these",
+    "correct": "None of these",
+    "explanation": "The direct opposite of 'brief' (short) is 'long' or 'lengthy', which is not provided in the first three options."
+  },
+  {
+    "question": "First Jumma (Friday prayer) offered by Muslims was in which tribe's area?",
+    "option1": "Banu Makhzoom",
+    "option2": "Banu Hashim",
+    "option3": "Banu Salim",
+    "option4": "Banu Umayya",
+    "correct": "Banu Salim",
+    "explanation": "The first Friday prayer (Jumma) in Islamic history was offered in the area of the Banu Salim tribe in Madinah."
+  },
+  {
+    "question": "Name the son of Hazrat Ismail (A.S) at the place of Hijaz.",
+    "option1": "Qeydaar",
+    "option2": "Azabil",
+    "option3": "Manshi",
+    "option4": "Nabit",
+    "correct": "Qeydaar",
+    "explanation": "Qeydaar (Kedar) was the eldest son of Hazrat Ismail (A.S), from whom the Arab lineage is traced."
+  },
+  {
+    "question": "Which wife of Holy Prophet (SAW) was a great scholar?",
+    "option1": "Hazrat Khadija (RA)",
+    "option2": "Hazrat Ayesha (RA)",
+    "option3": "Hazrat Ume Salma (RA)",
+    "option4": "Hazrat Hafsa (RA)",
+    "correct": "Hazrat Ayesha (RA)",
+    "explanation": "Hazrat Ayesha (RA) is renowned in Islamic history as a great scholar, narrator of Hadith, and jurist."
+  },
+  {
+    "question": "Who were Haroot and Maroot?",
+    "option1": "Jinns",
+    "option2": "Animals",
+    "option3": "Human beings",
+    "option4": "Angels",
+    "correct": "Angels",
+    "explanation": "Haroot and Maroot were two angels mentioned in the Holy Quran (Surah Al-Baqarah) who were sent to test the people of Babylon."
+  },
+  {
+    "question": "The Hajj pilgrims are required to wear Ihram at a place called:",
+    "option1": "Mina",
+    "option2": "Meeqat",
+    "option3": "Marwa",
+    "option4": "Arafat",
+    "correct": "Meeqat",
+    "explanation": "Meeqat is the designated boundary where pilgrims must enter the state of Ihram before proceeding to Makkah."
+  },
+  {
+    "question": "Hazrat Yaqoob (A.S) had how many sons?",
+    "option1": "8",
+    "option2": "10",
+    "option3": "12",
+    "option4": "14",
+    "correct": "12",
+    "explanation": "Hazrat Yaqoob (Jacob) had 12 sons, who became the patriarchs of the Twelve Tribes of Israel."
+  },
+  {
+    "question": "The first Ghazwa (battle) of Islam is:",
+    "option1": "Badr",
+    "option2": "Uhud",
+    "option3": "Abwa",
+    "option4": "Khandaq",
+    "correct": "Abwa",
+    "explanation": "Ghazwa-e-Abwa (also known as Waddan) was the first military expedition (Ghazwa) led by the Holy Prophet (SAW) in 2 AH."
+  },
+  {
+    "question": "What is the real name of Holy Prophet's (PBUH) uncle Hazrat Abu Talib?",
+    "option1": "Abd-e-Manaf",
+    "option2": "Abdullah",
+    "option3": "Abd-e-Kaab",
+    "option4": "Abdul Muttalib",
+    "correct": "Abd-e-Manaf",
+    "explanation": "The real name of Hazrat Abu Talib, the beloved uncle and protector of the Holy Prophet (PBUH), was Abd-e-Manaf."
+  },
+  {
+    "question": "Hijri calendar was started during the reign of:",
+    "option1": "Hazrat Abu Bakar (RA)",
+    "option2": "Hazrat Umar (RA)",
+    "option3": "Hazrat Usman (RA)",
+    "option4": "Hazrat Ali (RA)",
+    "correct": "Hazrat Umar (RA)",
+    "explanation": "The Islamic Hijri calendar was officially instituted during the Caliphate of Hazrat Umar Farooq (RA)."
+  },
+  {
+    "question": "The meaning of 'Aalam-e-Barzakh' is:",
+    "option1": "After Birth",
+    "option2": "After Death",
+    "option3": "Before Birth",
+    "option4": "Day of Judgment",
+    "correct": "After Death",
+    "explanation": "Aalam-e-Barzakh refers to the intermediate state or barrier between the physical world and the Day of Judgment, beginning after death."
+  },
+  {
+    "question": "Which Surah was recited by Holy Prophet (SAW) at the time of migration (Hijrah)?",
+    "option1": "Surah Rehman",
+    "option2": "Surah Hujrat",
+    "option3": "Surah Nasr",
+    "option4": "Surah Yaseen",
+    "correct": "Surah Yaseen",
+    "explanation": "It is narrated in Hadith that the Holy Prophet (SAW) recited Surah Yaseen while leaving Makkah during the Hijrah."
+  },
+  {
+    "question": "Ghazwa-e-Badr occurred in which Hijri year?",
+    "option1": "2 Hijri",
+    "option2": "3 Hijri",
+    "option3": "4 Hijri",
+    "option4": "5 Hijri",
+    "correct": "2 Hijri",
+    "explanation": "The historic Battle of Badr, the first major battle in Islam, took place in the 2nd year of Hijrah."
+  },
+  {
+    "question": "Battle of Trench (Ghazwa-e-Khandaq) was fought in which Hijri year?",
+    "option1": "2 A.H",
+    "option2": "4 A.H",
+    "option3": "5 A.H",
+    "option4": "6 A.H",
+    "correct": "5 A.H",
+    "explanation": "The Battle of the Trench was fought in the 5th year of Hijrah (627 CE) to defend Madinah from the confederate tribes."
+  },
+  {
+    "question": "Wuzu (Ablution) and Tayyamum are mentioned in which Surah of the Holy Quran?",
+    "option1": "Surah Rehman",
+    "option2": "Surah Toba",
+    "option3": "Surah Noor",
+    "option4": "Surah Maida",
+    "correct": "Surah Maida",
+    "explanation": "The commandments and procedures for Wuzu and Tayyamum are explicitly detailed in Surah Al-Maida (Verse 6)."
+  }
+]
