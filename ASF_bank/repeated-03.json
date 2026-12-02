@@ -1,0 +1,452 @@
+[
+  {
+    "question": "The very first Ghazwa led by the Holy Prophet (PBUH) was:",
+    "option1": "Ghazwa-e-Badr",
+    "option2": "Ghazwa-e-Uhud",
+    "option3": "Ghazwa-e-Waddan (Abwa)",
+    "option4": "Ghazwa-e-Khandaq",
+    "correct": "Ghazwa-e-Waddan (Abwa)",
+    "explanation": "Ghazwa-e-Waddan (also known as Abwa) was the first military expedition led by the Prophet (PBUH) in 2 A.H."
+  },
+  {
+    "question": "The largest Ghazwa (battle) in Islamic history was:",
+    "option1": "Ghazwa-e-Badr",
+    "option2": "Ghazwa-e-Tabuk",
+    "option3": "Ghazwa-e-Ahzab",
+    "option4": "Ghazwa-e-Hunain",
+    "correct": "Ghazwa-e-Tabuk",
+    "explanation": "Ghazwa-e-Tabuk (9 A.H.) was the largest expedition, involving 30,000 Muslims."
+  },
+  {
+    "question": "The first official census of Pakistan was conducted in:",
+    "option1": "1947",
+    "option2": "1951",
+    "option3": "1961",
+    "option4": "1972",
+    "correct": "1951",
+    "explanation": "The first census of Pakistan was held in 1951, recording a population of approximately 33.7 million."
+  },
+  {
+    "question": "Pakistan shares its longest international border with:",
+    "option1": "India",
+    "option2": "China",
+    "option3": "Iran",
+    "option4": "Afghanistan",
+    "correct": "Afghanistan",
+    "explanation": "The Durand Line border with Afghanistan is the longest, stretching approximately 2,640 km."
+  },
+  {
+    "question": "The national sport of Pakistan is:",
+    "option1": "Cricket",
+    "option2": "Squash",
+    "option3": "Field Hockey",
+    "option4": "Kabaddi",
+    "correct": "Field Hockey",
+    "explanation": "Field Hockey is the official national sport of Pakistan, with the country winning the World Cup four times."
+  },
+  {
+    "question": "What is the synonym of the word 'Pragmatic'?",
+    "option1": "Idealistic",
+    "option2": "Practical",
+    "option3": "Theoretical",
+    "option4": "Impractical",
+    "correct": "Practical",
+    "explanation": "Pragmatic means dealing with things sensibly and realistically, based on practical rather than theoretical considerations."
+  },
+  {
+    "question": "What is the antonym of the word 'Meticulous'?",
+    "option1": "Careful",
+    "option2": "Precise",
+    "option3": "Careless",
+    "option4": "Thorough",
+    "correct": "Careless",
+    "explanation": "Meticulous means showing great attention to detail. Its opposite is careless or sloppy."
+  },
+  {
+    "question": "Choose the correct preposition: 'He was accused ___ theft.'",
+    "option1": "with",
+    "option2": "for",
+    "option3": "by",
+    "option4": "of",
+    "correct": "of",
+    "explanation": "The verb 'accused' is always followed by the preposition 'of' when stating the crime or fault."
+  },
+  {
+    "question": "Choose the correct preposition: 'This book is superior ___ that one.'",
+    "option1": "than",
+    "option2": "from",
+    "option3": "to",
+    "option4": "over",
+    "correct": "to",
+    "explanation": "Adjectives ending in '-ior' (superior, inferior, junior, senior) are always followed by 'to', not 'than'."
+  },
+  {
+    "question": "In computer memory, 1 Kilobyte (KB) is exactly equal to:",
+    "option1": "1000 Bytes",
+    "option2": "1024 Bytes",
+    "option3": "512 Bytes",
+    "option4": "2048 Bytes",
+    "correct": "1024 Bytes",
+    "explanation": "In binary computing, 1 Kilobyte is equal to 2^10, which is 1024 Bytes."
+  },
+  {
+    "question": "What does the acronym 'CPU' stand for?",
+    "option1": "Central Process Unit",
+    "option2": "Central Processing Unit",
+    "option3": "Computer Personal Unit",
+    "option4": "Central Processor Utility",
+    "correct": "Central Processing Unit",
+    "explanation": "CPU stands for Central Processing Unit, often referred to as the 'brain' of the computer."
+  },
+  {
+    "question": "Which blood group is known as the 'Universal Recipient'?",
+    "option1": "O Negative",
+    "option2": "A Positive",
+    "option3": "AB Positive",
+    "option4": "B Negative",
+    "correct": "AB Positive",
+    "explanation": "AB Positive individuals can receive blood from any other blood type, making them universal recipients."
+  },
+  {
+    "question": "The hardest naturally occurring substance on Earth is:",
+    "option1": "Gold",
+    "option2": "Iron",
+    "option3": "Diamond",
+    "option4": "Platinum",
+    "correct": "Diamond",
+    "explanation": "Diamond is the hardest known natural material, scoring a 10 on the Mohs scale of mineral hardness."
+  },
+  {
+    "question": "Which gas is commonly used as a refrigerant in household refrigerators?",
+    "option1": "Oxygen",
+    "option2": "Nitrogen",
+    "option3": "Freon (Chlorofluorocarbon)",
+    "option4": "Hydrogen",
+    "correct": "Freon (Chlorofluorocarbon)",
+    "explanation": "Freon (a type of CFC or HCFC) is widely used as a cooling agent in refrigeration and air conditioning systems."
+  },
+  {
+    "question": "The longest river in the world is:",
+    "option1": "Amazon River",
+    "option2": "Nile River",
+    "option3": "Yangtze River",
+    "option4": "Mississippi River",
+    "correct": "Nile River",
+    "explanation": "The Nile River in Africa is traditionally recognized as the longest river in the world, at approximately 6,650 km."
+  },
+  {
+    "question": "The smallest continent in the world by land area is:",
+    "option1": "Europe",
+    "option2": "Antarctica",
+    "option3": "Australia",
+    "option4": "South America",
+    "correct": "Australia",
+    "explanation": "Australia is the smallest continent, covering about 8.6 million square kilometers."
+  },
+  {
+    "question": "The largest island in the world is:",
+    "option1": "Madagascar",
+    "option2": "Greenland",
+    "option3": "New Guinea",
+    "option4": "Borneo",
+    "correct": "Greenland",
+    "explanation": "Greenland is the world's largest island, covering over 2.1 million square kilometers."
+  },
+  {
+    "question": "Who was the first female Governor of a province in Pakistan?",
+    "option1": "Benazir Bhutto",
+    "option2": "Hina Rabbani Khar",
+    "option3": "Raana Liaquat Ali Khan",
+    "option4": "Asma Jahangir",
+    "correct": "Raana Liaquat Ali Khan",
+    "explanation": "Raana Liaquat Ali Khan served as the Governor of Sindh from 1973 to 1976, the first woman to hold this position."
+  },
+  {
+    "question": "The first Viceroy of Pakistan was:",
+    "option1": "Lord Wavell",
+    "option2": "Lord Mountbatten",
+    "option3": "Lord Curzon",
+    "option4": "Lord Minto",
+    "correct": "Lord Mountbatten",
+    "explanation": "Lord Louis Mountbatten served as the first Governor-General (Viceroy) of independent Pakistan in 1947."
+  },
+  {
+    "question": "The partition of Bengal was announced in the year:",
+    "option1": "1905",
+    "option2": "1906",
+    "option3": "1911",
+    "option4": "1947",
+    "correct": "1905",
+    "explanation": "The partition of Bengal was enacted in 1905 by Lord Curzon and was later annulled in 1911."
+  },
+  {
+    "question": "The founder of the Mughal Empire in the Indian subcontinent was:",
+    "option1": "Akbar",
+    "option2": "Humayun",
+    "option3": "Babur",
+    "option4": "Aurangzeb",
+    "correct": "Babur",
+    "explanation": "Zahir-ud-din Muhammad Babur founded the Mughal Empire after his victory at the First Battle of Panipat in 1526."
+  },
+  {
+    "question": "How many verses (Ayat) are there in Surah Al-Fatiha?",
+    "option1": "5",
+    "option2": "6",
+    "option3": "7",
+    "option4": "8",
+    "correct": "7",
+    "explanation": "Surah Al-Fatiha consists of exactly 7 verses, making it the shortest complete Surah by verse count (excluding Al-Kausar, Al-Asr, etc., but Fatiha is universally known for its 7 Ayats)."
+  },
+  {
+    "question": "The foster mother of the Holy Prophet (PBUH) was:",
+    "option1": "Hazrat Amina (R.A)",
+    "option2": "Hazrat Halima Sadia (R.A)",
+    "option3": "Hazrat Khadija (R.A)",
+    "option4": "Hazrat Umm-e-Aiman (R.A)",
+    "correct": "Hazrat Halima Sadia (R.A)",
+    "explanation": "Hazrat Halima Sadia belonged to the Banu Saad tribe and was the foster mother who nursed the Prophet (PBUH) in his early childhood."
+  },
+  {
+    "question": "The complete story of Hazrat Yusuf (A.S) is mentioned in which Surah?",
+    "option1": "Surah Ibrahim",
+    "option2": "Surah Yusuf",
+    "option3": "Surah Maryam",
+    "option4": "Surah Al-Anbiya",
+    "correct": "Surah Yusuf",
+    "explanation": "Surah Yusuf is unique as it contains the continuous, detailed narrative of a single Prophet (Hazrat Yusuf A.S) from beginning to end."
+  },
+  {
+    "question": "What is the mandatory Zakat rate on gold and silver?",
+    "option1": "1.5%",
+    "option2": "2.5%",
+    "option3": "5.0%",
+    "option4": "10.0%",
+    "correct": "2.5%",
+    "explanation": "The standard rate of Zakat on accumulated wealth, including gold and silver, is 2.5% (or 1/40th) of the total value."
+  },
+  {
+    "question": "If a shirt costs Rs. 500 and is sold for Rs. 600, what is the profit percentage?",
+    "option1": "10%",
+    "option2": "15%",
+    "option3": "20%",
+    "option4": "25%",
+    "correct": "20%",
+    "explanation": "Profit = 600 - 500 = 100. Profit Percentage = (100 / 500) * 100 = 20%."
+  },
+  {
+    "question": "What is the Least Common Multiple (LCM) of 4, 6, and 8?",
+    "option1": "12",
+    "option2": "16",
+    "option3": "24",
+    "option4": "48",
+    "correct": "24",
+    "explanation": "The smallest number divisible by 4, 6, and 8 without a remainder is 24."
+  },
+  {
+    "question": "A train travels 120 km in 2 hours. What is its average speed?",
+    "option1": "40 km/h",
+    "option2": "50 km/h",
+    "option3": "60 km/h",
+    "option4": "80 km/h",
+    "correct": "60 km/h",
+    "explanation": "Average Speed = Total Distance / Total Time = 120 km / 2 hours = 60 km/h."
+  },
+  {
+    "question": "Which planet in our solar system is known as the 'Red Planet'?",
+    "option1": "Venus",
+    "option2": "Mars",
+    "option3": "Jupiter",
+    "option4": "Saturn",
+    "correct": "Mars",
+    "explanation": "Mars is called the Red Planet due to the iron oxide (rust) prevalent on its surface, giving it a reddish appearance."
+  },
+  {
+    "question": "The scientific study of fossils is called:",
+    "option1": "Archaeology",
+    "option2": "Paleontology",
+    "option3": "Geology",
+    "option4": "Anthropology",
+    "correct": "Paleontology",
+    "explanation": "Paleontology is the branch of science concerned with fossil animals and plants."
+  },
+  {
+    "question": "The primary greenhouse gas responsible for global warming is:",
+    "option1": "Oxygen",
+    "option2": "Nitrogen",
+    "option3": "Carbon Dioxide",
+    "option4": "Helium",
+    "correct": "Carbon Dioxide",
+    "explanation": "Carbon Dioxide (CO2) is the most significant long-lived greenhouse gas in Earth's atmosphere."
+  },
+  {
+    "question": "The capital city of Afghanistan is:",
+    "option1": "Kandahar",
+    "option2": "Herat",
+    "option3": "Kabul",
+    "option4": "Mazar-i-Sharif",
+    "correct": "Kabul",
+    "explanation": "Kabul is the capital and largest city of Afghanistan."
+  },
+  {
+    "question": "The official currency of China is the:",
+    "option1": "Won",
+    "option2": "Yen",
+    "option3": "Yuan (Renminbi)",
+    "option4": "Baht",
+    "correct": "Yuan (Renminbi)",
+    "explanation": "The official currency of the People's Republic of China is the Renminbi, with the Yuan as its primary unit."
+  },
+  {
+    "question": "The headquarters of the World Health Organization (WHO) is located in:",
+    "option1": "New York, USA",
+    "option2": "Geneva, Switzerland",
+    "option3": "Paris, France",
+    "option4": "London, UK",
+    "correct": "Geneva, Switzerland",
+    "explanation": "The WHO headquarters has been located in Geneva, Switzerland, since its establishment in 1948."
+  },
+  {
+    "question": "Who wrote the lyrics of the National Anthem of Pakistan?",
+    "option1": "Allama Iqbal",
+    "option2": "Faiz Ahmad Faiz",
+    "option3": "Hafeez Jalandhari",
+    "option4": "Ahmed Faraz",
+    "correct": "Hafeez Jalandhari",
+    "explanation": "Hafeez Jalandhari wrote the Urdu lyrics of the Pakistani national anthem, which was officially adopted in 1954."
+  },
+  {
+    "question": "The 'Land of Five Rivers' is the nickname for which Pakistani province?",
+    "option1": "Sindh",
+    "option2": "Khyber Pakhtunkhwa",
+    "option3": "Punjab",
+    "option4": "Balochistan",
+    "correct": "Punjab",
+    "explanation": "Punjab translates to 'Five Waters', referring to the five rivers of the Indus river system: Jhelum, Chenab, Ravi, Beas, and Sutlej."
+  },
+  {
+    "question": "The historic Khyber Pass connects Peshawar (Pakistan) with:",
+    "option1": "Tehran, Iran",
+    "option2": "Kabul, Afghanistan",
+    "option3": "Tashkent, Uzbekistan",
+    "option4": "New Delhi, India",
+    "correct": "Kabul, Afghanistan",
+    "explanation": "The Khyber Pass is a mountain pass in the Spin Ghar mountains, connecting Peshawar to Kabul."
+  },
+  {
+    "question": "The first nuclear power plant in Pakistan (KANUPP) was established in:",
+    "option1": "Lahore",
+    "option2": "Karachi",
+    "option3": "Islamabad",
+    "option4": "Quetta",
+    "correct": "Karachi",
+    "explanation": "The Karachi Nuclear Power Plant (KANUPP) was the first commercial nuclear power plant in Pakistan, commissioned in 1972."
+  },
+  {
+    "question": "The SI unit of electric current is the:",
+    "option1": "Volt",
+    "option2": "Ohm",
+    "option3": "Ampere",
+    "option4": "Watt",
+    "correct": "Ampere",
+    "explanation": "Electric current is measured in Amperes (Amps), named after the French physicist André-Marie Ampère."
+  },
+  {
+    "question": "What is the synonym of the word 'Diligent'?",
+    "option1": "Lazy",
+    "option2": "Hardworking",
+    "option3": "Careless",
+    "option4": "Slow",
+    "correct": "Hardworking",
+    "explanation": "Diligent means having or showing care and conscientiousness in one's work or duties."
+  },
+  {
+    "question": "What is the antonym of the word 'Optimistic'?",
+    "option1": "Hopeful",
+    "option2": "Pessimistic",
+    "option3": "Cheerful",
+    "option4": "Confident",
+    "correct": "Pessimistic",
+    "explanation": "Optimistic means hopeful and confident about the future. Its direct opposite is pessimistic."
+  },
+  {
+    "question": "Choose the correctly spelled word:",
+    "option1": "Comittee",
+    "option2": "Committee",
+    "option3": "Comitee",
+    "option4": "Commitee",
+    "correct": "Committee",
+    "explanation": "The correct spelling is 'Committee', featuring double 'm', double 't', and double 'e'."
+  },
+  {
+    "question": "Choose the correct preposition: 'She is interested ___ learning French.'",
+    "option1": "on",
+    "option2": "at",
+    "option3": "in",
+    "option4": "with",
+    "correct": "in",
+    "explanation": "The adjective 'interested' is always followed by the preposition 'in'."
+  },
+  {
+    "question": "Legally, the Airport Security Force (ASF) is categorized as a:",
+    "option1": "Military Combat Force",
+    "option2": "Federal Civil Armed Force",
+    "option3": "Provincial Police Force",
+    "option4": "Private Security Agency",
+    "correct": "Federal Civil Armed Force",
+    "explanation": "Under the ASF Act 1975, it is established as a federal civil armed force responsible for protecting civil aviation."
+  },
+  {
+    "question": "Which Surah is known as 'Umm-ul-Kitab' (The Mother of the Book)?",
+    "option1": "Surah Al-Baqarah",
+    "option2": "Surah Al-Fatiha",
+    "option3": "Surah Al-Ikhlas",
+    "option4": "Surah Yasin",
+    "correct": "Surah Al-Fatiha",
+    "explanation": "Surah Al-Fatiha is called Umm-ul-Kitab because it contains the essence of the entire Quran."
+  },
+  {
+    "question": "The Battle of Khyber was fought in which Hijri year?",
+    "option1": "5 A.H.",
+    "option2": "6 A.H.",
+    "option3": "7 A.H.",
+    "option4": "8 A.H.",
+    "correct": "7 A.H.",
+    "explanation": "The Battle of Khyber took place in the 7th year of Hijrah (628 A.D.)."
+  },
+  {
+    "question": "The Islamic title 'Khatam-un-Nabiyyin' means:",
+    "option1": "The Mercy for all worlds",
+    "option2": "The Truthful",
+    "option3": "Seal of the Prophets",
+    "option4": "The Chosen One",
+    "correct": "Seal of the Prophets",
+    "explanation": "Khatam-un-Nabiyyin means the last and final Prophet, after whom no prophet will come."
+  },
+  {
+    "question": "What is 15% of 300?",
+    "option1": "30",
+    "option2": "45",
+    "option3": "50",
+    "option4": "60",
+    "correct": "45",
+    "explanation": "10% of 300 is 30, and 5% is 15. Adding them together (30 + 15) gives 45."
+  },
+  {
+    "question": "The largest hot desert in the world is the:",
+    "option1": "Gobi Desert",
+    "option2": "Sahara Desert",
+    "option3": "Kalahari Desert",
+    "option4": "Arabian Desert",
+    "correct": "Sahara Desert",
+    "explanation": "The Sahara is the largest hot desert in the world, covering most of North Africa."
+  },
+  {
+    "question": "The chemical symbol for the element Gold is:",
+    "option1": "Ag",
+    "option2": "Fe",
+    "option3": "Au",
+    "option4": "Pb",
+    "correct": "Au",
+    "explanation": "The symbol 'Au' comes from the Latin word 'Aurum', meaning gold."
+  }
+]

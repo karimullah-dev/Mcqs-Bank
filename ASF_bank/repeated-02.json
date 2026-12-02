@@ -1,0 +1,452 @@
+[
+  {
+    "question": "Who seconded the Lahore Resolution (Pakistan Resolution) in 1940?",
+    "option1": "Nawab Salimullah Khan",
+    "option2": "Chaudhry Khaliquzzaman",
+    "option3": "Maulana Zafar Ali Khan",
+    "option4": "Sikandar Hayat Khan",
+    "correct": "Chaudhry Khaliquzzaman",
+    "explanation": "The Lahore Resolution was moved by A.K. Fazlul Huq and seconded by Chaudhry Khaliquzzaman on behalf of the United Provinces."
+  },
+  {
+    "question": "The 1973 Constitution of Pakistan was enforced on:",
+    "option1": "23rd March 1973",
+    "option2": "14th August 1973",
+    "option3": "1st January 1974",
+    "option4": "25th December 1973",
+    "correct": "14th August 1973",
+    "explanation": "Although passed in April 1973, the 1973 Constitution was officially enforced on 14th August 1973."
+  },
+  {
+    "question": "What is the longest river in Pakistan?",
+    "option1": "Jhelum",
+    "option2": "Chenab",
+    "option3": "Indus",
+    "option4": "Ravi",
+    "correct": "Indus",
+    "explanation": "The Indus River is the longest and largest river in Pakistan, flowing approximately 3,180 km."
+  },
+  {
+    "question": "Which is the largest dam in Pakistan by storage capacity?",
+    "option1": "Mangla Dam",
+    "option2": "Tarbela Dam",
+    "option3": "Warsak Dam",
+    "option4": "Hub Dam",
+    "correct": "Tarbela Dam",
+    "explanation": "Tarbela Dam, located on the Indus River, is the largest earth-filled dam in the world and the largest in Pakistan."
+  },
+  {
+    "question": "The capital city of Turkey is:",
+    "option1": "Istanbul",
+    "option2": "Ankara",
+    "option3": "Izmir",
+    "option4": "Antalya",
+    "correct": "Ankara",
+    "explanation": "Ankara is the capital of Turkey. Istanbul is the largest city but not the capital."
+  },
+  {
+    "question": "What is the official currency of the United Kingdom?",
+    "option1": "Euro",
+    "option2": "Dollar",
+    "option3": "Pound Sterling",
+    "option4": "Franc",
+    "correct": "Pound Sterling",
+    "explanation": "The official currency of the UK is the Pound Sterling (GBP)."
+  },
+  {
+    "question": "Which is the largest planet in our solar system?",
+    "option1": "Earth",
+    "option2": "Saturn",
+    "option3": "Jupiter",
+    "option4": "Neptune",
+    "correct": "Jupiter",
+    "explanation": "Jupiter is the largest planet in the solar system, with a mass more than twice that of all other planets combined."
+  },
+  {
+    "question": "The scientific study of birds is known as:",
+    "option1": "Entomology",
+    "option2": "Ornithology",
+    "option3": "Zoology",
+    "option4": "Ecology",
+    "correct": "Ornithology",
+    "explanation": "Ornithology is the branch of zoology that deals with the study of birds."
+  },
+  {
+    "question": "The largest organ of the human body is the:",
+    "option1": "Liver",
+    "option2": "Heart",
+    "option3": "Brain",
+    "option4": "Skin",
+    "correct": "Skin",
+    "explanation": "The skin is the largest organ of the human body, serving as a protective barrier."
+  },
+  {
+    "question": "Which blood group is known as the 'Universal Donor'?",
+    "option1": "A Positive",
+    "option2": "B Negative",
+    "option3": "O Negative",
+    "option4": "AB Positive",
+    "correct": "O Negative",
+    "explanation": "O Negative blood lacks A, B, and Rh antigens, making it safe to transfuse to any blood type in emergencies."
+  },
+  {
+    "question": "What is the synonym of the word 'Candid'?",
+    "option1": "Secretive",
+    "option2": "Frank",
+    "option3": "Deceptive",
+    "option4": "Shy",
+    "correct": "Frank",
+    "explanation": "Candid means truthful and straightforward; frank."
+  },
+  {
+    "question": "What is the antonym of the word 'Frugal'?",
+    "option1": "Thrifty",
+    "option2": "Economical",
+    "option3": "Extravagant",
+    "option4": "Careful",
+    "correct": "Extravagant",
+    "explanation": "Frugal means sparing or economical. Its opposite is extravagant or wasteful."
+  },
+  {
+    "question": "Choose the correct preposition: 'Everyone must abide ___ the rules.'",
+    "option1": "with",
+    "option2": "by",
+    "option3": "to",
+    "option4": "on",
+    "correct": "by",
+    "explanation": "The verb 'abide' is always followed by the preposition 'by' when meaning to accept or act in accordance with a rule."
+  },
+  {
+    "question": "Choose the correct preposition: 'He is addicted ___ gambling.'",
+    "option1": "with",
+    "option2": "in",
+    "option3": "of",
+    "option4": "to",
+    "correct": "to",
+    "explanation": "The adjective 'addicted' is followed by the preposition 'to'."
+  },
+  {
+    "question": "What is 3/4 of 200?",
+    "option1": "100",
+    "option2": "150",
+    "option3": "175",
+    "option4": "50",
+    "correct": "150",
+    "explanation": "To find 3/4 of 200, divide 200 by 4 (which is 50) and multiply by 3, resulting in 150."
+  },
+  {
+    "question": "What is the average of the numbers: 10, 20, 30, 40, and 50?",
+    "option1": "25",
+    "option2": "30",
+    "option3": "35",
+    "option4": "40",
+    "correct": "30",
+    "explanation": "The sum is 150. Divided by 5 numbers, the average is 30."
+  },
+  {
+    "question": "What is the next number in the series: 2, 4, 8, 16, ___?",
+    "option1": "24",
+    "option2": "32",
+    "option3": "20",
+    "option4": "64",
+    "correct": "32",
+    "explanation": "Each number is multiplied by 2. 16 x 2 = 32."
+  },
+  {
+    "question": "In the context of Pakistani government jobs, what does 'BPS' stand for?",
+    "option1": "Basic Pay Structure",
+    "option2": "Basic Pay Scale",
+    "option3": "Budgetary Pay System",
+    "option4": "Bureau of Public Service",
+    "correct": "Basic Pay Scale",
+    "explanation": "BPS stands for Basic Pay Scale, which determines the salary and grade of a government employee in Pakistan."
+  },
+  {
+    "question": "Quaid-e-Azam Muhammad Ali Jinnah became the permanent President of the All India Muslim League in:",
+    "option1": "1930",
+    "option2": "1934",
+    "option3": "1940",
+    "option4": "1947",
+    "correct": "1934",
+    "explanation": "Jinnah was elected as the permanent President of the Muslim League in 1934, a position he held until the creation of Pakistan."
+  },
+  {
+    "question": "What is the title of Hazrat Usman (R.A)?",
+    "option1": "Asadullah",
+    "option2": "Zun-Nurain",
+    "option3": "Ameen-ul-Umat",
+    "option4": "Faruq",
+    "correct": "Zun-Nurain",
+    "explanation": "Hazrat Usman (R.A) is known as 'Zun-Nurain' (Possessor of Two Lights) because he married two daughters of the Prophet (PBUH)."
+  },
+  {
+    "question": "The Battle of Uhud was fought in which Hijri year?",
+    "option1": "2 A.H.",
+    "option2": "3 A.H.",
+    "option3": "4 A.H.",
+    "option4": "5 A.H.",
+    "correct": "3 A.H.",
+    "explanation": "The Battle of Uhud took place in the 3rd year of Hijrah (625 A.D.)."
+  },
+  {
+    "question": "What is the total number of Rukus (sections) in the Holy Quran?",
+    "option1": "540",
+    "option2": "558",
+    "option3": "600",
+    "option4": "114",
+    "correct": "558",
+    "explanation": "The Holy Quran is divided into 558 Rukus for the purpose of recitation and understanding."
+  },
+  {
+    "question": "The headquarters of SAARC (South Asian Association for Regional Cooperation) is located in:",
+    "option1": "New Delhi, India",
+    "option2": "Dhaka, Bangladesh",
+    "option3": "Kathmandu, Nepal",
+    "option4": "Islamabad, Pakistan",
+    "correct": "Kathmandu, Nepal",
+    "explanation": "The SAARC Secretariat is headquartered in Kathmandu, Nepal."
+  },
+  {
+    "question": "Which is the largest continent in the world by area?",
+    "option1": "Africa",
+    "option2": "North America",
+    "option3": "Asia",
+    "option4": "Europe",
+    "correct": "Asia",
+    "explanation": "Asia is the largest continent, covering about 30% of the Earth's total land area."
+  },
+  {
+    "question": "The SI unit of Force is:",
+    "option1": "Joule",
+    "option2": "Watt",
+    "option3": "Newton",
+    "option4": "Pascal",
+    "correct": "Newton",
+    "explanation": "Force is measured in Newtons (N), named after Sir Isaac Newton."
+  },
+  {
+    "question": "Which gas is commonly filled in electric light bulbs to prevent the filament from burning?",
+    "option1": "Oxygen",
+    "option2": "Hydrogen",
+    "option3": "Nitrogen or Argon",
+    "option4": "Carbon Dioxide",
+    "correct": "Nitrogen or Argon",
+    "explanation": "Inert gases like Nitrogen or Argon are used in bulbs to prevent the oxidation and burning of the tungsten filament."
+  },
+  {
+    "question": "What is the synonym of the word 'Ephemeral'?",
+    "option1": "Eternal",
+    "option2": "Short-lived",
+    "option3": "Permanent",
+    "option4": "Heavy",
+    "correct": "Short-lived",
+    "explanation": "Ephemeral means lasting for a very short time."
+  },
+  {
+    "question": "What is the antonym of the word 'Benevolent'?",
+    "option1": "Kind",
+    "option2": "Generous",
+    "option3": "Malevolent",
+    "option4": "Charitable",
+    "correct": "Malevolent",
+    "explanation": "Benevolent means well-meaning and kindly. Malevolent means having or showing a wish to do evil to others."
+  },
+  {
+    "question": "Choose the correctly spelled word:",
+    "option1": "Embarass",
+    "option2": "Embarrass",
+    "option3": "Embaras",
+    "option4": "Embarras",
+    "correct": "Embarrass",
+    "explanation": "The correct spelling is 'Embarrass', with double 'r' and double 's'."
+  },
+  {
+    "question": "If x + 5 = 12, what is the value of x?",
+    "option1": "5",
+    "option2": "6",
+    "option3": "7",
+    "option4": "8",
+    "correct": "7",
+    "explanation": "Subtracting 5 from both sides gives x = 12 - 5 = 7."
+  },
+  {
+    "question": "The boundary line between Pakistan and Afghanistan is known as the:",
+    "option1": "Radcliffe Line",
+    "option2": "McMahon Line",
+    "option3": "Durand Line",
+    "option4": "Line of Control",
+    "correct": "Durand Line",
+    "explanation": "The Durand Line, established in 1893, serves as the international border between Pakistan and Afghanistan."
+  },
+  {
+    "question": "What is the exact height of K-2 in meters?",
+    "option1": "8,848 m",
+    "option2": "8,611 m",
+    "option3": "8,126 m",
+    "option4": "7,850 m",
+    "correct": "8,611 m",
+    "explanation": "K-2 stands at 8,611 meters (28,251 feet) above sea level, making it the second-highest mountain in the world."
+  },
+  {
+    "question": "Who was the first Muezzin (caller to prayer) in Islam?",
+    "option1": "Hazrat Abu Bakr (R.A)",
+    "option2": "Hazrat Bilal (R.A)",
+    "option3": "Hazrat Umar (R.A)",
+    "option4": "Hazrat Zaid (R.A)",
+    "correct": "Hazrat Bilal (R.A)",
+    "explanation": "Hazrat Bilal ibn Rabah (R.A) was chosen by the Prophet (PBUH) to be the first Muezzin of Islam due to his beautiful voice."
+  },
+  {
+    "question": "Which Surah is known as the 'Heart of the Quran'?",
+    "option1": "Surah Al-Fatiha",
+    "option2": "Surah Al-Baqarah",
+    "option3": "Surah Yasin",
+    "option4": "Surah Ar-Rahman",
+    "correct": "Surah Yasin",
+    "explanation": "Surah Yasin is often referred to as the 'Heart of the Quran' due to its central themes of resurrection and prophethood."
+  },
+  {
+    "question": "How many Prophets are mentioned by name in the Holy Quran?",
+    "option1": "25",
+    "option2": "26",
+    "option3": "124,000",
+    "option4": "313",
+    "correct": "26",
+    "explanation": "Exactly 26 Prophets are mentioned by name in the Holy Quran, though Muslims believe there were 124,000 in total."
+  },
+  {
+    "question": "Who is the founder of Microsoft?",
+    "option1": "Steve Jobs",
+    "option2": "Mark Zuckerberg",
+    "option3": "Bill Gates",
+    "option4": "Elon Musk",
+    "correct": "Bill Gates",
+    "explanation": "Bill Gates co-founded Microsoft Corporation with Paul Allen in 1975."
+  },
+  {
+    "question": "Deficiency of Iron in the human body primarily causes:",
+    "option1": "Scurvy",
+    "option2": "Rickets",
+    "option3": "Anemia",
+    "option4": "Goiter",
+    "correct": "Anemia",
+    "explanation": "Iron deficiency leads to a lack of healthy red blood cells, a condition known as Anemia."
+  },
+  {
+    "question": "What is the antonym of the word 'Expand'?",
+    "option1": "Grow",
+    "option2": "Contract",
+    "option3": "Enlarge",
+    "option4": "Inflate",
+    "correct": "Contract",
+    "explanation": "Expand means to become larger. Its direct opposite is to contract or shrink."
+  },
+  {
+    "question": "What is the ratio of 20 to 40 in its simplest form?",
+    "option1": "1:3",
+    "option2": "2:5",
+    "option3": "1:2",
+    "option4": "3:4",
+    "correct": "1:2",
+    "explanation": "Dividing both numbers by their greatest common divisor (20) gives the ratio 1:2."
+  },
+  {
+    "question": "Who is recognized as the National Poet of Pakistan?",
+    "option1": "Faiz Ahmad Faiz",
+    "option2": "Ahmed Faraz",
+    "option3": "Allama Muhammad Iqbal",
+    "option4": "Hafeez Jalandhari",
+    "correct": "Allama Muhammad Iqbal",
+    "explanation": "Allama Muhammad Iqbal is revered as the National Poet of Pakistan for his poetic vision of a separate Muslim state."
+  },
+  {
+    "question": "The primary role of the Airport Security Force (ASF) is to ensure:",
+    "option1": "Customs duty collection",
+    "option2": "Security of airport premises, passengers, and staff",
+    "option3": "Air traffic control",
+    "option4": "Ticketing and baggage handling",
+    "correct": "Security of airport premises, passengers, and staff",
+    "explanation": "The core mandate of ASF is to protect civil aviation against acts of unlawful interference, securing the airport environment."
+  },
+  {
+    "question": "Which Surah contains the most number of Sajdahs (prostrations)?",
+    "option1": "Surah Al-A'raf",
+    "option2": "Surah Ar-Ra'd",
+    "option3": "Surah Al-Hajj",
+    "option4": "Surah An-Nahl",
+    "correct": "Surah Al-Hajj",
+    "explanation": "Surah Al-Hajj contains the highest number of Sajdahs (two) in the Holy Quran."
+  },
+  {
+    "question": "The first female fighter pilot of the Pakistan Air Force (PAF) is:",
+    "option1": "Marium Mukhtiar",
+    "option2": "Ayesha Farooq",
+    "option3": "Sana Mir",
+    "option4": "Sharmeen Obaid Chinoy",
+    "correct": "Ayesha Farooq",
+    "explanation": "Ayesha Farooq made history as the first female fighter pilot to qualify for operational duties in the PAF."
+  },
+  {
+    "question": "Which is the smallest country in the world by land area?",
+    "option1": "Monaco",
+    "option2": "Vatican City",
+    "option3": "San Marino",
+    "option4": "Malta",
+    "correct": "Vatican City",
+    "explanation": "Vatican City is the smallest independent state in the world, covering just 0.49 square kilometers."
+  },
+  {
+    "question": "The deepest known point in the Earth's oceans is the:",
+    "option1": "Puerto Rico Trench",
+    "option2": "Mariana Trench",
+    "option3": "Java Trench",
+    "option4": "Tonga Trench",
+    "correct": "Mariana Trench",
+    "explanation": "The Mariana Trench, located in the western Pacific Ocean, is the deepest part of the world's oceans."
+  },
+  {
+    "question": "The approximate speed of light in a vacuum is:",
+    "option1": "150,000 km/s",
+    "option2": "300,000 km/s",
+    "option3": "400,000 km/s",
+    "option4": "1,000,000 km/s",
+    "correct": "300,000 km/s",
+    "explanation": "The speed of light in a vacuum is approximately 299,792 km/s, commonly rounded to 300,000 km/s."
+  },
+  {
+    "question": "Choose the correct preposition: 'She is fond ___ classical music.'",
+    "option1": "in",
+    "option2": "with",
+    "option3": "of",
+    "option4": "about",
+    "correct": "of",
+    "explanation": "The adjective 'fond' is always followed by the preposition 'of'."
+  },
+  {
+    "question": "What is 25% of 80?",
+    "option1": "15",
+    "option2": "20",
+    "option3": "25",
+    "option4": "40",
+    "correct": "20",
+    "explanation": "25% is equal to 1/4. One-fourth of 80 is 20."
+  },
+  {
+    "question": "The first Namaz (prayer) offered in Islam was:",
+    "option1": "Fajr",
+    "option2": "Zuhr",
+    "option3": "Asr",
+    "option4": "Maghrib",
+    "correct": "Zuhr",
+    "explanation": "After the Mi'raj, the first prayer offered by the Prophet (PBUH) and Hazrat Jibreel (A.S) was Zuhr."
+  },
+  {
+    "question": "Which of the following is NOT a member of the United Nations Security Council (UNSC) permanent five?",
+    "option1": "China",
+    "option2": "Germany",
+    "option3": "Russia",
+    "option4": "United Kingdom",
+    "correct": "Germany",
+    "explanation": "The P5 permanent members are China, France, Russia, the UK, and the USA. Germany is not a permanent member."
+  }
+]
