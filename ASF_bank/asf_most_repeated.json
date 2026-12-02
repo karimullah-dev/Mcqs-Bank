@@ -1,0 +1,588 @@
+[
+  {
+    "question": "The Headquarters of the Airport Security Force (ASF) is officially located in:",
+    "option1": "Islamabad",
+    "option2": "Lahore",
+    "option3": "Karachi",
+    "option4": "Rawalpindi",
+    "correct": "Karachi",
+    "explanation": "The headquarters of the Airport Security Force (ASF) is officially located in Karachi, Pakistan."
+  },
+  {
+    "question": "Under the ASF Act, the Director General (DG) of ASF is appointed by the:",
+    "option1": "Federal Government",
+    "option2": "President of Pakistan",
+    "option3": "Chief of Army Staff",
+    "option4": "Prime Minister of Pakistan",
+    "correct": "Federal Government",
+    "explanation": "According to the Airport Security Force Act 1975, the Director General of ASF is appointed by the Federal Government."
+  },
+  {
+    "question": "The Airport Security Force (ASF) Act was passed in which year?",
+    "option1": "1976",
+    "option2": "1975",
+    "option3": "1974",
+    "option4": "1977",
+    "correct": "1975",
+    "explanation": "The Airport Security Force Act was enacted in 1975 to provide for the constitution and regulation of the Force."
+  },
+  {
+    "question": "ASF is primarily responsible for safeguarding the aviation industry against:",
+    "option1": "Acts of terrorism only",
+    "option2": "Acts of unlawful interference within limits",
+    "option3": "Smuggling of commercial goods",
+    "option4": "Passenger ticketing disputes",
+    "correct": "Acts of unlawful interference within limits",
+    "explanation": "The core mandate of ASF under the 1975 Act is to protect airports, passengers, and staff against acts of unlawful interference."
+  },
+  {
+    "question": "Fasting (Roza) was made obligatory (Farz) in which Islamic year?",
+    "option1": "1st Ramadan, 1 A.H.",
+    "option2": "10th Shaban, 2 A.H.",
+    "option3": "15th Shaban, 3 A.H.",
+    "option4": "10th Ramadan, 2 A.H.",
+    "correct": "10th Shaban, 2 A.H.",
+    "explanation": "Fasting was declared obligatory on the 10th of Shaban in the 2nd year of Hijrah (2 A.H.)."
+  },
+  {
+    "question": "In which Hijri year did Zakat become obligatory (Farz)?",
+    "option1": "1 A.H.",
+    "option2": "3 A.H.",
+    "option3": "4 A.H.",
+    "option4": "2 A.H.",
+    "correct": "2 A.H.",
+    "explanation": "Zakat was made obligatory in the 2nd year of Hijrah (2 A.H.), the same year as the obligation of fasting."
+  },
+  {
+    "question": "The Qibla was changed from Bait-ul-Maqdis to the Kaaba in which Hijri year?",
+    "option1": "3 A.H.",
+    "option2": "4 A.H.",
+    "option3": "1 A.H.",
+    "option4": "2 A.H.",
+    "correct": "2 A.H.",
+    "explanation": "The change of Qibla occurred in the 2nd year of Hijrah (2 A.H.), specifically in the month of Rajab."
+  },
+  {
+    "question": "Which is the shortest Surah of the Holy Quran?",
+    "option1": "Surah Al-Ikhlas",
+    "option2": "Surah Al-Kausar",
+    "option3": "Surah Al-Asr",
+    "option4": "Surah Al-Falaq",
+    "correct": "Surah Al-Kausar",
+    "explanation": "Surah Al-Kausar is the shortest Surah in the Quran, consisting of only 3 verses."
+  },
+  {
+    "question": "Which Surah of the Holy Quran contains 'Bismillah' twice?",
+    "option1": "Surah Al-Baqarah",
+    "option2": "Surah At-Tawbah",
+    "option3": "Surah Al-Naml",
+    "option4": "Surah Yasin",
+    "correct": "Surah Al-Naml",
+    "explanation": "Surah Al-Naml is the only Surah in the Quran that has 'Bismillah' written twice (at the beginning and in verse 30)."
+  },
+  {
+    "question": "The title 'Saifullah' (Sword of Allah) was given to:",
+    "option1": "Hazrat Ali (R.A)",
+    "option2": "Hazrat Khalid bin Waleed (R.A)",
+    "option3": "Hazrat Hamza (R.A)",
+    "option4": "Hazrat Umar (R.A)",
+    "correct": "Hazrat Khalid bin Waleed (R.A)",
+    "explanation": "Hazrat Khalid bin Waleed (R.A) was given the title 'Saifullah' (Sword of Allah) by the Prophet Muhammad (PBUH)."
+  },
+  {
+    "question": "Who was the first Governor-General of Pakistan?",
+    "option1": "Liaquat Ali Khan",
+    "option2": "Khawaja Nazimuddin",
+    "option3": "Muhammad Ali Jinnah",
+    "option4": "Iskander Mirza",
+    "correct": "Muhammad Ali Jinnah",
+    "explanation": "Quaid-e-Azam Muhammad Ali Jinnah served as the first Governor-General of Pakistan from 1947 until his death in 1948."
+  },
+  {
+    "question": "Who was the first Chief Justice of Pakistan?",
+    "option1": "Sir Abdul Rashid",
+    "option2": "Mian Muhammad Munir",
+    "option3": "A.R. Cornelius",
+    "option4": "Muhammad Haleem",
+    "correct": "Sir Abdul Rashid",
+    "explanation": "Sir Abdul Rashid was appointed as the first Chief Justice of Pakistan in 1947."
+  },
+  {
+    "question": "The Indus Water Treaty between Pakistan and India was signed in:",
+    "option1": "1956",
+    "option2": "1960",
+    "option3": "1965",
+    "option4": "1972",
+    "correct": "1960",
+    "explanation": "The Indus Water Treaty was signed on September 19, 1960, brokered by the World Bank."
+  },
+  {
+    "question": "The Simla Agreement between Pakistan and India was signed in:",
+    "option1": "1965",
+    "option2": "1971",
+    "option3": "1972",
+    "option4": "1974",
+    "correct": "1972",
+    "explanation": "The Simla Agreement was signed on July 2, 1972, between Zulfikar Ali Bhutto and Indira Gandhi."
+  },
+  {
+    "question": "Ozone is an allotropic form of which element?",
+    "option1": "Nitrogen",
+    "option2": "Oxygen",
+    "option3": "Carbon",
+    "option4": "Hydrogen",
+    "correct": "Oxygen",
+    "explanation": "Ozone (O3) is an allotrope of oxygen, consisting of three oxygen atoms."
+  },
+  {
+    "question": "What is the national bird of Pakistan?",
+    "option1": "Shaheen Falcon",
+    "option2": "Pigeon",
+    "option3": "Parrot",
+    "option4": "Chukar Partridge",
+    "correct": "Chukar Partridge",
+    "explanation": "The Chukar Partridge (Alectoris chukar) was officially designated as the national bird of Pakistan in 1985."
+  },
+  {
+    "question": "Nanga Parbat, the 9th highest mountain in the world, is located in which mountain range?",
+    "option1": "Karakoram",
+    "option2": "Hindu Kush",
+    "option3": "Western Himalayas",
+    "option4": "Sulaiman Range",
+    "correct": "Western Himalayas",
+    "explanation": "Nanga Parbat is part of the Western Himalayas range, located in the Diamer district of Gilgit-Baltistan."
+  },
+  {
+    "question": "Where is the headquarters of the International Court of Justice (ICJ) located?",
+    "option1": "Geneva, Switzerland",
+    "option2": "New York, USA",
+    "option3": "The Hague, Netherlands",
+    "option4": "London, UK",
+    "correct": "The Hague, Netherlands",
+    "explanation": "The International Court of Justice (ICJ) is headquartered in the Peace Palace in The Hague, Netherlands."
+  },
+  {
+    "question": "Choose the correct preposition: 'He was married ______ a rich family.'",
+    "option1": "with",
+    "option2": "by",
+    "option3": "from",
+    "option4": "to",
+    "correct": "to",
+    "explanation": "The correct preposition to use with 'married' when referring to the family or person is 'to'."
+  },
+  {
+    "question": "Choose the correct spelling of the word:",
+    "option1": "Acommodate",
+    "option2": "Accomodate",
+    "option3": "Accommodate",
+    "option4": "Accomodatte",
+    "correct": "Accommodate",
+    "explanation": "The correct spelling is 'Accommodate', with double 'c' and double 'm'."
+  },
+  {
+    "question": "In MS Excel, columns are identified by:",
+    "option1": "Fields",
+    "option2": "Charts",
+    "option3": "Numbers",
+    "option4": "Letters",
+    "correct": "Letters",
+    "explanation": "In Microsoft Excel, columns are labeled with letters (A, B, C...) while rows are labeled with numbers."
+  },
+  {
+    "question": "The software application that contains data organized in rows and columns is called a:",
+    "option1": "Word Processor",
+    "option2": "Database",
+    "option3": "Spreadsheet",
+    "option4": "Presentation Software",
+    "correct": "Spreadsheet",
+    "explanation": "A spreadsheet (like MS Excel) is software that organizes data in a tabular format of rows and columns."
+  },
+  {
+    "question": "How many Muslims (Sahaba) were martyred in the Battle of Badr?",
+    "option1": "10",
+    "option2": "14",
+    "option3": "70",
+    "option4": "73",
+    "correct": "14",
+    "explanation": "Exactly 14 Muslim Sahaba (R.A) attained martyrdom in the Battle of Badr."
+  },
+  {
+    "question": "'Ameen-ul-Umat' is the title of which Sahabi (R.A)?",
+    "option1": "Hazrat Abu Bakr (R.A)",
+    "option2": "Hazrat Umar (R.A)",
+    "option3": "Hazrat Abu Ubaidah bin Al-Jarrah (R.A)",
+    "option4": "Hazrat Usman (R.A)",
+    "correct": "Hazrat Abu Ubaidah bin Al-Jarrah (R.A)",
+    "explanation": "Hazrat Abu Ubaidah bin Al-Jarrah (R.A) was given the title 'Ameen-ul-Umat' (Trustee of the Nation) by the Prophet (PBUH)."
+  },
+  {
+    "question": "The oldest revealed divine book is:",
+    "option1": "Quran",
+    "option2": "Injeel",
+    "option3": "Tawrat",
+    "option4": "Zaboor",
+    "correct": "Tawrat",
+    "explanation": "The Tawrat (Torah) revealed to Hazrat Musa (A.S) is considered the oldest of the four major divine books mentioned in Islam."
+  },
+  {
+    "question": "The old name of the city 'Attock' is:",
+    "option1": "Akora Khattak",
+    "option2": "Campbellpur",
+    "option3": "Peshawar",
+    "option4": "Rawalpindi",
+    "correct": "Campbellpur",
+    "explanation": "Attock was formerly known as Campbellpur, named after Sir Colin Campbell. It is a highly repeated geography question in ASF tests."
+  },
+  {
+    "question": "The Airport Security Force (ASF) currently works under the administrative control of the:",
+    "option1": "Ministry of Defence",
+    "option2": "Cabinet Division",
+    "option3": "Ministry of Interior",
+    "option4": "Ministry of Aviation",
+    "correct": "Ministry of Interior",
+    "explanation": "While historically linked to aviation, the ASF is a federal civil armed force that currently operates under the administrative control of the Ministry of Interior."
+  },
+  {
+    "question": "The first Wahi (revelation) was revealed to the Holy Prophet (PBUH) in:",
+    "option1": "615 A.D.",
+    "option2": "620 A.D.",
+    "option3": "612 A.D.",
+    "option4": "610 A.D.",
+    "correct": "610 A.D.",
+    "explanation": "The first revelation came to Prophet Muhammad (PBUH) in the Cave of Hira in the year 610 A.D. (at the age of 40)."
+  },
+  {
+    "question": "The total number of Surahs in the Holy Quran is:",
+    "option1": "114",
+    "option2": "112",
+    "option3": "110",
+    "option4": "120",
+    "correct": "114",
+    "explanation": "The Holy Quran consists of 114 Surahs, 30 Juz (Para), and 6,236 verses (Ayat)."
+  },
+  {
+    "question": "Hajj was made obligatory (Farz) in which Hijri year?",
+    "option1": "8 A.H.",
+    "option2": "10 A.H.",
+    "option3": "9 A.H.",
+    "option4": "7 A.H.",
+    "correct": "9 A.H.",
+    "explanation": "Hajj was declared obligatory in the 9th year of Hijrah (9 A.H.), and the Holy Prophet (PBUH) performed his only Hajj (Hajj-e-Tamattu) in 10 A.H."
+  },
+  {
+    "question": "The name of the Holy Prophet's (PBUH) mother was:",
+    "option1": "Hazrat Khadija (R.A)",
+    "option2": "Hazrat Halima (R.A)",
+    "option3": "Hazrat Fatima (R.A)",
+    "option4": "Hazrat Amina (R.A)",
+    "correct": "Hazrat Amina (R.A)",
+    "explanation": "The mother of Prophet Muhammad (PBUH) was Hazrat Amina bint Wahb. She passed away when he was 6 years old."
+  },
+  {
+    "question": "The Objective Resolution, which later became the preamble of the constitutions of Pakistan, was passed in:",
+    "option1": "1947",
+    "option2": "1949",
+    "option3": "1956",
+    "option4": "1940",
+    "correct": "1949",
+    "explanation": "The Objective Resolution was moved by Liaquat Ali Khan and passed by the Constituent Assembly on March 12, 1949."
+  },
+  {
+    "question": "The first capital of Pakistan was:",
+    "option1": "Karachi",
+    "option2": "Lahore",
+    "option3": "Rawalpindi",
+    "option4": "Islamabad",
+    "correct": "Karachi",
+    "explanation": "Karachi served as the first capital of Pakistan from 1947 until the capital was shifted to Islamabad in 1967."
+  },
+  {
+    "question": "The largest desert in Pakistan is:",
+    "option1": "Cholistan",
+    "option2": "Kharan",
+    "option3": "Thal",
+    "option4": "Thar",
+    "correct": "Thar",
+    "explanation": "The Thar Desert, located in the southeastern part of Sindh, is the largest desert in Pakistan."
+  },
+  {
+    "question": "The highest peak of Pakistan is:",
+    "option1": "Nanga Parbat",
+    "option2": "Broad Peak",
+    "option3": "K-2",
+    "option4": "Tirich Mir",
+    "correct": "K-2",
+    "explanation": "K-2 (Godwin-Austen) is the highest peak in Pakistan and the second-highest mountain in the world, located in the Karakoram range."
+  },
+  {
+    "question": "The largest ocean in the world is:",
+    "option1": "Atlantic Ocean",
+    "option2": "Pacific Ocean",
+    "option3": "Indian Ocean",
+    "option4": "Arctic Ocean",
+    "correct": "Pacific Ocean",
+    "explanation": "The Pacific Ocean is the largest and deepest ocean on Earth, covering more than 30% of the Earth's surface."
+  },
+  {
+    "question": "The capital city of Australia is:",
+    "option1": "Canberra",
+    "option2": "Sydney",
+    "option3": "Melbourne",
+    "option4": "Perth",
+    "correct": "Canberra",
+    "explanation": "Canberra is the capital of Australia. Sydney and Melbourne are larger cities but not the capital."
+  },
+  {
+    "question": "The official currency of Japan is:",
+    "option1": "Won",
+    "option2": "Yuan",
+    "option3": "Ringgit",
+    "option4": "Yen",
+    "correct": "Yen",
+    "explanation": "The Yen is the official currency of Japan. (Won is South Korea, Yuan is China, Ringgit is Malaysia)."
+  },
+  {
+    "question": "Deficiency of Vitamin C in the human body causes:",
+    "option1": "Rickets",
+    "option2": "Night Blindness",
+    "option3": "Scurvy",
+    "option4": "Beriberi",
+    "correct": "Scurvy",
+    "explanation": "Scurvy is caused by a lack of Vitamin C. (Rickets is Vitamin D, Night Blindness is Vitamin A, Beriberi is Vitamin B1)."
+  },
+  {
+    "question": "The boiling point of water at sea level is:",
+    "option1": "100°C",
+    "option2": "90°C",
+    "option3": "110°C",
+    "option4": "80°C",
+    "correct": "100°C",
+    "explanation": "At standard atmospheric pressure (sea level), pure water boils at exactly 100 degrees Celsius (212°F)."
+  },
+  {
+    "question": "Choose the correct preposition: 'He is afraid ___ dogs.'",
+    "option1": "from",
+    "option2": "of",
+    "option3": "with",
+    "option4": "by",
+    "correct": "of",
+    "explanation": "The adjective 'afraid' is always followed by the preposition 'of' when indicating the source of fear."
+  },
+  {
+    "question": "Choose the correct preposition: 'She is good ___ Mathematics.'",
+    "option1": "in",
+    "option2": "with",
+    "option3": "on",
+    "option4": "at",
+    "correct": "at",
+    "explanation": "When referring to proficiency or skill in a subject or activity, the correct preposition to use with 'good' is 'at'."
+  },
+  {
+    "question": "The antonym of the word 'Artificial' is:",
+    "option1": "Natural",
+    "option2": "Fake",
+    "option3": "Synthetic",
+    "option4": "Imitation",
+    "correct": "Natural",
+    "explanation": "Artificial means made by humans rather than occurring naturally. Its direct opposite (antonym) is Natural."
+  },
+  {
+    "question": "The synonym of the word 'Brief' is:",
+    "option1": "Long",
+    "option2": "Short",
+    "option3": "Detailed",
+    "option4": "Extended",
+    "correct": "Short",
+    "explanation": "Brief means of short duration or concise. Therefore, 'Short' is its closest synonym."
+  },
+  {
+    "question": "What is 20% of 500?",
+    "option1": "50",
+    "option2": "150",
+    "option3": "100",
+    "option4": "200",
+    "correct": "100",
+    "explanation": "To find 20% of 500, multiply 500 by 0.20 (or 20/100), which equals 100."
+  },
+  {
+    "question": "If a car travels 60 km in 1 hour, how far will it travel in 2.5 hours at the same speed?",
+    "option1": "150 km",
+    "option2": "120 km",
+    "option3": "180 km",
+    "option4": "200 km",
+    "correct": "150 km",
+    "explanation": "Distance = Speed × Time. 60 km/hr × 2.5 hours = 150 km."
+  },
+  {
+    "question": "The Battle of Badr was fought in which Hijri year?",
+    "option1": "1 A.H.",
+    "option2": "3 A.H.",
+    "option3": "4 A.H.",
+    "option4": "2 A.H.",
+    "correct": "2 A.H.",
+    "explanation": "The Battle of Badr, the first major battle in Islamic history, took place on 17th Ramadan, 2 A.H."
+  },
+  {
+    "question": "Allama Iqbal presented the idea of a separate Muslim state in his famous Allahabad Address in:",
+    "option1": "1940",
+    "option2": "1935",
+    "option3": "1930",
+    "option4": "1927",
+    "correct": "1930",
+    "explanation": "Allama Iqbal delivered his historic Allahabad Address on December 29, 1930, outlining the vision for a separate Muslim homeland."
+  },
+  {
+    "question": "The headquarters of the United Nations (UN) is located in:",
+    "option1": "New York",
+    "option2": "Geneva",
+    "option3": "London",
+    "option4": "Paris",
+    "correct": "New York",
+    "explanation": "The main headquarters of the United Nations is located in New York City, USA. (Geneva hosts major UN offices, but not the primary HQ)."
+  },
+  {
+    "question": "Which gas is the most abundant in the Earth's atmosphere?",
+    "option1": "Oxygen",
+    "option2": "Nitrogen",
+    "option3": "Carbon Dioxide",
+    "option4": "Argon",
+    "correct": "Nitrogen",
+    "explanation": "Nitrogen makes up approximately 78% of the Earth's atmosphere, while Oxygen makes up about 21%."
+  }
+,
+  {
+    "question": "The 1965 war between Pakistan and India lasted for how many days?",
+    "option1": "12 days",
+    "option2": "17 days",
+    "option3": "21 days",
+    "option4": "14 days",
+    "correct": "17 days",
+    "explanation": "The Indo-Pakistani War of 1965 lasted for 17 days, starting on August 5 and ending with the Tashkent Declaration on September 23, 1965."
+  },
+  {
+    "question": "Which is the only Surah in the Holy Quran that does not begin with 'Bismillah'?",
+    "option1": "Surah Al-Fatiha",
+    "option2": "Surah At-Tawbah",
+    "option3": "Surah Al-Ikhlas",
+    "option4": "Surah Yasin",
+    "correct": "Surah At-Tawbah",
+    "explanation": "Surah At-Tawbah (also known as Surah Bara'at) is the only Surah in the Quran that does not start with 'Bismillah-ir-Rahman-ir-Rahim'."
+  },
+  {
+    "question": "The rules and details regarding 'Wudu' (ablution) are primarily discussed in which Surah?",
+    "option1": "Surah Al-Baqarah",
+    "option2": "Surah Al-Maidah",
+    "option3": "Surah An-Nisa",
+    "option4": "Surah Al-Imran",
+    "correct": "Surah Al-Maidah",
+    "explanation": "The commandments and method of Wudu are explicitly detailed in Surah Al-Maidah (Verse 6)."
+  },
+  {
+    "question": "What is the synonym of the word 'Gregarious'?",
+    "option1": "Solitary",
+    "option2": "Sociable",
+    "option3": "Hostile",
+    "option4": "Reserved",
+    "correct": "Sociable",
+    "explanation": "Gregarious means fond of company or sociable. 'Solitary' and 'Reserved' are its antonyms."
+  },
+  {
+    "question": "What is the antonym of the word 'Obsolete'?",
+    "option1": "Outdated",
+    "option2": "Ancient",
+    "option3": "Current",
+    "option4": "Useless",
+    "correct": "Current",
+    "explanation": "Obsolete means no longer produced or used; out of date. Its direct opposite is 'Current' or 'Modern'."
+  },
+  {
+    "question": "In computer terminology, RAM can be treated as the:",
+    "option1": "Permanent storage of the computer",
+    "option2": "Working area or temporary memory for the processor",
+    "option3": "Backup drive for important files",
+    "option4": "Graphic rendering unit",
+    "correct": "Working area or temporary memory for the processor",
+    "explanation": "RAM (Random Access Memory) is volatile memory that acts as the computer's short-term working area for active processes."
+  },
+  {
+    "question": "The headquarters of the Organization of Islamic Cooperation (OIC) is located in:",
+    "option1": "Istanbul, Turkey",
+    "option2": "Cairo, Egypt",
+    "option3": "Riyadh, Saudi Arabia",
+    "option4": "Jeddah, Saudi Arabia",
+    "correct": "Jeddah, Saudi Arabia",
+    "explanation": "The OIC headquarters has been located in Jeddah, Saudi Arabia, since its establishment in 1969."
+  },
+  {
+    "question": "The largest Surah of the Holy Quran by number of verses is:",
+    "option1": "Surah Al-Imran",
+    "option2": "Surah An-Nisa",
+    "option3": "Surah Al-Baqarah",
+    "option4": "Surah Al-Maidah",
+    "correct": "Surah Al-Baqarah",
+    "explanation": "Surah Al-Baqarah is the longest Surah in the Quran, containing 286 verses."
+  },
+  {
+    "question": "The Exit Control List (ECL) in Pakistan was officially established in:",
+    "option1": "1975",
+    "option2": "1981",
+    "option3": "1985",
+    "option4": "1990",
+    "correct": "1981",
+    "explanation": "The Exit Control List (ECL) was established in Pakistan on December 21, 1981, to restrict the travel of certain individuals."
+  },
+  {
+    "question": "Which mountain pass connects Pakistan with China?",
+    "option1": "Khyber Pass",
+    "option2": "Bolan Pass",
+    "option3": "Khunjerab Pass",
+    "option4": "Lowari Pass",
+    "correct": "Khunjerab Pass",
+    "explanation": "The Khunjerab Pass is the highest paved international border crossing in the world, connecting Gilgit-Baltistan (Pakistan) with Xinjiang (China)."
+  },
+  {
+    "question": "Who was the first Commander-in-Chief of the Pakistan Army?",
+    "option1": "General Ayub Khan",
+    "option2": "General Frank Messervy",
+    "option3": "General Douglas Gracey",
+    "option4": "General Muhammad Zia-ul-Haq",
+    "correct": "General Frank Messervy",
+    "explanation": "General Sir Frank Messervy was the first Commander-in-Chief of the Pakistan Army from 1947 to 1948."
+  },
+  {
+    "question": "If a uniform costs Rs. 800 and is sold at a 15% discount, what is the final selling price?",
+    "option1": "Rs. 680",
+    "option2": "Rs. 720",
+    "option3": "Rs. 750",
+    "option4": "Rs. 640",
+    "correct": "Rs. 680",
+    "explanation": "15% of 800 is 120. Subtracting the discount (800 - 120) gives a final selling price of Rs. 680."
+  },
+  {
+    "question": "Which vitamin is naturally produced by the human body when exposed to sunlight?",
+    "option1": "Vitamin A",
+    "option2": "Vitamin B12",
+    "option3": "Vitamin C",
+    "option4": "Vitamin D",
+    "correct": "Vitamin D",
+    "explanation": "Vitamin D is synthesized in the skin upon exposure to ultraviolet B (UVB) radiation from sunlight."
+  },
+  {
+    "question": "The chemical formula for common table salt is:",
+    "option1": "NaOH",
+    "option2": "KCl",
+    "option3": "NaCl",
+    "option4": "CaCO3",
+    "correct": "NaCl",
+    "explanation": "Common salt is Sodium Chloride, which has the chemical formula NaCl."
+  },
+  {
+    "question": "The term 'Checkmate' is exclusively associated with which game?",
+    "option1": "Cards",
+    "option2": "Chess",
+    "option3": "Cricket",
+    "option4": "Snooker",
+    "correct": "Chess",
+    "explanation": "Checkmate is the winning move in the game of Chess, where the king is under attack and cannot escape."
+  }
+]

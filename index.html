@@ -73,9 +73,9 @@
 
           <button class="quiz-tile tile-orange hub-main-card" type="button" data-hub-target="asf-prep">
             <span class="tile-content">
-              <span class="tile-tag">9 Sets</span>
+              <span class="tile-tag">10 Sets</span>
               <strong>ASF Prep</strong>
-              <span class="tile-meta">415 MCQs across ASF prep sets</span>
+              <span class="tile-meta">480 MCQs across ASF prep sets</span>
             </span>
             <span class="tile-progress" id="hub-badge-asf">Explore →</span>
           </button>
@@ -358,7 +358,7 @@
               <p class="eyebrow">Airport Security Force · MCQs</p>
               <h2 class="category-title" id="asf-prep-title">ASF Prep</h2>
             </div>
-            <span class="category-count">9 sets · 415 MCQs</span>
+            <span class="category-count">10 sets · 480 MCQs</span>
           </div>
 
           <div class="quiz-grid" aria-label="ASF Prep MCQ sets">
@@ -439,6 +439,15 @@
                 <span class="tile-tag">MCQs</span>
                 <strong>ASF Set 09</strong>
                 <span class="tile-meta">39 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-orange" href="quiz.html?subject=asf-most-repeated" data-asf-key="asf-most-repeated" data-total="65">
+              <span class="tile-content">
+                <span class="tile-tag">Most Repeated</span>
+                <strong>ASF Most Repeated</strong>
+                <span class="tile-meta">65 questions</span>
               </span>
               <span class="tile-progress" data-progress-badge>Start →</span>
             </a>
@@ -671,7 +680,7 @@
         const hubAttempt = document.getElementById("hub-badge-attempt");
         const hubAsf = document.getElementById("hub-badge-asf");
         const academicTotal = document.querySelectorAll("[data-academic-key]").length || 7;
-        const asfTotal = document.querySelectorAll("[data-asf-key]").length || 9;
+        const asfTotal = document.querySelectorAll("[data-asf-key]").length || 10;
         if (hubAcademic && academicActive > 0) {
           hubAcademic.textContent = `${academicActive}/${academicTotal} active →`;
           hubAcademic.classList.add("has-progress");

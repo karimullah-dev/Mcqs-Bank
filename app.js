@@ -17,6 +17,7 @@ const DATA_URLS = {
   "asf-07": "ASF_bank/asf-07.json",
   "asf-08": "ASF_bank/asf-08.json",
   "asf-09": "ASF_bank/asf-09.json",
+  "asf-most-repeated": "ASF_bank/asf_most_repeated.json",
 };
 
 const state = {
@@ -165,6 +166,7 @@ function normalizeQuiz(subject, rawData) {
     "asf-07": "ASF Prep — Set 07",
     "asf-08": "ASF Prep — Set 08",
     "asf-09": "ASF Prep — Set 09",
+    "asf-most-repeated": "ASF Prep — Most Repeated",
   };
   const topics = {
     geography: "Geography of Pakistan",
@@ -181,6 +183,7 @@ function normalizeQuiz(subject, rawData) {
     "asf-07": "ASF Prep · Set 07",
     "asf-08": "ASF Prep · Set 08",
     "asf-09": "ASF Prep · Set 09",
+    "asf-most-repeated": "ASF Prep · Most Repeated",
   };
   const items = Array.isArray(rawData) ? rawData : [];
   return {
