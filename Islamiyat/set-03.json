@@ -1,0 +1,452 @@
+[
+  {
+    "question": "The first Friday prayer (Jumu'ah) in Islamic history was offered at:",
+    "option1": "Masjid-e-Quba",
+    "option2": "Masjid-e-Nabwi",
+    "option3": "Banu Salim bin Awf",
+    "option4": "Makkah",
+    "correct": "Banu Salim bin Awf",
+    "explanation": "The Prophet (PBUH) offered the first Jumu'ah prayer on his way from Quba to Madinah in the valley of Banu Salim bin Awf."
+  },
+  {
+    "question": "The longest verse in the Holy Quran is 'Ayat-ul-Dayn', which is found in:",
+    "option1": "Surah Al-Imran (Verse 200)",
+    "option2": "Surah Al-Maidah (Verse 3)",
+    "option3": "Surah Al-Baqarah (Verse 282)",
+    "option4": "Surah An-Nisa (Verse 176)",
+    "correct": "Surah Al-Baqarah (Verse 282)",
+    "explanation": "Verse 282 of Surah Al-Baqarah is the longest verse in the Quran, detailing the laws of debt, contracts, and witnessing."
+  },
+  {
+    "question": "Which is the only Surah in the Holy Quran that does not begin with 'Bismillah'?",
+    "option1": "Surah Al-Fatihah",
+    "option2": "Surah Yunus",
+    "option3": "Surah Al-Anfal",
+    "option4": "Surah At-Tawbah",
+    "correct": "Surah At-Tawbah",
+    "explanation": "Surah At-Tawbah (Repentance) is the only Surah that does not start with Bismillah, as it contains stern warnings and declarations of disavowal."
+  },
+  {
+    "question": "Which Surah in the Holy Quran contains the word 'Allah' in every single verse?",
+    "option1": "Surah Ar-Rahman",
+    "option2": "Surah Al-Fatihah",
+    "option3": "Surah Al-Ikhlas",
+    "option4": "Surah Al-Mujadila",
+    "correct": "Surah Al-Mujadila",
+    "explanation": "Surah Al-Mujadila (The Pleading Woman) is unique because the name 'Allah' appears in every single one of its 22 verses."
+  },
+  {
+    "question": "The Nisab (minimum threshold) for Zakat on Gold is:",
+    "option1": "7.5 Tola (87.48 grams)",
+    "option2": "12 Tola",
+    "option3": "5.5 Tola",
+    "option4": "10 Tola",
+    "correct": "7.5 Tola (87.48 grams)",
+    "explanation": "According to Islamic jurisprudence, Zakat becomes obligatory on gold when it reaches the threshold of 7.5 Tola (87.48 grams)."
+  },
+  {
+    "question": "The Nisab (minimum threshold) for Zakat on Silver is:",
+    "option1": "40 Tola",
+    "option2": "52.5 Tola (612.36 grams)",
+    "option3": "45 Tola",
+    "option4": "60 Tola",
+    "correct": "52.5 Tola (612.36 grams)",
+    "explanation": "The Nisab for silver is 52.5 Tola (612.36 grams), which is significantly higher than the gold threshold to account for historical value differences."
+  },
+  {
+    "question": "The rate of Zakat (Ushr) on agricultural produce watered by natural means (rain/spring) is:",
+    "option1": "2.5%",
+    "option2": "5%",
+    "option3": "20%",
+    "option4": "10%",
+    "correct": "10%",
+    "explanation": "If crops are watered naturally (without human effort/cost), the Zakat rate is 10%, known as 'Ushr'."
+  },
+  {
+    "question": "The rate of Zakat on agricultural produce watered by artificial means (irrigation) is:",
+    "option1": "10%",
+    "option2": "15%",
+    "option3": "5%",
+    "option4": "2.5%",
+    "correct": "5%",
+    "explanation": "If crops require artificial irrigation (incurring cost and effort), the Zakat rate is halved to 5%."
+  },
+  {
+    "question": "The Prophet (A.S) who is known as 'Khalilullah' (Friend of Allah) is:",
+    "option1": "Hazrat Musa (A.S)",
+    "option2": "Hazrat Nuh (A.S)",
+    "option3": "Hazrat Ibrahim (A.S)",
+    "option4": "Hazrat Isa (A.S)",
+    "correct": "Hazrat Ibrahim (A.S)",
+    "explanation": "Hazrat Ibrahim (A.S) is explicitly titled 'Khalilullah' in the Quran due to his unwavering monotheism and sacrifices."
+  },
+  {
+    "question": "The Prophet (A.S) who is known as 'Kalimullah' (One who spoke to Allah) is:",
+    "option1": "Hazrat Ibrahim (A.S)",
+    "option2": "Hazrat Musa (A.S)",
+    "option3": "Hazrat Isa (A.S)",
+    "option4": "Hazrat Dawood (A.S)",
+    "correct": "Hazrat Musa (A.S)",
+    "explanation": "Hazrat Musa (A.S) was honored with the title 'Kalimullah' because Allah spoke to him directly on Mount Tur."
+  },
+  {
+    "question": "The Angel responsible for bringing rain and sustenance is:",
+    "option1": "Hazrat Izra'il (A.S)",
+    "option2": "Hazrat Jibreel (A.S)",
+    "option3": "Hazrat Mikail (A.S)",
+    "option4": "Hazrat Israfil (A.S)",
+    "correct": "Hazrat Mikail (A.S)",
+    "explanation": "Hazrat Mikail (A.S) is entrusted by Allah with the distribution of rain, sustenance (Rizq), and natural phenomena."
+  },
+  {
+    "question": "The Angel responsible for blowing the trumpet (Soor) on the Day of Judgment is:",
+    "option1": "Hazrat Jibreel (A.S)",
+    "option2": "Hazrat Izra'il (A.S)",
+    "option3": "Hazrat Israfil (A.S)",
+    "option4": "Hazrat Mikail (A.S)",
+    "correct": "Hazrat Israfil (A.S)",
+    "explanation": "Hazrat Israfil (A.S) holds the trumpet and will blow it twice: first to destroy the world, and second to resurrect all beings."
+  },
+  {
+    "question": "The 'Year of Sorrow' (Aam-ul-Huzn) occurred in which year of Prophethood?",
+    "option1": "8th year",
+    "option2": "11th year",
+    "option3": "9th year",
+    "option4": "10th year",
+    "correct": "10th year",
+    "explanation": "The 10th year of Prophethood is called the Year of Sorrow because the Prophet (PBUH) lost both his beloved wife Hazrat Khadija (RA) and his protective uncle Hazrat Abu Talib."
+  },
+  {
+    "question": "In the Second Pledge of Aqabah, how many companions pledged allegiance to the Prophet (PBUH)?",
+    "option1": "50 men and 5 women",
+    "option2": "73 men and 2 women",
+    "option3": "12 men and 1 woman",
+    "option4": "100 men and 10 women",
+    "correct": "73 men and 2 women",
+    "explanation": "The Second Pledge of Aqabah involved 73 men and 2 women from Madinah, formally inviting the Prophet (PBUH) to migrate and establish the Islamic state."
+  },
+  {
+    "question": "Which Surah of the Holy Quran is considered equal to one-third of the Quran?",
+    "option1": "Surah Al-Ikhlas",
+    "option2": "Surah Al-Kawthar",
+    "option3": "Surah Al-Fatihah",
+    "option4": "Surah Al-Asr",
+    "correct": "Surah Al-Ikhlas",
+    "explanation": "The Prophet (PBUH) stated that Surah Al-Ikhlas is equivalent to one-third of the Quran because it purely and comprehensively defines the Oneness of Allah (Tawheed)."
+  },
+  {
+    "question": "Which Surah of the Holy Quran is known to protect the reciter from the punishment of the grave?",
+    "option1": "Surah Yaseen",
+    "option2": "Surah Ar-Rahman",
+    "option3": "Surah Al-Mulk",
+    "option4": "Surah Al-Waqiah",
+    "correct": "Surah Al-Mulk",
+    "explanation": "The Prophet (PBUH) referred to Surah Al-Mulk as 'Al-Mani'ah' (The Protector) that intercedes for the reciter and saves them from the torment of the grave."
+  },
+  {
+    "question": "What was the age of Hazrat Khadija (RA) at the time of her marriage to the Holy Prophet (PBUH)?",
+    "option1": "40 years",
+    "option2": "35 years",
+    "option3": "45 years",
+    "option4": "30 years",
+    "correct": "40 years",
+    "explanation": "Historical consensus states Hazrat Khadija (RA) was 40 years old, while the Prophet (PBUH) was 25, at the time of their marriage."
+  },
+  {
+    "question": "Where did Hazrat Amina (RA), the mother of the Holy Prophet (PBUH), pass away?",
+    "option1": "Taif",
+    "option2": "Abwa",
+    "option3": "Madinah",
+    "option4": "Makkah",
+    "correct": "Abwa",
+    "explanation": "Hazrat Amina (RA) passed away at a place called Abwa, located between Makkah and Madinah, while returning from a visit to her relatives."
+  },
+  {
+    "question": "After the death of Hazrat Abdul Muttalib, who became the guardian of the Holy Prophet (PBUH)?",
+    "option1": "Hazrat Abu Talib",
+    "option2": "Hazrat Hamza (RA)",
+    "option3": "Hazrat Abu Bakr (RA)",
+    "option4": "Hazrat Abbas (RA)",
+    "correct": "Hazrat Abu Talib",
+    "explanation": "Hazrat Abu Talib, the Prophet's paternal uncle, took him under his protection and fiercely defended him for 40 years."
+  },
+  {
+    "question": "Ghazwa-e-Tabuk is also known by the name:",
+    "option1": "Ghazwa-e-Fatah",
+    "option2": "Ghazwa-e-Ahzab",
+    "option3": "Ghazwa-e-Hunain",
+    "option4": "Ghazwa-e-Usrah (The Hardship)",
+    "correct": "Ghazwa-e-Usrah (The Hardship)",
+    "explanation": "It is called Ghazwa-e-Usrah because it took place during extreme heat, drought, and financial difficulty, testing the sincerity of the believers."
+  },
+  {
+    "question": "Who was the first commander of the Muslim army in the Battle of Muta?",
+    "option1": "Hazrat Abdullah bin Rawahah (RA)",
+    "option2": "Hazrat Zaid bin Haritha (RA)",
+    "option3": "Hazrat Jafar bin Abi Talib (RA)",
+    "option4": "Hazrat Khalid bin Waleed (RA)",
+    "correct": "Hazrat Zaid bin Haritha (RA)",
+    "explanation": "The Prophet (PBUH) appointed Hazrat Zaid bin Haritha (RA) as the first commander. If he fell, Hazrat Jafar (RA) would lead, and if he fell, Hazrat Abdullah bin Rawahah (RA)."
+  },
+  {
+    "question": "The administrative department system (Diwan) in the Islamic state was first established by:",
+    "option1": "Hazrat Abu Bakr (RA)",
+    "option2": "Hazrat Umar (RA)",
+    "option3": "Hazrat Usman (RA)",
+    "option4": "Hazrat Ali (RA)",
+    "correct": "Hazrat Umar (RA)",
+    "explanation": "Hazrat Umar (RA) formalized the state administration by establishing various 'Diwans' (departments) for military, finance, and governance."
+  },
+  {
+    "question": "Who conquered Sindh in 712 AD, introducing Islamic rule to the subcontinent?",
+    "option1": "Babar",
+    "option2": "Mahmud of Ghazni",
+    "option3": "Muhammad bin Qasim",
+    "option4": "Muhammad Ghori",
+    "correct": "Muhammad bin Qasim",
+    "explanation": "Muhammad bin Qasim, a young Umayyad general, conquered Sindh in 712 AD, marking the beginning of Islamic political presence in South Asia."
+  },
+  {
+    "question": "The first Islamic Treasury (Bait-ul-Mal) was formally established during the caliphate of:",
+    "option1": "Hazrat Ali (RA)",
+    "option2": "Hazrat Abu Bakr (RA)",
+    "option3": "Hazrat Umar (RA)",
+    "option4": "Hazrat Usman (RA)",
+    "correct": "Hazrat Umar (RA)",
+    "explanation": "As the Islamic state expanded, Hazrat Umar (RA) established a centralized Bait-ul-Mal to manage public revenues and distribute wealth fairly."
+  },
+  {
+    "question": "Approximately how many Sahaba accompanied the Prophet (PBUH) at the Pledge of Hudaibiya?",
+    "option1": "1500",
+    "option2": "1400",
+    "option3": "313",
+    "option4": "1000",
+    "correct": "1400",
+    "explanation": "Historical records state that approximately 1,400 companions accompanied the Prophet (PBUH) to Hudaibiya and pledged their allegiance under the tree."
+  },
+  {
+    "question": "What was the name of the Holy Prophet's (PBUH) camel during the Hijrah to Madinah?",
+    "option1": "Duldul",
+    "option2": "Qaswa",
+    "option3": "Buraq",
+    "option4": "Fidda",
+    "correct": "Qaswa",
+    "explanation": "Qaswa was the name of the Prophet's (PBUH) she-camel. He let her roam freely upon entering Madinah, and wherever she knelt, he built Masjid-e-Nabwi."
+  },
+  {
+    "question": "Who was the very first Muslim to attain martyrdom in the Battle of Badr?",
+    "option1": "Hazrat Haritha bin Suraqah (RA)",
+    "option2": "Hazrat Mahja bin Salih (RA)",
+    "option3": "Hazrat Aamir bin Fuhaira (RA)",
+    "option4": "Hazrat Umair bin Abi Waqqas (RA)",
+    "correct": "Hazrat Mahja bin Salih (RA)",
+    "explanation": "Hazrat Mahja bin Salih (RA), a freed slave, holds the distinguished honor of being the first martyr of the Battle of Badr."
+  },
+  {
+    "question": "Who was the standard bearer of the Muslim army in the Battle of Badr?",
+    "option1": "Hazrat Ali (RA)",
+    "option2": "Hazrat Hamza (RA)",
+    "option3": "Hazrat Mus'ab bin Umair (RA)",
+    "option4": "Hazrat Saad bin Abi Waqqas (RA)",
+    "correct": "Hazrat Mus'ab bin Umair (RA)",
+    "explanation": "Hazrat Mus'ab bin Umair (RA), known for his piety and earlier role as the first ambassador of Islam to Madinah, carried the white standard at Badr."
+  },
+  {
+    "question": "The Holy Quran was revealed over a total period of:",
+    "option1": "13 years",
+    "option2": "20 years",
+    "option3": "25 years",
+    "option4": "23 years (13 in Makkah, 10 in Madinah)",
+    "correct": "23 years (13 in Makkah, 10 in Madinah)",
+    "explanation": "The revelation began in 610 AD in Makkah and continued until 632 AD in Madinah, spanning exactly 23 years."
+  },
+  {
+    "question": "The Holy Prophet (PBUH) passed away at the age of:",
+    "option1": "60 years",
+    "option2": "63 years",
+    "option3": "65 years",
+    "option4": "50 years",
+    "correct": "63 years",
+    "explanation": "The Prophet (PBUH) lived for 63 years, with 40 years before Prophethood and 23 years as a Prophet."
+  },
+  {
+    "question": "Hazrat Usman (RA) was martyred while he was reciting which Surah of the Holy Quran?",
+    "option1": "Surah Al-Maidah",
+    "option2": "Surah Al-Baqarah",
+    "option3": "Surah Al-Imran",
+    "option4": "Surah Yaseen",
+    "correct": "Surah Al-Baqarah",
+    "explanation": "Hazrat Usman (RA) was attacked by rebels while he was sitting and reciting Surah Al-Baqarah, and his blood fell on the verse 'Allah will suffice you against them'."
+  },
+  {
+    "question": "Hazrat Ali (RA) was martyred in the Islamic month of:",
+    "option1": "Muharram",
+    "option2": "Safar",
+    "option3": "Rabi-ul-Awal",
+    "option4": "Ramadan",
+    "correct": "Ramadan",
+    "explanation": "Hazrat Ali (RA) was struck with a poisoned sword by Ibn Muljam during the Fajr prayer on the 19th of Ramadan, 40 AH, and passed away on the 21st of Ramadan."
+  },
+  {
+    "question": "Who was the supreme commander of the Muslim forces in the Battle of Yarmouk?",
+    "option1": "Hazrat Abu Ubaidah (RA)",
+    "option2": "Hazrat Amr bin Aas (RA)",
+    "option3": "Hazrat Saad bin Abi Waqqas (RA)",
+    "option4": "Hazrat Khalid bin Waleed (RA)",
+    "correct": "Hazrat Khalid bin Waleed (RA)",
+    "explanation": "Hazrat Khalid bin Waleed (RA) unified the Muslim armies and brilliantly executed the battle tactics that led to a decisive victory over the Byzantine Empire."
+  },
+  {
+    "question": "Who was the commander of the Muslim army in the decisive Battle of Qadisiyah?",
+    "option1": "Hazrat Muthanna bin Haritha (RA)",
+    "option2": "Hazrat Saad bin Abi Waqqas (RA)",
+    "option3": "Hazrat Khalid bin Waleed (RA)",
+    "option4": "Hazrat Nu'man bin Muqarrin (RA)",
+    "correct": "Hazrat Saad bin Abi Waqqas (RA)",
+    "explanation": "Hazrat Saad bin Abi Waqqas (RA) commanded the Muslim forces at Qadisiyah, which resulted in the collapse of the Sassanid Persian Empire."
+  },
+  {
+    "question": "The first Islamic naval expedition was permitted and launched during the caliphate of:",
+    "option1": "Hazrat Abu Bakr (RA)",
+    "option2": "Hazrat Ali (RA)",
+    "option3": "Hazrat Umar (RA)",
+    "option4": "Hazrat Usman (RA)",
+    "correct": "Hazrat Usman (RA)",
+    "explanation": "Hazrat Usman (RA) granted permission to Hazrat Muawiyah (RA) to build a navy, leading to the first Islamic naval conquests, notably the island of Cyprus."
+  },
+  {
+    "question": "Who was the first companion to migrate to Abyssinia (Ethiopia) with his wife?",
+    "option1": "Hazrat Jafar bin Abi Talib (RA)",
+    "option2": "Hazrat Abu Bakr (RA)",
+    "option3": "Hazrat Usman (RA) and Hazrat Ruqayyah (RA)",
+    "option4": "Hazrat Zubair bin Awwam (RA)",
+    "correct": "Hazrat Usman (RA) and Hazrat Ruqayyah (RA)",
+    "explanation": "To escape severe persecution in Makkah, Hazrat Usman (RA) and his wife Hazrat Ruqayyah (RA) were the first to undertake the migration to Abyssinia."
+  },
+  {
+    "question": "Who was the chief negotiator from the Quraish side during the Treaty of Hudaibiya?",
+    "option1": "Suhail bin Amr",
+    "option2": "Ikrimah bin Abu Jahl",
+    "option3": "Abu Sufyan",
+    "option4": "Abu Jahl",
+    "correct": "Suhail bin Amr",
+    "explanation": "Suhail bin Amr was sent by the Quraish to negotiate. His strict terms led to the treaty, which the Quran later declared a 'Manifest Victory'."
+  },
+  {
+    "question": "Who was the first among the noble men of Quraish to embrace Islam?",
+    "option1": "Hazrat Abu Bakr (RA)",
+    "option2": "Hazrat Usman (RA)",
+    "option3": "Hazrat Umar (RA)",
+    "option4": "Hazrat Talha (RA)",
+    "correct": "Hazrat Abu Bakr (RA)",
+    "explanation": "While Hazrat Ali (RA) was the first child and Hazrat Khadija (RA) the first woman, Hazrat Abu Bakr (RA) was the first free, noble adult male to accept Islam."
+  },
+  {
+    "question": "Which Surah of the Holy Quran is known as 'Ummul Quran' (The Mother of the Quran)?",
+    "option1": "Surah Al-Baqarah",
+    "option2": "Surah Al-Ikhlas",
+    "option3": "Surah Yaseen",
+    "option4": "Surah Al-Fatihah",
+    "correct": "Surah Al-Fatihah",
+    "explanation": "Surah Al-Fatihah is called 'Ummul Quran' because it summarizes the core themes of the entire Quran: Tawheed, worship, and guidance."
+  },
+  {
+    "question": "The Nisab (minimum threshold) for Zakat on Camels is:",
+    "option1": "10 camels",
+    "option2": "40 camels",
+    "option3": "5 camels",
+    "option4": "3 camels",
+    "correct": "5 camels",
+    "explanation": "According to Islamic law, Zakat on camels becomes obligatory only when a person owns a minimum of 5 camels."
+  },
+  {
+    "question": "Surah Al-Alaq, which contains the first revelation, is the ____ Surah of the Holy Quran.",
+    "option1": "86th",
+    "option2": "1st",
+    "option3": "114th",
+    "option4": "96th",
+    "correct": "96th",
+    "explanation": "Although it was the first revelation chronologically, Surah Al-Alaq is placed as the 96th Surah in the compiled order of the Holy Quran."
+  },
+  {
+    "question": "How many verses (Ayat) are there in Surah Al-Fatihah?",
+    "option1": "7",
+    "option2": "5",
+    "option3": "8",
+    "option4": "6",
+    "correct": "7",
+    "explanation": "Surah Al-Fatihah consists of exactly 7 verses, which is why it is also referred to as 'Sab'a min al-Mathani' (Seven of the Oft-Repeated Verses)."
+  },
+  {
+    "question": "Who was the chief scribe tasked with compiling the Quran into a single book form during Hazrat Abu Bakr's (RA) caliphate?",
+    "option1": "Hazrat Ali (RA)",
+    "option2": "Hazrat Ubayy bin Kaab (RA)",
+    "option3": "Hazrat Zaid bin Thabit (RA)",
+    "option4": "Hazrat Abdullah bin Masood (RA)",
+    "correct": "Hazrat Zaid bin Thabit (RA)",
+    "explanation": "Hazrat Zaid bin Thabit (RA) was chosen for this critical task due to his exceptional memory, literacy, and experience as a primary scribe of revelation."
+  },
+  {
+    "question": "The Banu Quraizah tribe violated their treaty with the Muslims during which Ghazwa?",
+    "option1": "Ghazwa-e-Badr",
+    "option2": "Ghazwa-e-Uhud",
+    "option3": "Ghazwa-e-Khandaq (Ahzab)",
+    "option4": "Ghazwa-e-Khyber",
+    "correct": "Ghazwa-e-Khandaq (Ahzab)",
+    "explanation": "During the siege of the Battle of the Trench, the Banu Quraizah broke their non-aggression pact, creating a severe internal threat for the Muslims."
+  },
+  {
+    "question": "Who led the second migration of Muslims to Abyssinia?",
+    "option1": "Hazrat Mus'ab bin Umair (RA)",
+    "option2": "Hazrat Jafar bin Abi Talib (RA)",
+    "option3": "Hazrat Usman (RA)",
+    "option4": "Hazrat Bilal (RA)",
+    "correct": "Hazrat Jafar bin Abi Talib (RA)",
+    "explanation": "Hazrat Jafar bin Abi Talib (RA), the cousin of the Prophet (PBUH), led the larger second group of migrants and eloquently defended Islam before the Negus (King) of Abyssinia."
+  },
+  {
+    "question": "Which companion was blind but was appointed by the Prophet (PBUH) to lead prayers in Madinah in his absence?",
+    "option1": "Hazrat Abdullah bin Umm Maktum (RA)",
+    "option2": "Hazrat Zaid bin Haritha (RA)",
+    "option3": "Hazrat Anas bin Malik (RA)",
+    "option4": "Hazrat Abdullah bin Abbas (RA)",
+    "correct": "Hazrat Abdullah bin Umm Maktum (RA)",
+    "explanation": "Despite his blindness, Hazrat Abdullah bin Umm Maktum (RA) was highly trusted by the Prophet (PBUH) and was appointed as the Muazzin and Imam in Madinah."
+  },
+  {
+    "question": "Which wife of the Holy Prophet (PBUH) narrated the highest number of Ahadith?",
+    "option1": "Hazrat Khadija (RA)",
+    "option2": "Hazrat Aisha (RA)",
+    "option3": "Hazrat Umm Salamah (RA)",
+    "option4": "Hazrat Hafsa (RA)",
+    "correct": "Hazrat Aisha (RA)",
+    "explanation": "Hazrat Aisha (RA) narrated over 2,200 Ahadith, making her one of the top four most prolific narrators of Hadith in Islamic history."
+  },
+  {
+    "question": "What was the name of the famous sword of Hazrat Ali (RA), gifted by the Prophet (PBUH)?",
+    "option1": "Dhu al-Riyasat",
+    "option2": "Mikhdham",
+    "option3": "Al-Battar",
+    "option4": "Zulfiqar",
+    "correct": "Zulfiqar",
+    "explanation": "Zulfiqar (meaning 'the one with a notch' or 'cleaver') was the legendary sword given to Hazrat Ali (RA), famously referenced in the phrase 'La Fata illa Ali, La Saif illa Zulfiqar'."
+  },
+  {
+    "question": "Where did the Holy Prophet (PBUH) deliver his famous Farewell Sermon (Khutbah Hajjat-ul-Wida)?",
+    "option1": "Mount Arafat (Valley of Uranah)",
+    "option2": "Mount Safa",
+    "option3": "Masjid-e-Nabwi",
+    "option4": "Mina",
+    "correct": "Mount Arafat (Valley of Uranah)",
+    "explanation": "The Prophet (PBUH) delivered his final, comprehensive sermon on the 9th of Dhul-Hijjah, 10 AH, while mounted on his camel in the Valley of Uranah at Mount Arafat."
+  },
+  {
+    "question": "Which wife of the Prophet (PBUH) was previously married to a non-Muslim who later accepted Islam?",
+    "option1": "Hazrat Hafsa (RA)",
+    "option2": "Hazrat Juwairiyah (RA)",
+    "option3": "Hazrat Sawdah (RA)",
+    "option4": "Hazrat Umm Habibah (RA)",
+    "correct": "Hazrat Umm Habibah (RA)",
+    "explanation": "Hazrat Umm Habibah (RA) was initially married to Ubaydullah bin Jahsh, who migrated to Abyssinia but later converted to Christianity. She remained steadfast in Islam."
+  }
+]

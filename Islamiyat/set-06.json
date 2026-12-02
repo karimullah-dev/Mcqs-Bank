@@ -1,0 +1,335 @@
+[
+  {
+    "question": "How many Sajdahs are there in the 30th Juz (Para) of the Quran?",
+    "option1": "3",
+    "option2": "4",
+    "option3": "5",
+    "option4": "6",
+    "correct": "5",
+    "explanation": "The 30th Juz contains 5 verses of Sajdah, found in Surah Al-Inshiqaq, Al-Alaq, An-Najm, Al-Insan, and Al-Alaq (Note: Al-Alaq is in Juz 30, total 5 in last Juz)."
+  },
+  {
+    "question": "Which Prophet was swallowed by a whale?",
+    "option1": "Hazrat Yunus (A.S)",
+    "option2": "Hazrat Nuh (A.S)",
+    "option3": "Hazrat Musa (A.S)",
+    "option4": "Hazrat Isa (A.S)",
+    "correct": "Hazrat Yunus (A.S)",
+    "explanation": "Hazrat Yunus (A.S) is famously known as 'Dhun-Nun' (The Man of the Whale) because he was swallowed by a whale after leaving his people in frustration."
+  },
+  {
+    "question": "The term 'Wudu' literally means:",
+    "option1": "Washing of hands",
+    "option2": "Purification of heart",
+    "option3": "Prayer",
+    "option4": "Cleanliness and brightness",
+    "correct": "Cleanliness and brightness",
+    "explanation": "In Arabic, 'Wudu' is derived from a root meaning cleanliness, purity, and brightness, reflecting both the physical and spiritual state it achieves."
+  },
+  {
+    "question": "Which Surah does not contain the letter 'Meem' (م)?",
+    "option1": "Surah An-Nas",
+    "option2": "Surah Al-Ikhlas",
+    "option3": "Surah Al-Kawthar",
+    "option4": "Surah Al-Falaq",
+    "correct": "Surah Al-Kawthar",
+    "explanation": "Surah Al-Kawthar is unique as it is the only Surah in the entire Holy Quran that does not contain the Arabic letter 'Meem' (م) in any of its words."
+  },
+  {
+    "question": "Which companion is known as 'Tarjuman-ul-Quran' (Interpreter of the Quran)?",
+    "option1": "Hazrat Ali (RA)",
+    "option2": "Hazrat Zaid bin Thabit (RA)",
+    "option3": "Hazrat Ubayy bin Kaab (RA)",
+    "option4": "Hazrat Abdullah bin Abbas (RA)",
+    "correct": "Hazrat Abdullah bin Abbas (RA)",
+    "explanation": "Hazrat Abdullah bin Abbas (RA) was given this title by the Prophet (PBUH) due to his profound knowledge and ability to interpret the Quran's meanings."
+  },
+  {
+    "question": "The Battle of Badr is also mentioned in which Surah by name?",
+    "option1": "Surah Al-Ahzab",
+    "option2": "Surah Al-Imran",
+    "option3": "Surah At-Tawbah",
+    "option4": "Surah Al-Anfal",
+    "correct": "Surah Al-Imran",
+    "explanation": "While Surah Al-Anfal details the battle, the actual word 'Badr' is explicitly mentioned by name in Surah Al-Imran, Verse 123."
+  },
+  {
+    "question": "How many Surahs start with the name of a Prophet?",
+    "option1": "4",
+    "option2": "6",
+    "option3": "7",
+    "option4": "5",
+    "correct": "6",
+    "explanation": "Six Surahs are named after Prophets: Yunus, Hud, Yusuf, Ibrahim, Muhammad, and Nuh."
+  },
+  {
+    "question": "The term 'Fiqh' literally means:",
+    "option1": "Judgment",
+    "option2": "Knowledge",
+    "option3": "Deep understanding",
+    "option4": "Law",
+    "correct": "Deep understanding",
+    "explanation": "Linguistically, 'Fiqh' means deep comprehension or understanding. In Islamic terminology, it refers to the understanding of Islamic legal rulings."
+  },
+  {
+    "question": "Which of the following is NOT a condition for Hajj?",
+    "option1": "Being a scholar",
+    "option2": "Being sane",
+    "option3": "Being Muslim",
+    "option4": "Having financial ability",
+    "correct": "Being a scholar",
+    "explanation": "The conditions for Hajj are being Muslim, sane, adult, and having financial/physical ability. Being a scholar is not a requirement."
+  },
+  {
+    "question": "The Prophet (PBUH) performed 'Umrah' in the month of:",
+    "option1": "Shaban",
+    "option2": "Rajab",
+    "option3": "Dhul-Qadah",
+    "option4": "Muharram",
+    "correct": "Dhul-Qadah",
+    "explanation": "All four Umrahs performed by the Prophet (PBUH) took place in the month of Dhul-Qadah, except the one combined with his Farewell Hajj."
+  },
+  {
+    "question": "Which Surah is known to be a protection against hypocrisy?",
+    "option1": "Surah Al-Falaq",
+    "option2": "Surah Al-Munafiqun",
+    "option3": "Surah An-Nas",
+    "option4": "Surah Al-Kafirun",
+    "correct": "Surah Al-Munafiqun",
+    "explanation": "Surah Al-Munafiqun explicitly exposes the traits and dangers of hypocrisy, serving as a spiritual protection and warning for believers."
+  },
+  {
+    "question": "The word 'Quran' is mentioned in the Quran itself how many times?",
+    "option1": "Approx. 70 times",
+    "option2": "Approx. 100 times",
+    "option3": "Approx. 114 times",
+    "option4": "Approx. 50 times",
+    "correct": "Approx. 70 times",
+    "explanation": "The word 'Quran' appears approximately 70 times in the Holy Quran in various forms and contexts."
+  },
+  {
+    "question": "Which Prophet was given the 'Zabur' (Psalms)?",
+    "option1": "Hazrat Dawood (A.S)",
+    "option2": "Hazrat Isa (A.S)",
+    "option3": "Hazrat Musa (A.S)",
+    "option4": "Hazrat Ibrahim (A.S)",
+    "correct": "Hazrat Dawood (A.S)",
+    "explanation": "The Zabur (Psalms) is the holy book revealed by Allah to Hazrat Dawood (A.S)."
+  },
+  {
+    "question": "The first Surah revealed in its entirety was:",
+    "option1": "Surah Al-Fatihah",
+    "option2": "Surah Al-Ikhlas",
+    "option3": "Surah Al-Muddaththir",
+    "option4": "Surah Al-Alaq",
+    "correct": "Surah Al-Fatihah",
+    "explanation": "While Surah Al-Alaq contained the first verses revealed, Surah Al-Fatihah was the first complete Surah to be revealed all at once."
+  },
+  {
+    "question": "Which angel is tasked with guarding Hellfire (Jahannam)?",
+    "option1": "Hazrat Jibreel (A.S)",
+    "option2": "Hazrat Munkar (A.S)",
+    "option3": "Hazrat Ridwan (A.S)",
+    "option4": "Hazrat Malik (A.S)",
+    "correct": "Hazrat Malik (A.S)",
+    "explanation": "Hazrat Malik (A.S) is the Angel appointed by Allah as the chief guardian and keeper of Hellfire (Jahannam)."
+  },
+  {
+    "question": "The term 'Ijtihad' means:",
+    "option1": "Consensus of scholars",
+    "option2": "Blind following",
+    "option3": "Analogical reasoning",
+    "option4": "Exerting maximum effort to derive legal rulings",
+    "correct": "Exerting maximum effort to derive legal rulings",
+    "explanation": "Ijtihad is the Islamic legal term for a jurist's independent reasoning and maximum effort to derive a legal ruling from the Quran and Sunnah."
+  },
+  {
+    "question": "Which Surah is known as 'Ummul Kitab'?",
+    "option1": "Surah Al-Fatihah",
+    "option2": "Surah Yaseen",
+    "option3": "Surah Al-Baqarah",
+    "option4": "Surah Al-Ikhlas",
+    "correct": "Surah Al-Fatihah",
+    "explanation": "Surah Al-Fatihah is called 'Ummul Kitab' (Mother of the Book) because it contains the core essence and summary of the entire Quran."
+  },
+  {
+    "question": "The prayer offered during a solar eclipse is called:",
+    "option1": "Salat-ul-Kusuf",
+    "option2": "Salat-ul-Istisqa",
+    "option3": "Salat-ul-Khusuf",
+    "option4": "Salat-ul-Tahajjud",
+    "correct": "Salat-ul-Kusuf",
+    "explanation": "Salat-ul-Kusuf is the specific voluntary prayer offered by Muslims during a solar eclipse, while Salat-ul-Khusuf is for a lunar eclipse."
+  },
+  {
+    "question": "Who was the first person to write 'Bismillah' at the beginning of a Surah?",
+    "option1": "Hazrat Muhammad (PBUH)",
+    "option2": "Hazrat Musa (A.S)",
+    "option3": "Hazrat Jibreel (A.S)",
+    "option4": "Hazrat Sulaiman (A.S)",
+    "correct": "Hazrat Sulaiman (A.S)",
+    "explanation": "Hazrat Sulaiman (A.S) was the first to write 'Bismillah ir-Rahman ir-Rahim' at the beginning of his letter to the Queen of Sheba, which is now preserved in Surah An-Naml."
+  },
+  {
+    "question": "The term 'Sunnah' literally means:",
+    "option1": "A path or way",
+    "option2": "A command",
+    "option3": "A law",
+    "option4": "A tradition",
+    "correct": "A path or way",
+    "explanation": "Linguistically, 'Sunnah' means a path, way, or method. In Islam, it refers to the practices, sayings, and approvals of the Holy Prophet (PBUH)."
+  },
+  {
+    "question": "How many wives did the Holy Prophet (PBUH) marry in total?",
+    "option1": "10",
+    "option2": "9",
+    "option3": "11 (or 12 according to some scholars)",
+    "option4": "13",
+    "correct": "11 (or 12 according to some scholars)",
+    "explanation": "Historical consensus states the Prophet (PBUH) married 11 or 12 women in his lifetime, all of whom hold the title 'Umm-ul-Momineen'."
+  },
+  {
+    "question": "Which wife of the Prophet (PBUH) was known as 'Umm-ul-Masakeen' (Mother of the Poor)?",
+    "option1": "Hazrat Khadija (RA)",
+    "option2": "Hazrat Zainab bint Jahash (RA)",
+    "option3": "Hazrat Sawdah (RA)",
+    "option4": "Hazrat Hafsa (RA)",
+    "correct": "Hazrat Zainab bint Jahash (RA)",
+    "explanation": "Hazrat Zainab bint Jahash (RA) was known for her extensive charity, handiwork, and care for the needy, earning her this title."
+  },
+  {
+    "question": "The title 'Umm-ul-Momineen' (Mother of the Believers) was given to the Prophet's wives in:",
+    "option1": "8 AH",
+    "option2": "2 AH",
+    "option3": "10 AH",
+    "option4": "5 AH (after Surah Al-Ahzab was revealed)",
+    "correct": "5 AH (after Surah Al-Ahzab was revealed)",
+    "explanation": "Allah bestowed this honorific title upon the wives of the Prophet (PBUH) in Surah Al-Ahzab, Verse 6, elevating their status above all other women."
+  },
+  {
+    "question": "Who was the only wife of the Prophet (PBUH) who was a virgin at the time of marriage?",
+    "option1": "Hazrat Aisha (RA)",
+    "option2": "Hazrat Hafsa (RA)",
+    "option3": "Hazrat Safiyyah (RA)",
+    "option4": "Hazrat Juwairiyah (RA)",
+    "correct": "Hazrat Aisha (RA)",
+    "explanation": "Hazrat Aisha (RA) was the only wife of the Prophet (PBUH) who had not been married before her marriage to him."
+  },
+  {
+    "question": "How many Prophets are mentioned by name in the Holy Quran?",
+    "option1": "26",
+    "option2": "25",
+    "option3": "30",
+    "option4": "28",
+    "correct": "26",
+    "explanation": "High-yield fact for Pak Govt tests. Exactly 26 Prophets are mentioned by name in the Holy Quran, though Islamic tradition holds there were 124,000 in total."
+  },
+  {
+    "question": "Which Prophet is known as 'Abul Bashar' (Father of Mankind)?",
+    "option1": "Hazrat Nuh (A.S)",
+    "option2": "Hazrat Adam (A.S)",
+    "option3": "Hazrat Muhammad (PBUH)",
+    "option4": "Hazrat Ibrahim (A.S)",
+    "correct": "Hazrat Adam (A.S)",
+    "explanation": "Hazrat Adam (A.S) is known as 'Abul Bashar' because he was the first human being created by Allah."
+  },
+  {
+    "question": "The Holy Quran mentions the name of Hazrat Muhammad (PBUH) exactly how many times?",
+    "option1": "3 times",
+    "option2": "5 times",
+    "option3": "4 times",
+    "option4": "6 times",
+    "correct": "4 times",
+    "explanation": "The name 'Muhammad' is mentioned exactly 4 times in the Quran (Surah Al-Imran: 144, Surah Al-Ahzab: 40, Surah Muhammad: 2, Surah Al-Fath: 29)."
+  },
+  {
+    "question": "The term 'Tahajjud' refers to the prayer offered:",
+    "option1": "After waking up from sleep at night",
+    "option2": "At midday",
+    "option3": "Before Fajr without sleeping",
+    "option4": "After Isha before sleeping",
+    "correct": "After waking up from sleep at night",
+    "explanation": "Tahajjud is a voluntary night prayer that is specifically offered after waking up from sleep, making it distinct from regular Isha or Witr."
+  },
+  {
+    "question": "The total number of Fard Rakats in all 5 daily prayers combined is:",
+    "option1": "15",
+    "option2": "19",
+    "option3": "17",
+    "option4": "20",
+    "correct": "17",
+    "explanation": "The Fard Rakats are: Fajr (2), Dhuhr (4), Asr (4), Maghrib (3), and Isha (4), totaling exactly 17 Rakats."
+  },
+  {
+    "question": "Zakat becomes obligatory after the possession of wealth for:",
+    "option1": "Six months",
+    "option2": "Two lunar years",
+    "option3": "One lunar year (Hawl)",
+    "option4": "One solar year",
+    "correct": "One lunar year (Hawl)",
+    "explanation": "In Islamic jurisprudence, Zakat is only obligatory if the wealth remains above the Nisab threshold for one complete lunar year (Hawl)."
+  },
+  {
+    "question": "Which of the following is NOT one of the pillars of Islam?",
+    "option1": "Jihad",
+    "option2": "Salah",
+    "option3": "Zakat",
+    "option4": "Hajj",
+    "correct": "Jihad",
+    "explanation": "The 5 pillars of Islam are Shahada, Salah, Zakat, Sawm (Fasting), and Hajj. Jihad is a highly important Islamic concept but is not classified as one of the five pillars."
+  },
+  {
+    "question": "Which Prophet was given the title 'Zabiullah' (Sacrifice of Allah)?",
+    "option1": "Hazrat Ishaq (A.S)",
+    "option2": "Hazrat Yusuf (A.S)",
+    "option3": "Hazrat Ismail (A.S)",
+    "option4": "Hazrat Yaqoob (A.S)",
+    "correct": "Hazrat Ismail (A.S)",
+    "explanation": "Hazrat Ismail (A.S) is known as 'Zabiullah' because he willingly submitted to Allah's command to be sacrificed, and Allah replaced him with a ram."
+  },
+  {
+    "question": "The Angel who is responsible for taking souls at the time of death is:",
+    "option1": "Hazrat Mikail (A.S)",
+    "option2": "Hazrat Jibreel (A.S)",
+    "option3": "Hazrat Izra'il (A.S)",
+    "option4": "Hazrat Israfil (A.S)",
+    "correct": "Hazrat Izra'il (A.S)",
+    "explanation": "Hazrat Izra'il (A.S) is the Angel of Death, entrusted by Allah with the duty of extracting souls at the time of death."
+  },
+  {
+    "question": "Which Surah is known as the 'Bride of the Quran' (Aroos-ul-Quran)?",
+    "option1": "Surah Al-Waqiah",
+    "option2": "Surah Al-Mulk",
+    "option3": "Surah Ar-Rahman",
+    "option4": "Surah Yaseen",
+    "correct": "Surah Ar-Rahman",
+    "explanation": "Surah Ar-Rahman is traditionally called 'Aroos-ul-Quran' due to its beautiful, rhythmic repetition of the verse 'Which of the favors of your Lord will you deny?'"
+  },
+  {
+    "question": "The word 'Namaz' is derived from which language?",
+    "option1": "Turkish",
+    "option2": "Urdu",
+    "option3": "Persian",
+    "option4": "Arabic",
+    "correct": "Persian",
+    "explanation": "While the Arabic term is 'Salah', the word 'Namaz' commonly used in South Asia is derived from the Persian language."
+  },
+  {
+    "question": "The literal meaning of 'Islam' is:",
+    "option1": "Purity and Faith",
+    "option2": "Submission and Peace",
+    "option3": "Struggle and Victory",
+    "option4": "Obedience only",
+    "correct": "Submission and Peace",
+    "explanation": "The Arabic root 'S-L-M' means both submission (to the will of Allah) and peace (Salam)."
+  },
+  {
+    "question": "The first Qibla of Islam was:",
+    "option1": "Kaaba",
+    "option2": "Masjid-e-Quba",
+    "option3": "Bait-ul-Maqdis (Jerusalem)",
+    "option4": "Mount Safa",
+    "correct": "Bait-ul-Maqdis (Jerusalem)",
+    "explanation": "Muslims initially faced Bait-ul-Maqdis (Jerusalem) in prayer for about 16-17 months after Hijrah before the Qibla was changed to the Kaaba."
+  }
+]

@@ -21,6 +21,16 @@ const DATA_URLS = {
   "asf-repeated-02": "ASF_bank/repeated-02.json",
   "asf-repeated-03": "ASF_bank/repeated-03.json",
   "asf-repeated-04": "ASF_bank/repeated-04.json",
+  "islamiyat-01": "Islamiyat/set-01.json",
+  "islamiyat-02": "Islamiyat/set-02.json",
+  "islamiyat-03": "Islamiyat/set-03.json",
+  "islamiyat-04": "Islamiyat/set-04.json",
+  "islamiyat-05": "Islamiyat/set-05.json",
+  "islamiyat-06": "Islamiyat/set-06.json",
+  "computer-01": "Computer/set-01.json",
+  "computer-02": "Computer/set-02.json",
+  "computer-03": "Computer/set-03.json",
+  "computer-04": "Computer/set-04.json",
 };
 
 const state = {
@@ -75,6 +85,14 @@ function updateBackLink() {
     elements.backLink.href = "index.html#asf-prep";
     elements.backLink.textContent = "← ASF Prep";
     elements.backLink.setAttribute("aria-label", "Back to ASF Prep sets");
+  } else if (state.subject.startsWith("islamiyat-")) {
+    elements.backLink.href = "index.html#subject-islamiyat";
+    elements.backLink.textContent = "← Islamiyat";
+    elements.backLink.setAttribute("aria-label", "Back to Islamiyat sets");
+  } else if (state.subject.startsWith("computer-")) {
+    elements.backLink.href = "index.html#subject-computer";
+    elements.backLink.textContent = "← Computer";
+    elements.backLink.setAttribute("aria-label", "Back to Computer sets");
   } else {
     elements.backLink.href = "index.html#academic";
     elements.backLink.textContent = "← Academic";
@@ -173,6 +191,16 @@ function normalizeQuiz(subject, rawData) {
     "asf-repeated-02": "ASF Prep — Most Repeated 02",
     "asf-repeated-03": "ASF Prep — Most Repeated 03",
     "asf-repeated-04": "ASF Prep — Most Repeated 04",
+    "islamiyat-01": "Islamiyat — Set 01",
+    "islamiyat-02": "Islamiyat — Set 02",
+    "islamiyat-03": "Islamiyat — Set 03",
+    "islamiyat-04": "Islamiyat — Set 04",
+    "islamiyat-05": "Islamiyat — Set 05",
+    "islamiyat-06": "Islamiyat — Set 06",
+    "computer-01": "Computer — Set 01",
+    "computer-02": "Computer — Set 02",
+    "computer-03": "Computer — Set 03",
+    "computer-04": "Computer — Set 04",
   };
   const topics = {
     geography: "Geography of Pakistan",
@@ -193,6 +221,16 @@ function normalizeQuiz(subject, rawData) {
     "asf-repeated-02": "ASF Prep · Most Repeated 02",
     "asf-repeated-03": "ASF Prep · Most Repeated 03",
     "asf-repeated-04": "ASF Prep · Most Repeated 04",
+    "islamiyat-01": "Islamiyat · Set 01",
+    "islamiyat-02": "Islamiyat · Set 02",
+    "islamiyat-03": "Islamiyat · Set 03",
+    "islamiyat-04": "Islamiyat · Set 04",
+    "islamiyat-05": "Islamiyat · Set 05",
+    "islamiyat-06": "Islamiyat · Set 06",
+    "computer-01": "Computer · Set 01",
+    "computer-02": "Computer · Set 02",
+    "computer-03": "Computer · Set 03",
+    "computer-04": "Computer · Set 04",
   };
   const items = Array.isArray(rawData) ? rawData : [];
   return {

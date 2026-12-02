@@ -1,0 +1,452 @@
+[
+  {
+    "question": "The second most authentic book of Hadith after Sahih Bukhari is:",
+    "option1": "Jami Tirmidhi",
+    "option2": "Sunan Ibn Majah",
+    "option3": "Sahih Muslim",
+    "option4": "Sunan Abu Dawood",
+    "correct": "Sahih Muslim",
+    "explanation": "Sahih Muslim, compiled by Imam Muslim, is universally recognized by Islamic scholars as the second most authentic Hadith collection after Sahih Bukhari."
+  },
+  {
+    "question": "The first revelation (Wahi) consisted of how many verses?",
+    "option1": "7 verses",
+    "option2": "5 verses",
+    "option3": "10 verses",
+    "option4": "3 verses",
+    "correct": "5 verses",
+    "explanation": "The first revelation consisted of the first 5 verses of Surah Al-Alaq: 'Iqra bismi rabbikalladhi khalaq...'"
+  },
+  {
+    "question": "Which Surah was revealed completely at once?",
+    "option1": "Surah Al-Ikhlas",
+    "option2": "Surah An-Nas",
+    "option3": "Surah Al-Baqarah",
+    "option4": "Surah Al-Fatihah",
+    "correct": "Surah Al-Fatihah",
+    "explanation": "While most of the Quran was revealed gradually, Surah Al-Fatihah (along with a few others like Surah Al-Ikhlas) was revealed in its entirety at one time."
+  },
+  {
+    "question": "The word 'Quran' literally means:",
+    "option1": "The Book",
+    "option2": "The Guidance",
+    "option3": "The Reading / Recitation",
+    "option4": "The Reminder",
+    "correct": "The Reading / Recitation",
+    "explanation": "The word 'Quran' is derived from the Arabic root 'Qara'a', which means 'to read' or 'to recite', reflecting its primary nature as an oral revelation."
+  },
+  {
+    "question": "How many Makki Surahs are there in the Quran?",
+    "option1": "86",
+    "option2": "90",
+    "option3": "82",
+    "option4": "88",
+    "correct": "86",
+    "explanation": "There are 86 Makki Surahs, which were revealed before the Hijrah and primarily focus on Tawheed, Prophethood, and the Afterlife."
+  },
+  {
+    "question": "How many Madani Surahs are there in the Quran?",
+    "option1": "30",
+    "option2": "26",
+    "option3": "28",
+    "option4": "32",
+    "correct": "28",
+    "explanation": "There are 28 Madani Surahs, revealed after the Hijrah, focusing on Islamic law (Shariah), social justice, and rules of the Islamic state."
+  },
+  {
+    "question": "The Bismillah is mentioned twice in the Quran. One is at the beginning of Surah Al-Fatihah, the other is in:",
+    "option1": "Surah Al-Baqarah",
+    "option2": "Surah Ar-Rahman",
+    "option3": "Surah Yaseen",
+    "option4": "Surah An-Naml",
+    "correct": "Surah An-Naml",
+    "explanation": "The second Bismillah appears in Surah An-Naml, Verse 30, as part of the letter sent by Prophet Sulaiman (AS) to the Queen of Sheba (Bilqis)."
+  },
+  {
+    "question": "Which companion is known as the 'Sword of Allah'?",
+    "option1": "Hazrat Khalid bin Waleed (RA)",
+    "option2": "Hazrat Saad bin Abi Waqqas (RA)",
+    "option3": "Hazrat Amr bin Aas (RA)",
+    "option4": "Hazrat Ali (RA)",
+    "correct": "Hazrat Khalid bin Waleed (RA)",
+    "explanation": "The Prophet (PBUH) bestowed the title 'Saifullah' (Sword of Allah) upon Hazrat Khalid bin Waleed (RA) for his unparalleled, undefeated military leadership."
+  },
+  {
+    "question": "Who was the scribe of the Treaty of Hudaibiya?",
+    "option1": "Hazrat Zaid bin Thabit (RA)",
+    "option2": "Hazrat Muawiyah (RA)",
+    "option3": "Hazrat Ali (RA)",
+    "option4": "Hazrat Abdullah bin Masood (RA)",
+    "correct": "Hazrat Ali (RA)",
+    "explanation": "Hazrat Ali (RA) acted as the scribe for the Treaty of Hudaibiya. When the Quraish objected to the phrase 'Messenger of Allah', he erased it at the Prophet's (PBUH) instruction."
+  },
+  {
+    "question": "The Battle of Muta took place in:",
+    "option1": "8 AH",
+    "option2": "6 AH",
+    "option3": "7 AH",
+    "option4": "9 AH",
+    "correct": "8 AH",
+    "explanation": "The Battle of Muta occurred in the 8th year of Hijrah. It was the first major encounter between Muslims and the Byzantine (Roman) Empire."
+  },
+  {
+    "question": "Hazrat Abu Bakr (RA) served as Caliph for approximately:",
+    "option1": "1 year, 6 months",
+    "option2": "2 years, 3 months, 10 days",
+    "option3": "2 years, 5 months",
+    "option4": "3 years",
+    "correct": "2 years, 3 months, 10 days",
+    "explanation": "Hazrat Abu Bakr (RA) ruled from 11 AH to 13 AH, a period of 2 years, 3 months, and 10 days, successfully suppressing the Ridda (apostasy) wars."
+  },
+  {
+    "question": "Hazrat Umar (RA) served as Caliph for approximately:",
+    "option1": "10 years, 2 months",
+    "option2": "11 years",
+    "option3": "9 years, 8 months",
+    "option4": "10 years, 6 months, 4 days",
+    "correct": "10 years, 6 months, 4 days",
+    "explanation": "Hazrat Umar (RA) ruled from 13 AH to 23 AH. His tenure is considered the golden age of Islamic expansion and administrative justice."
+  },
+  {
+    "question": "Hazrat Usman (RA) served as Caliph for approximately:",
+    "option1": "10 years",
+    "option2": "12 years",
+    "option3": "14 years",
+    "option4": "11 years, 6 months",
+    "correct": "12 years",
+    "explanation": "Hazrat Usman (RA) ruled from 23 AH to 35 AH. His 12-year caliphate saw the compilation of the standard Quran and massive naval expansion."
+  },
+  {
+    "question": "Hazrat Ali (RA) served as Caliph for approximately:",
+    "option1": "4 years, 9 months",
+    "option2": "4 years, 2 months",
+    "option3": "3 years, 6 months",
+    "option4": "5 years",
+    "correct": "4 years, 9 months",
+    "explanation": "Hazrat Ali (RA) ruled from 35 AH to 40 AH. His caliphate was marked by internal strife (Fitna) and the relocation of the capital to Kufa."
+  },
+  {
+    "question": "Who was the first Caliph to be martyred?",
+    "option1": "Hazrat Abu Bakr (RA)",
+    "option2": "Hazrat Ali (RA)",
+    "option3": "Hazrat Usman (RA)",
+    "option4": "Hazrat Umar (RA)",
+    "correct": "Hazrat Umar (RA)",
+    "explanation": "Hazrat Umar (RA) was the first of the Rashidun Caliphs to be martyred, stabbed by Abu Lu'lu'a (Firoz) while leading the Fajr prayer in 23 AH."
+  },
+  {
+    "question": "Hazrat Umar (RA) was martyred by:",
+    "option1": "Kharijites",
+    "option2": "Abu Lu'lu'a (Firoz)",
+    "option3": "Abdullah bin Saba",
+    "option4": "Abdur Rahman bin Muljam",
+    "correct": "Abu Lu'lu'a (Firoz)",
+    "explanation": "Abu Lu'lu'a, a Persian slave who harbored a grudge, assassinated Hazrat Umar (RA) with a poisoned dagger during congregational prayer."
+  },
+  {
+    "question": "Hazrat Usman (RA) was martyred in:",
+    "option1": "33 AH",
+    "option2": "37 AH",
+    "option3": "35 AH",
+    "option4": "40 AH",
+    "correct": "35 AH",
+    "explanation": "Hazrat Usman (RA) was besieged in his house and martyred in 35 AH by rebellious factions while he was reciting the Holy Quran."
+  },
+  {
+    "question": "Hazrat Ali (RA) was martyred in:",
+    "option1": "42 AH",
+    "option2": "38 AH",
+    "option3": "35 AH",
+    "option4": "40 AH",
+    "correct": "40 AH",
+    "explanation": "Hazrat Ali (RA) was struck with a poisoned sword by the Kharijite Abdur Rahman bin Muljam while leading the Fajr prayer in 40 AH."
+  },
+  {
+    "question": "Who conquered Egypt during the Islamic expansion?",
+    "option1": "Hazrat Khalid bin Waleed (RA)",
+    "option2": "Hazrat Saad bin Abi Waqqas (RA)",
+    "option3": "Hazrat Amr bin Aas (RA)",
+    "option4": "Hazrat Abu Ubaidah (RA)",
+    "correct": "Hazrat Amr bin Aas (RA)",
+    "explanation": "Hazrat Amr bin Aas (RA) led the Muslim army to conquer Egypt in 20 AH during the caliphate of Hazrat Umar (RA), establishing the city of Fustat."
+  },
+  {
+    "question": "Who conquered Persia (Iran) during the Islamic expansion?",
+    "option1": "Hazrat Saad bin Abi Waqqas (RA)",
+    "option2": "Hazrat Khalid bin Waleed (RA)",
+    "option3": "Hazrat Muthanna bin Haritha (RA)",
+    "option4": "Hazrat Amr bin Aas (RA)",
+    "correct": "Hazrat Saad bin Abi Waqqas (RA)",
+    "explanation": "Hazrat Saad bin Abi Waqqas (RA) commanded the Muslim forces at the decisive Battle of Qadisiyah, which led to the fall of the Sassanid Persian Empire."
+  },
+  {
+    "question": "The Islamic calendar (Hijri) was started by:",
+    "option1": "Hazrat Umar (RA)",
+    "option2": "Hazrat Usman (RA)",
+    "option3": "Hazrat Abu Bakr (RA)",
+    "option4": "Hazrat Ali (RA)",
+    "correct": "Hazrat Umar (RA)",
+    "explanation": "Hazrat Umar (RA) institutionalized the Hijri calendar in 16 AH, consulting the Sahaba, who agreed that the Hijrah was the most pivotal event to mark the beginning of Islamic history."
+  },
+  {
+    "question": "The first Islamic month is:",
+    "option1": "Safar",
+    "option2": "Muharram",
+    "option3": "Rabi-ul-Awal",
+    "option4": "Ramadan",
+    "correct": "Muharram",
+    "explanation": "Muharram is the first month of the Islamic lunar calendar. It is one of the four sacred months in Islam, and the 10th day is the Day of Ashura."
+  },
+  {
+    "question": "Who was the first Hafiz of the Quran?",
+    "option1": "Hazrat Abu Bakr (RA)",
+    "option2": "Hazrat Usman (RA)",
+    "option3": "The Holy Prophet (PBUH)",
+    "option4": "Hazrat Zaid bin Thabit (RA)",
+    "correct": "The Holy Prophet (PBUH)",
+    "explanation": "The Holy Prophet (PBUH) was the very first person to memorize the Quran, as it was revealed to him, and he ensured its preservation through oral tradition."
+  },
+  {
+    "question": "Who was the chief scribe tasked to compile the Quran in written form under Hazrat Abu Bakr (RA)?",
+    "option1": "Hazrat Ali (RA)",
+    "option2": "Hazrat Zaid bin Thabit (RA)",
+    "option3": "Hazrat Ubayy bin Kaab (RA)",
+    "option4": "Hazrat Abdullah bin Masood (RA)",
+    "correct": "Hazrat Zaid bin Thabit (RA)",
+    "explanation": "Hazrat Zaid bin Thabit (RA) was chosen for this monumental task because he was young, intelligent, and had been a primary scribe of revelation for the Prophet (PBUH)."
+  },
+  {
+    "question": "The Battle of Yarmouk (against Byzantines) was fought during the caliphate of:",
+    "option1": "Hazrat Usman (RA)",
+    "option2": "Hazrat Umar (RA)",
+    "option3": "Hazrat Ali (RA)",
+    "option4": "Hazrat Abu Bakr (RA)",
+    "correct": "Hazrat Umar (RA)",
+    "explanation": "Though initiated near the end of Hazrat Abu Bakr's (RA) life, the decisive Battle of Yarmouk (15 AH) concluded during the caliphate of Hazrat Umar (RA), securing Syria."
+  },
+  {
+    "question": "The Battle of Qadisiyah (against Persians) was fought during the caliphate of:",
+    "option1": "Hazrat Ali (RA)",
+    "option2": "Hazrat Usman (RA)",
+    "option3": "Hazrat Abu Bakr (RA)",
+    "option4": "Hazrat Umar (RA)",
+    "correct": "Hazrat Umar (RA)",
+    "explanation": "The Battle of Qadisiyah (15 AH) was a turning point in Islamic history, decisively breaking the power of the Sassanid Persian Empire during Hazrat Umar's (RA) rule."
+  },
+  {
+    "question": "Who was the first person to embrace Islam among the slaves?",
+    "option1": "Hazrat Zaid bin Haritha (RA)",
+    "option2": "Hazrat Bilal (RA)",
+    "option3": "Hazrat Suhaib Ar-Rumi (RA)",
+    "option4": "Hazrat Ammar bin Yasir (RA)",
+    "correct": "Hazrat Bilal (RA)",
+    "explanation": "Hazrat Bilal (RA), an enslaved Abyssinian, was among the very earliest converts to Islam and endured severe torture for his faith before being freed by Hazrat Abu Bakr (RA)."
+  },
+  {
+    "question": "The Prophet (PBUH) performed Umrah how many times?",
+    "option1": "4 times",
+    "option2": "2 times",
+    "option3": "3 times",
+    "option4": "5 times",
+    "correct": "4 times",
+    "explanation": "The Prophet (PBUH) performed Umrah four times: Umrah al-Hudaibiya, Umrah al-Qada, Umrah al-Ji'ranah, and the Umrah combined with his Farewell Hajj."
+  },
+  {
+    "question": "The Prophet (PBUH) performed Hajj how many times?",
+    "option1": "2 times",
+    "option2": "4 times",
+    "option3": "1 time",
+    "option4": "3 times",
+    "correct": "1 time",
+    "explanation": "The Prophet (PBUH) performed Hajj only once in his lifetime, known as Hajjat-ul-Wida (The Farewell Pilgrimage), in the 10th year of Hijrah."
+  },
+  {
+    "question": "Which wife of the Prophet (PBUH) is known as 'Mother of the Poor'?",
+    "option1": "Hazrat Zainab bint Jahash (RA)",
+    "option2": "Hazrat Hafsa (RA)",
+    "option3": "Hazrat Khadija (RA)",
+    "option4": "Hazrat Aisha (RA)",
+    "correct": "Hazrat Zainab bint Jahash (RA)",
+    "explanation": "Hazrat Zainab bint Jahash (RA) was known for her extensive charity and handiwork, earning her the title 'Mother of the Poor' among the Prophet's wives."
+  },
+  {
+    "question": "The first Islamic center of learning (secret preaching) was established at:",
+    "option1": "Masjid-e-Quba",
+    "option2": "Masjid-e-Nabwi",
+    "option3": "Masjid-e-Haram",
+    "option4": "Dar-ul-Arqam",
+    "correct": "Dar-ul-Arqam",
+    "explanation": "Dar-ul-Arqam, the house of Hazrat Arqam bin Abi Arqam, served as the first secret center for Islamic preaching and education in Makkah for about 3 years."
+  },
+  {
+    "question": "The famous companion known as 'Ameen' (The Trustworthy) even before Islam was:",
+    "option1": "Hazrat Umar (RA)",
+    "option2": "Hazrat Usman (RA)",
+    "option3": "The Holy Prophet (PBUH)",
+    "option4": "Hazrat Abu Bakr (RA)",
+    "correct": "The Holy Prophet (PBUH)",
+    "explanation": "Even his fiercest enemies in Makkah referred to Muhammad (PBUH) as 'Al-Ameen' (The Trustworthy) and 'Al-Sadiq' (The Truthful) due to his impeccable character."
+  },
+  {
+    "question": "The event of 'Shab-e-Miraj' (Ascension) occurred in which year of Prophethood?",
+    "option1": "8th year",
+    "option2": "9th year",
+    "option3": "10th year",
+    "option4": "11th year",
+    "correct": "10th year",
+    "explanation": "Shab-e-Miraj, the miraculous night journey and ascension to the heavens, occurred in the 10th year of Prophethood, a year also known as the 'Year of Sorrow'."
+  },
+  {
+    "question": "Which Surah is known as 'Aroos-ul-Quran' (The Bride of the Quran)?",
+    "option1": "Surah Al-Mulk",
+    "option2": "Surah Yaseen",
+    "option3": "Surah Ar-Rahman",
+    "option4": "Surah Al-Waqiah",
+    "correct": "Surah Ar-Rahman",
+    "explanation": "Surah Ar-Rahman is traditionally referred to as 'Aroos-ul-Quran' (The Bride of the Quran) due to its beautiful, rhythmic repetition of the verse 'Which of the favors of your Lord will you deny?'"
+  },
+  {
+    "question": "Who was the foster mother of the Holy Prophet (PBUH)?",
+    "option1": "Hazrat Halima Sadia (RA)",
+    "option2": "Hazrat Khadija (RA)",
+    "option3": "Hazrat Umm Ayman (RA)",
+    "option4": "Hazrat Amina (RA)",
+    "correct": "Hazrat Halima Sadia (RA)",
+    "explanation": "Hazrat Halima Sadia (RA) from the Banu Saad tribe was the foster mother who nursed and cared for the Prophet (PBUH) during his early childhood in the desert."
+  },
+  {
+    "question": "The Holy Prophet (PBUH) stayed in Cave Thaur for how many days during Hijrah?",
+    "option1": "3 days",
+    "option2": "2 days",
+    "option3": "5 days",
+    "option4": "4 days",
+    "correct": "3 days",
+    "explanation": "The Prophet (PBUH) and Hazrat Abu Bakr (RA) hid in Cave Thaur for 3 days to evade the Quraish pursuit before continuing their journey to Madinah."
+  },
+  {
+    "question": "Who was the first martyr (Shaheed) in Islam?",
+    "option1": "Hazrat Ammar (RA)",
+    "option2": "Hazrat Sumayyah (RA)",
+    "option3": "Hazrat Bilal (RA)",
+    "option4": "Hazrat Yasir (RA)",
+    "correct": "Hazrat Sumayyah (RA)",
+    "explanation": "Hazrat Sumayyah (RA), the mother of Hazrat Ammar (RA), was tortured and killed by Abu Jahl in Makkah, making her the first martyr in Islamic history."
+  },
+  {
+    "question": "The companion who did not miss a single Ghazwa with the Prophet (PBUH) was:",
+    "option1": "Hazrat Zaid bin Haritha (RA)",
+    "option2": "Hazrat Ali (RA)",
+    "option3": "Hazrat Abu Bakr (RA)",
+    "option4": "Hazrat Umar (RA)",
+    "correct": "Hazrat Abu Bakr (RA)",
+    "explanation": "Hazrat Abu Bakr (RA) is uniquely honored for having participated in every single military expedition (Ghazwa) alongside the Holy Prophet (PBUH)."
+  },
+  {
+    "question": "The Treaty of Hudaibiya was signed at a place called:",
+    "option1": "Taif",
+    "option2": "Hudaibiya (near Makkah)",
+    "option3": "Arafat",
+    "option4": "Mina",
+    "correct": "Hudaibiya (near Makkah)",
+    "explanation": "The treaty was negotiated and signed at Hudaibiya, a village located on the outskirts of Makkah, when the Quraish blocked the Muslims from entering the city."
+  },
+  {
+    "question": "The first Islamic currency (distinct from Byzantine/Persian coins) was introduced by:",
+    "option1": "Hazrat Ali (RA)",
+    "option2": "Hazrat Abu Bakr (RA)",
+    "option3": "Hazrat Umar (RA)",
+    "option4": "Hazrat Usman (RA)",
+    "correct": "Hazrat Umar (RA)",
+    "explanation": "Hazrat Umar (RA) took the first steps to mint distinct Islamic coins to establish economic independence, a process later perfected by Hazrat Ali (RA) and the Umayyads."
+  },
+  {
+    "question": "The companion who was granted the title 'Khalifatullah' (Caliph of Allah) was:",
+    "option1": "Hazrat Usman (RA)",
+    "option2": "Hazrat Umar (RA)",
+    "option3": "Hazrat Ali (RA)",
+    "option4": "Hazrat Abu Bakr (RA)",
+    "correct": "Hazrat Umar (RA)",
+    "explanation": "Hazrat Umar (RA) was addressed as 'Khalifatullah' (Deputy of Allah) due to his extraordinary sense of divine justice and accountability in governance."
+  },
+  {
+    "question": "The Battle of Tabuk was fought against which empire?",
+    "option1": "Egyptian Empire",
+    "option2": "Roman (Byzantine) Empire",
+    "option3": "Abyssinian Empire",
+    "option4": "Persian Empire",
+    "correct": "Roman (Byzantine) Empire",
+    "explanation": "Ghazwa-e-Tabuk was a preemptive expedition against the gathering forces of the Roman (Byzantine) Empire and their Ghassanid allies at the northern border."
+  },
+  {
+    "question": "The companion who was known as 'The Secret Keeper of the Prophet (PBUH)' was:",
+    "option1": "Hazrat Abu Huraira (RA)",
+    "option2": "Hazrat Anas bin Malik (RA)",
+    "option3": "Hazrat Abdullah bin Masood (RA)",
+    "option4": "Hazrat Huzaifa (RA)",
+    "correct": "Hazrat Huzaifa (RA)",
+    "explanation": "Hazrat Huzaifa (RA) was entrusted by the Prophet (PBUH) with the names of the hypocrites (Munafiqeen) in Madinah, a secret he guarded meticulously."
+  },
+  {
+    "question": "The first Islamic flag was:",
+    "option1": "Black and White (Uqab)",
+    "option2": "Green and White",
+    "option3": "Yellow and White",
+    "option4": "Red and Black",
+    "correct": "Black and White (Uqab)",
+    "explanation": "The Prophet (PBUH) used a black and white flag known as 'Al-Uqab' (The Eagle) in battles, which became the first recognized standard of the Islamic state."
+  },
+  {
+    "question": "Who led the funeral prayer (Namaz-e-Janaza) of the Holy Prophet (PBUH)?",
+    "option1": "Hazrat Ali (RA)",
+    "option2": "Hazrat Abu Bakr (RA)",
+    "option3": "No one (Prayed individually in groups)",
+    "option4": "Hazrat Umar (RA)",
+    "correct": "No one (Prayed individually in groups)",
+    "explanation": "The Prophet (PBUH) was not led in Janaza by a single Imam. Instead, the companions entered his room in small groups to offer the prayer individually without a designated leader."
+  },
+  {
+    "question": "The companion who was promised paradise while still alive (Ashra Mubashra) and was the youngest among them was:",
+    "option1": "Hazrat Saad bin Abi Waqqas (RA)",
+    "option2": "Hazrat Talha (RA)",
+    "option3": "Hazrat Abdullah bin Zubair (RA)",
+    "option4": "Hazrat Ali (RA)",
+    "correct": "Hazrat Ali (RA)",
+    "explanation": "Hazrat Ali (RA) was the youngest of the Ashra Mubashra (the ten companions promised Paradise), having accepted Islam as a child and fought in every battle."
+  },
+  {
+    "question": "The first Islamic state was established in:",
+    "option1": "Kufa",
+    "option2": "Madinah",
+    "option3": "Taif",
+    "option4": "Makkah",
+    "correct": "Madinah",
+    "explanation": "The first true Islamic state, complete with a written constitution (Misaq-e-Madinah), was established in Madinah after the Hijrah."
+  },
+  {
+    "question": "The companion who narrated the most Ahadith was:",
+    "option1": "Hazrat Anas bin Malik (RA)",
+    "option2": "Hazrat Abdullah bin Umar (RA)",
+    "option3": "Hazrat Aisha (RA)",
+    "option4": "Hazrat Abu Huraira (RA)",
+    "correct": "Hazrat Abu Huraira (RA)",
+    "explanation": "Hazrat Abu Huraira (RA) narrated over 5,000 Ahadith. He dedicated his life to staying in the Prophet's (PBUH) company specifically to memorize and preserve his sayings."
+  },
+  {
+    "question": "The companion who was given the title 'Ameen-ul-Ummat' (Trustee of the Ummah) was:",
+    "option1": "Hazrat Abu Ubaidah bin Al-Jarrah (RA)",
+    "option2": "Hazrat Umar (RA)",
+    "option3": "Hazrat Abu Bakr (RA)",
+    "option4": "Hazrat Usman (RA)",
+    "correct": "Hazrat Abu Ubaidah bin Al-Jarrah (RA)",
+    "explanation": "The Prophet (PBUH) declared Hazrat Abu Ubaidah (RA) as the 'Ameen-ul-Ummat' due to his extreme honesty, humility, and trustworthy nature."
+  },
+  {
+    "question": "The first mosque built in Islamic history was:",
+    "option1": "Masjid-e-Haram",
+    "option2": "Masjid-e-Quba",
+    "option3": "Masjid-e-Aqsa",
+    "option4": "Masjid-e-Nabwi",
+    "correct": "Masjid-e-Quba",
+    "explanation": "Masjid-e-Quba was the first mosque built by the Holy Prophet (PBUH) upon his arrival in the outskirts of Madinah, even before Masjid-e-Nabwi."
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "question": "The chief component of first generation computers was:",
+    "option1": "Integrated Circuits",
+    "option2": "Vacuum Tubes and Valves",
+    "option3": "Transistors",
+    "option4": "Microprocessors",
+    "correct": "Vacuum Tubes and Valves",
+    "explanation": "1st generation (1940s–1956, e.g., ENIAC) used vacuum tubes — huge, hot, power-hungry. Transistors = 2nd gen, ICs = 3rd gen, microprocessors = 4th gen."
+  },
+  {
+    "question": "Which technology was used in second generation computers?",
+    "option1": "Integrated Circuits",
+    "option2": "Transistors",
+    "option3": "Vacuum Tubes",
+    "option4": "VLSI",
+    "correct": "Transistors",
+    "explanation": "Transistors (1956–1963) replaced vacuum tubes: smaller, cooler, more reliable. The Manchester Transistor Computer ran in Nov 1953. Sequence: Tubes → Transistors → IC → Microprocessor."
+  },
+  {
+    "question": "Third generation computers were based on:",
+    "option1": "Transistors",
+    "option2": "Integrated Circuits (IC)",
+    "option3": "Vacuum Tubes",
+    "option4": "Microprocessors",
+    "correct": "Integrated Circuits (IC)",
+    "explanation": "ICs (1964–1971) packed many transistors onto one silicon chip, shrinking size and cost. Remember the ladder: Tubes → Transistors → IC → VLSI Microprocessor → AI."
+  },
+  {
+    "question": "Fourth generation computers used which technology?",
+    "option1": "Integrated Circuits",
+    "option2": "Transistors",
+    "option3": "Vacuum Tubes",
+    "option4": "Microprocessor (VLSI)",
+    "correct": "Microprocessor (VLSI)",
+    "explanation": "VLSI (Very Large Scale Integration) put the whole CPU on one chip — the microprocessor (1971 onward). This generation gave us the personal computer."
+  },
+  {
+    "question": "Fifth generation computers are primarily focused on:",
+    "option1": "Magnetic Cores",
+    "option2": "Vacuum Tubes",
+    "option3": "Artificial Intelligence",
+    "option4": "Transistors",
+    "correct": "Artificial Intelligence",
+    "explanation": "5th generation (1980–present) uses ULSI chips and targets AI — speech recognition, machine learning, parallel processing. Hardware-wise it is an extension of the 4th gen."
+  },
+  {
+    "question": "Who is known as the Father of the Computer?",
+    "option1": "Bill Gates",
+    "option2": "Alan Turing",
+    "option3": "John von Neumann",
+    "option4": "Charles Babbage",
+    "correct": "Charles Babbage",
+    "explanation": "Babbage designed the Difference Engine and Analytical Engine (1830s) — the first mechanical general-purpose computer concept. Turing is father of computer SCIENCE; von Neumann gave the stored-program architecture."
+  },
+  {
+    "question": "Who is recognized as the first computer programmer?",
+    "option1": "Charles Babbage",
+    "option2": "Ada Lovelace",
+    "option3": "Alan Turing",
+    "option4": "Grace Hopper",
+    "correct": "Ada Lovelace",
+    "explanation": "Lady Ada Lovelace wrote the first algorithm for Babbage's Analytical Engine in the 1840s. Grace Hopper (a common trap) developed the first compiler and popularized COBOL much later."
+  },
+  {
+    "question": "Who is regarded as the Father of Artificial Intelligence (coined the term 'AI')?",
+    "option1": "Marvin Minsky",
+    "option2": "John McCarthy",
+    "option3": "Charles Babbage",
+    "option4": "Alan Turing",
+    "correct": "John McCarthy",
+    "explanation": "John McCarthy coined 'Artificial Intelligence' in 1955 and organized the 1956 Dartmouth Conference, the birth of AI as a field. Turing is the near-miss trap — he created the Turing Test but did not coin the term."
+  },
+  {
+    "question": "Who is known as the Father of Computer Graphics?",
+    "option1": "Douglas Engelbart",
+    "option2": "Alan Turing",
+    "option3": "Charles Babbage",
+    "option4": "Ivan Sutherland",
+    "correct": "Ivan Sutherland",
+    "explanation": "Ivan Sutherland created Sketchpad (1963), the first interactive computer graphics program — the foundation of CAD and graphical interfaces. Engelbart invented the mouse (different 'father')."
+  },
+  {
+    "question": "Who invented the World Wide Web together with Robert Cailliau?",
+    "option1": "Vint Cerf",
+    "option2": "Tim Berners-Lee",
+    "option3": "Steve Jobs",
+    "option4": "Bill Gates",
+    "correct": "Tim Berners-Lee",
+    "explanation": "Tim Berners-Lee invented the WWW at CERN in 1989 with Robert Cailliau; first public website 1991. Vint Cerf is 'father of the Internet' (TCP/IP) — Internet and WWW are NOT the same thing."
+  },
+  {
+    "question": "The first commercial microprocessor (1971) was:",
+    "option1": "Motorola 6800",
+    "option2": "Intel 8080",
+    "option3": "Intel 4004",
+    "option4": "Intel 8086",
+    "correct": "Intel 4004",
+    "explanation": "Intel 4004 (1971) was the first single-chip 4-bit microprocessor, designed by Faggin, Hoff, and Mazor. The 8080/8086 came later (1974/1978) — classic close distractors."
+  },
+  {
+    "question": "The first general-purpose electronic digital computer was:",
+    "option1": "EDVAC",
+    "option2": "IBM PC",
+    "option3": "ENIAC",
+    "option4": "UNIVAC",
+    "correct": "ENIAC",
+    "explanation": "ENIAC (1946, USA) used ~18,000 vacuum tubes and weighed 30 tons. UNIVAC (1951) was the first COMMERCIAL computer — 'first electronic' vs 'first commercial' is the exam trap."
+  },
+  {
+    "question": "The first commercially produced computer was:",
+    "option1": "Altair 8800",
+    "option2": "UNIVAC",
+    "option3": "ENIAC",
+    "option4": "EDSAC",
+    "correct": "UNIVAC",
+    "explanation": "UNIVAC I (1951) was the first computer mass-produced and sold (famously predicted the 1952 US election). ENIAC was electronic-first but a one-off research machine."
+  },
+  {
+    "question": "Who invented the computer mouse?",
+    "option1": "Alan Kay",
+    "option2": "Douglas Engelbart",
+    "option3": "Ivan Sutherland",
+    "option4": "Steve Wozniak",
+    "correct": "Douglas Engelbart",
+    "explanation": "Douglas Engelbart built the first wooden mouse in 1964 (patented 1970) at Stanford. Xerox PARC and Apple later commercialized it — invention vs popularization is the trap."
+  },
+  {
+    "question": "Who developed the C programming language?",
+    "option1": "Bjarne Stroustrup",
+    "option2": "James Gosling",
+    "option3": "Dennis Ritchie",
+    "option4": "Ken Thompson",
+    "correct": "Dennis Ritchie",
+    "explanation": "Dennis Ritchie created C at Bell Labs (1972). Ken Thompson (his partner) created Unix; Stroustrup made C++; Gosling made Java — the standard four-name confusion set."
+  },
+  {
+    "question": "Who created the Linux kernel?",
+    "option1": "Richard Stallman",
+    "option2": "Bill Gates",
+    "option3": "Linus Torvalds",
+    "option4": "Dennis Ritchie",
+    "correct": "Linus Torvalds",
+    "explanation": "Linus Torvalds released the Linux kernel in 1991 as free, open-source software. Richard Stallman founded the GNU project (a close trap); Gates founded Microsoft — the opposite philosophy."
+  },
+  {
+    "question": "The first computer virus for the IBM PC (1986), famously created in Pakistan, was named:",
+    "option1": "Melissa",
+    "option2": "ILOVEYOU",
+    "option3": "Brain",
+    "option4": "Creeper",
+    "correct": "Brain",
+    "explanation": "Brain (1986) was written by two Pakistani brothers (Basit & Amjad Farooq Alvi, Lahore) — the first IBM PC virus. Creeper (1971) was an earlier experimental program on mainframes, not a PC virus."
+  },
+  {
+    "question": "Which country developed the supercomputer named 'Simorgh'?",
+    "option1": "Japan",
+    "option2": "China",
+    "option3": "Iran",
+    "option4": "Turkey",
+    "correct": "Iran",
+    "explanation": "Simorgh was built by Amirkabir University of Technology, Tehran (Iran), with ~1 petaflop performance, named after the mythical Persian bird. China's famous line is Sunway/Tianhe — the trap."
+  },
+  {
+    "question": "Which type of terminal has its own processor and can process data independently?",
+    "option1": "Remote Terminal",
+    "option2": "Intelligent Terminal",
+    "option3": "Passive Terminal",
+    "option4": "Dumb Terminal",
+    "correct": "Intelligent Terminal",
+    "explanation": "Intelligent terminals have their own CPU and memory for local processing. Dumb terminals only input/display and depend entirely on the host computer."
+  },
+  {
+    "question": "The main circuit board connecting all components of a computer is called:",
+    "option1": "Motherboard",
+    "option2": "Daughterboard",
+    "option3": "Switchboard",
+    "option4": "Breadboard",
+    "correct": "Motherboard",
+    "explanation": "The motherboard holds the CPU socket, RAM slots, chipset, and buses, linking every component. A daughterboard is an add-on card that plugs INTO the motherboard."
+  },
+  {
+    "question": "Which component of the CPU performs arithmetic and logical operations?",
+    "option1": "Register",
+    "option2": "Control Unit",
+    "option3": "Cache Memory",
+    "option4": "ALU",
+    "correct": "ALU",
+    "explanation": "The ALU does calculations (+, −) and comparisons (>, =, AND/OR). The Control Unit directs instruction flow but does not compute — CU vs ALU is the most-tested CPU pair."
+  },
+  {
+    "question": "ALU stands for:",
+    "option1": "Applied Logic Utility",
+    "option2": "Advanced Logic Unit",
+    "option3": "Arithmetic Local Unit",
+    "option4": "Arithmetic Logic Unit",
+    "correct": "Arithmetic Logic Unit",
+    "explanation": "ALU = Arithmetic Logic Unit: 'Arithmetic' for math operations, 'Logic' for comparisons/boolean operations. It works alongside the Control Unit inside the CPU."
+  },
+  {
+    "question": "Which type of memory is built directly into the CPU?",
+    "option1": "ROM",
+    "option2": "Register",
+    "option3": "Cache",
+    "option4": "RAM",
+    "correct": "Register",
+    "explanation": "Registers are tiny, fastest storage locations INSIDE the CPU holding data/instructions during execution. Speed order: Register > Cache > RAM > Hard Disk. Cache sits between CPU and RAM, not inside the core."
+  },
+  {
+    "question": "Which high-speed memory sits between the CPU and main memory (RAM)?",
+    "option1": "Cache Memory",
+    "option2": "Virtual Memory",
+    "option3": "ROM",
+    "option4": "Register",
+    "correct": "Cache Memory",
+    "explanation": "Cache stores frequently used data so the CPU avoids slow RAM trips. L1/L2/L3 levels. Virtual memory is a hard-disk trick, registers are inside the CPU itself."
+  },
+  {
+    "question": "ROM stands for:",
+    "option1": "Read Only Memory",
+    "option2": "Read Open Memory",
+    "option3": "Random Only Memory",
+    "option4": "Run On Memory",
+    "correct": "Read Only Memory",
+    "explanation": "ROM is non-volatile memory whose contents are (normally) only read, not written — it stores firmware like the BIOS. RAM is the read-WRITE volatile counterpart."
+  },
+  {
+    "question": "BIOS stands for:",
+    "option1": "Binary Input Output System",
+    "option2": "Basic Internal Operating System",
+    "option3": "Basic Input Output System",
+    "option4": "Basic Internet Operating System",
+    "correct": "Basic Input Output System",
+    "explanation": "BIOS is firmware stored in ROM that runs POST and boots the OS. It initializes hardware before Windows/Linux takes over — the first software to run at power-on."
+  },
+  {
+    "question": "The process of putting data into a storage location is called:",
+    "option1": "Controlling",
+    "option2": "Retrieving",
+    "option3": "Reading",
+    "option4": "Writing",
+    "correct": "Writing",
+    "explanation": "Writing = storing data INTO memory; Reading = retrieving data FROM memory (without erasing it). The read/write pair is fundamental to how all memory works."
+  },
+  {
+    "question": "One Nibble equals:",
+    "option1": "16 bits",
+    "option2": "8 bits",
+    "option3": "2 bits",
+    "option4": "4 bits",
+    "correct": "4 bits",
+    "explanation": "Nibble = 4 bits (half a byte). Byte = 8 bits. A single hexadecimal digit represents exactly one nibble — which is why hex is used in computing."
+  },
+  {
+    "question": "One Byte consists of:",
+    "option1": "1024 bits",
+    "option2": "8 bits",
+    "option3": "16 bits",
+    "option4": "4 bits",
+    "correct": "8 bits",
+    "explanation": "1 Byte = 8 bits; a byte stores one character (e.g., 'A'). 4 bits = nibble, 16 bits = word (in classic terminology). 1024 bytes = 1 KB."
+  },
+  {
+    "question": "One Kilobyte (KB) equals:",
+    "option1": "1000 Bytes",
+    "option2": "1024 Bytes",
+    "option3": "1024 Bits",
+    "option4": "512 Bytes",
+    "correct": "1024 Bytes",
+    "explanation": "Computers use binary, so 1 KB = 2^10 = 1024 bytes (not 1000). Chain: 1024 B = 1 KB, 1024 KB = 1 MB, 1024 MB = 1 GB, 1024 GB = 1 TB."
+  },
+  {
+    "question": "One Terabyte (TB) equals:",
+    "option1": "1024 Gigabytes",
+    "option2": "1000 Gigabytes",
+    "option3": "1024 Petabytes",
+    "option4": "1024 Megabytes",
+    "correct": "1024 Gigabytes",
+    "explanation": "1 TB = 1024 GB. The next unit UP is Petabyte (1 PB = 1024 TB) — putting PB in place of GB is the standard direction-reversal trap."
+  },
+  {
+    "question": "The binary number system has a base of:",
+    "option1": "8",
+    "option2": "16",
+    "option3": "2",
+    "option4": "10",
+    "correct": "2",
+    "explanation": "Binary uses only 0 and 1 (base 2) — the on/off states of transistors. Octal = base 8, Decimal = base 10, Hexadecimal = base 16."
+  },
+  {
+    "question": "The hexadecimal number system has a base of:",
+    "option1": "8",
+    "option2": "10",
+    "option3": "2",
+    "option4": "16",
+    "correct": "16",
+    "explanation": "Hexadecimal uses 16 symbols: 0–9 and A–F (A=10 … F=15). One hex digit = 4 bits (a nibble), making it a compact way to write binary."
+  },
+  {
+    "question": "ASCII stands for:",
+    "option1": "American Standard Computer Information Interface",
+    "option2": "American Standard Code for Information Interchange",
+    "option3": "Advanced Standard Code for Internet Information",
+    "option4": "American Scientific Code for Information Interchange",
+    "correct": "American Standard Code for Information Interchange",
+    "explanation": "ASCII assigns numbers to characters (e.g., A=65, a=97). Standard ASCII is 7-bit (128 characters); extended ASCII is 8-bit (256). It lets computers exchange text uniformly."
+  },
+  {
+    "question": "The smallest unit of data in a computer is:",
+    "option1": "Word",
+    "option2": "Byte",
+    "option3": "Bit",
+    "option4": "Nibble",
+    "correct": "Bit",
+    "explanation": "A bit is a single binary digit (0 or 1). Order: Bit < Nibble (4 bits) < Byte (8 bits) < Word. Everything — text, images, video — is ultimately bits."
+  },
+  {
+    "question": "Which device is used to check/grade MCQ answer sheets?",
+    "option1": "Barcode Reader",
+    "option2": "MICR",
+    "option3": "OCR",
+    "option4": "OMR",
+    "correct": "OMR",
+    "explanation": "OMR (Optical Mark Recognition) detects pencil-marked bubbles on answer sheets. OCR reads printed TEXT; MICR reads magnetic ink on bank cheques — the three 'optical/magnetic readers' are always tested together."
+  },
+  {
+    "question": "Which technology do banks use to process cheques?",
+    "option1": "OMR",
+    "option2": "QR Code",
+    "option3": "MICR",
+    "option4": "OCR",
+    "correct": "MICR",
+    "explanation": "MICR (Magnetic Character Recognition) reads the special magnetic-ink characters at the bottom of cheques — fast and forgery-resistant. OMR grades sheets; OCR digitizes printed text."
+  },
+  {
+    "question": "OCR stands for:",
+    "option1": "Optical Code Reader",
+    "option2": "Optical Card Reader",
+    "option3": "Optical Character Recognition",
+    "option4": "Online Character Recognition",
+    "correct": "Optical Character Recognition",
+    "explanation": "OCR converts scanned images of printed/typed text into editable digital text. It is how scanned documents become searchable — different from OMR (marks) and MICR (magnetic ink)."
+  },
+  {
+    "question": "Which of the following is an INPUT device?",
+    "option1": "Plotter",
+    "option2": "Monitor",
+    "option3": "Light Pen",
+    "option4": "Printer",
+    "correct": "Light Pen",
+    "explanation": "A light pen selects/draws directly on the screen, sending input to the computer. Monitor, printer, and plotter are all OUTPUT devices — one odd-one-out question format."
+  },
+  {
+    "question": "Which device works as BOTH input and output?",
+    "option1": "Monitor",
+    "option2": "Printer",
+    "option3": "Touchscreen",
+    "option4": "Keyboard",
+    "correct": "Touchscreen",
+    "explanation": "A touchscreen displays output AND accepts touch input. A plain monitor only outputs; a keyboard only inputs. Modems and headsets-with-mic are other both-way examples."
+  },
+  {
+    "question": "Which type of printer uses an ink ribbon?",
+    "option1": "Thermal Printer",
+    "option2": "Laser Printer",
+    "option3": "Dot Matrix Printer",
+    "option4": "Inkjet Printer",
+    "correct": "Dot Matrix Printer",
+    "explanation": "Dot matrix is an IMPACT printer: pins strike an ink ribbon against paper (like a typewriter). Laser uses toner powder + drum; inkjet sprays liquid ink; thermal uses heat-sensitive paper."
+  },
+  {
+    "question": "A laser printer belongs to which printer category?",
+    "option1": "Daisy wheel printer",
+    "option2": "Impact printer",
+    "option3": "Line printer",
+    "option4": "Non-impact printer",
+    "correct": "Non-impact printer",
+    "explanation": "Laser printers form images electrostatically with toner — nothing strikes the paper, so they are non-impact (quiet, fast). Dot matrix and daisy wheel physically strike, making them impact printers."
+  },
+  {
+    "question": "The speed of a dot matrix printer is measured in:",
+    "option1": "DPI (Dots Per Inch)",
+    "option2": "LPM (Lines Per Minute)",
+    "option3": "PPM (Pages Per Minute)",
+    "option4": "CPS (Characters Per Second)",
+    "correct": "CPS (Characters Per Second)",
+    "explanation": "Character printers (dot matrix) are rated in CPS. Laser/inkjet page printers use PPM. DPI measures print RESOLUTION (quality), not speed — the classic speed-vs-quality trap."
+  },
+  {
+    "question": "The monitor screen is made up of tiny dots called:",
+    "option1": "Dots",
+    "option2": "Cells",
+    "option3": "Grains",
+    "option4": "Pixels",
+    "correct": "Pixels",
+    "explanation": "Pixel = picture element, the smallest addressable point on a screen. Resolution (e.g., 1920×1080) counts pixels horizontally × vertically. More pixels = sharper image."
+  },
+  {
+    "question": "VDU stands for:",
+    "option1": "Virtual Display Unit",
+    "option2": "Visual Data Unit",
+    "option3": "Video Display Utility",
+    "option4": "Visual Display Unit",
+    "correct": "Visual Display Unit",
+    "explanation": "VDU (Visual Display Unit) is the classic term for the monitor. 'Virtual' instead of 'Visual' is the standard near-miss distractor in abbreviation questions."
+  },
+  {
+    "question": "Which of the following is NOT an operating system?",
+    "option1": "Linux",
+    "option2": "Oracle",
+    "option3": "Windows",
+    "option4": "DOS",
+    "correct": "Oracle",
+    "explanation": "Oracle is a DATABASE management system, not an OS. Windows, Linux, and DOS all manage hardware and run programs. Similar traps: MS Office, Photoshop, Chrome — applications, not OSes."
+  },
+  {
+    "question": "Linux is best described as:",
+    "option1": "A word processor",
+    "option2": "A database system",
+    "option3": "A proprietary operating system",
+    "option4": "An open-source operating system",
+    "correct": "An open-source operating system",
+    "explanation": "Linux's source code is free to view, modify, and distribute (open source, kernel by Torvalds 1991). Windows/macOS are proprietary — the closed opposite."
+  },
+  {
+    "question": "GUI stands for:",
+    "option1": "Guided User Interaction",
+    "option2": "Graphical User Interface",
+    "option3": "Graphical Universal Input",
+    "option4": "General User Interface",
+    "correct": "Graphical User Interface",
+    "explanation": "GUI lets users interact via windows, icons, and pointers (Windows, macOS). The older CUI/CLI (like DOS) required typing text commands — GUI vs CUI is a repeated pairing."
+  },
+  {
+    "question": "The standard storage capacity of a CD-ROM is:",
+    "option1": "700 MB",
+    "option2": "1.44 MB",
+    "option3": "4.7 GB",
+    "option4": "25 GB",
+    "correct": "700 MB",
+    "explanation": "CD = 700 MB (~80 min audio). The distractors are the capacities of other media: DVD = 4.7 GB, floppy = 1.44 MB, Blu-ray = 25 GB. Learn the four together."
+  },
+  {
+    "question": "The standard storage capacity of a single-layer DVD is:",
+    "option1": "4.7 GB",
+    "option2": "50 GB",
+    "option3": "700 MB",
+    "option4": "1.44 MB",
+    "correct": "4.7 GB",
+    "explanation": "DVD = 4.7 GB (single layer), about 6.7× a CD. Dual-layer DVD = 8.5 GB; Blu-ray = 25 GB single layer. DVD formats: ROM (read-only), R (write once), RW (rewritable)."
+  }
+]

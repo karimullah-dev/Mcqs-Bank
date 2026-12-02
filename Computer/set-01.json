@@ -1,0 +1,452 @@
+[
+  {
+    "question": "The speed of a processor (microprocessor) is measured in:",
+    "option1": "Pixels",
+    "option2": "Megabytes",
+    "option3": "Gigabytes",
+    "option4": "Hertz (Hz)",
+    "correct": "Hertz (Hz)",
+    "explanation": "Hertz measures clock cycles per second. Modern CPUs run in Gigahertz (GHz), where 1 GHz = 1 billion cycles per second. Megabytes/Gigabytes measure storage, not speed."
+  },
+  {
+    "question": "Which shortcut key is used to insert a hyperlink in a document?",
+    "option1": "Ctrl + K",
+    "option2": "Ctrl + L",
+    "option3": "Ctrl + H",
+    "option4": "Alt + K",
+    "correct": "Ctrl + K",
+    "explanation": "Ctrl + K opens the Insert Hyperlink dialog in MS Word/Excel/PowerPoint. Ctrl + H opens Find & Replace, and Ctrl + L aligns text left — close but different functions."
+  },
+  {
+    "question": "What is the full form of POST in computer booting?",
+    "option1": "Power-On Self-Test",
+    "option2": "Power Operating System Tool",
+    "option3": "Primary Output System Test",
+    "option4": "Program Operating System Test",
+    "correct": "Power-On Self-Test",
+    "explanation": "POST is a diagnostic run by the BIOS immediately after power-on. It verifies RAM, keyboard, and drives before the operating system is allowed to load."
+  },
+  {
+    "question": "Which key is used to refresh a web page?",
+    "option1": "F8",
+    "option2": "F7",
+    "option3": "F5",
+    "option4": "F6",
+    "correct": "F5",
+    "explanation": "F5 (or Ctrl + R) reloads the page from the server. Ctrl + Shift + R performs a hard refresh ignoring the cache. F7 is spell-check/caret browsing, F6 jumps to the address bar."
+  },
+  {
+    "question": "Which is called the physical part of a computer?",
+    "option1": "Firmware",
+    "option2": "Software",
+    "option3": "Malware",
+    "option4": "Hardware",
+    "correct": "Hardware",
+    "explanation": "Hardware is the tangible components (CPU, RAM, monitor, keyboard). Software is intangible code; firmware is software stored in hardware chips — a common trap option."
+  },
+  {
+    "question": "In 2G, 3G, 4G, and 5G, what does 'G' stand for?",
+    "option1": "Graphics",
+    "option2": "Generation",
+    "option3": "General",
+    "option4": "Gigabyte",
+    "correct": "Generation",
+    "explanation": "G = Generation of mobile network technology. Each generation introduced a major upgrade: 2G digital voice, 3G mobile data, 4G LTE broadband, 5G ultra-low latency."
+  },
+  {
+    "question": "Which PowerPoint command changes the color of different objects without changing content?",
+    "option1": "Font Color",
+    "option2": "Design Template",
+    "option3": "Object Color",
+    "option4": "Color Scheme",
+    "correct": "Color Scheme",
+    "explanation": "Color Scheme applies a coordinated palette across all slide objects at once. Design Template changes the whole layout; Font Color only affects text; Object Color affects one selected object."
+  },
+  {
+    "question": "What PowerPoint feature applies motion effects to different objects of a slide?",
+    "option1": "Animation Scheme",
+    "option2": "Custom Show",
+    "option3": "Slide Design",
+    "option4": "Slide Transition",
+    "correct": "Animation Scheme",
+    "explanation": "Animations control motion of individual objects (text, images) via Entrance/Emphasis/Exit effects. Slide Transition is the trap: it animates the change BETWEEN slides, not objects within a slide."
+  },
+  {
+    "question": "Which Excel function inserts the current system date?",
+    "option1": "DATE()",
+    "option2": "NOW()",
+    "option3": "TODAY()",
+    "option4": "CURRENT_DATE()",
+    "correct": "TODAY()",
+    "explanation": "=TODAY() returns only the current date and updates automatically. NOW() returns date AND time; DATE() builds a date from given year/month/day arguments; CURRENT_DATE() is SQL, not Excel."
+  },
+  {
+    "question": "WWW stands for:",
+    "option1": "Wide World Web",
+    "option2": "Web World Wild",
+    "option3": "World Wide Web",
+    "option4": "World Whole Web",
+    "correct": "World Wide Web",
+    "explanation": "World Wide Web is the system of interlinked hypertext pages accessed via the Internet, invented by Tim Berners-Lee at CERN in 1989. The word order in distractors is deliberately scrambled."
+  },
+  {
+    "question": "An error in software or hardware is called a bug. What is the alternative computer jargon for it?",
+    "option1": "Crash",
+    "option2": "Squid",
+    "option3": "Slug",
+    "option4": "Glitch",
+    "correct": "Glitch",
+    "explanation": "A glitch is a short-lived, transient fault in a system. A crash means total failure (not a synonym for a minor bug), while squid/slug are nonsense look-alike words."
+  },
+  {
+    "question": "Which best defines a hotkey in office automation?",
+    "option1": "Software that manages hardware resources",
+    "option2": "A key that heats up the CPU",
+    "option3": "A programming language for desktop apps",
+    "option4": "A combination of keys pressed to perform a specific function quickly",
+    "correct": "A combination of keys pressed to perform a specific function quickly",
+    "explanation": "A hotkey (shortcut) like Ctrl+C or Ctrl+V executes a command instantly, bypassing menus. It is an input technique — not a language or system software."
+  },
+  {
+    "question": "What does CPU stand for?",
+    "option1": "Central Processing Unit",
+    "option2": "Computer Personal Unit",
+    "option3": "Central Process Utility",
+    "option4": "Central Program Utility",
+    "correct": "Central Processing Unit",
+    "explanation": "The CPU is the 'brain' of the computer, containing the ALU (arithmetic/logic) and Control Unit. It fetches, decodes, and executes every instruction."
+  },
+  {
+    "question": "Which Microsoft Office application is primarily used for spreadsheets?",
+    "option1": "Microsoft Excel",
+    "option2": "Microsoft Word",
+    "option3": "Microsoft PowerPoint",
+    "option4": "Microsoft Access",
+    "correct": "Microsoft Excel",
+    "explanation": "Excel organizes data in rows/columns with formulas and charts. Access is a database (a common confusion), Word is for documents, PowerPoint for presentations."
+  },
+  {
+    "question": "What is the primary purpose of Disk Cleanup in Windows?",
+    "option1": "Create folders",
+    "option2": "Install drivers",
+    "option3": "Increase RAM",
+    "option4": "Remove unnecessary files",
+    "correct": "Remove unnecessary files",
+    "explanation": "Disk Cleanup frees disk space by deleting temporary files, cache, and recycle bin contents. It cannot add RAM (physical hardware) or install drivers."
+  },
+  {
+    "question": "Which command is used to test network connectivity?",
+    "option1": "rename",
+    "option2": "ping",
+    "option3": "copy",
+    "option4": "dir",
+    "correct": "ping",
+    "explanation": "Ping sends ICMP echo packets to a host and measures reply time, verifying the connection works. Copy/dir/rename are file-management commands, not network tools."
+  },
+  {
+    "question": "What is the main purpose of File Explorer in Windows?",
+    "option1": "Browse websites",
+    "option2": "Edit videos",
+    "option3": "Install hardware",
+    "option4": "Manage files and folders",
+    "correct": "Manage files and folders",
+    "explanation": "File Explorer (Windows + E) lets you navigate, copy, move, rename, and delete files/folders. Browsing websites is the job of a browser, not File Explorer."
+  },
+  {
+    "question": "Which function key opens Help in most Windows applications?",
+    "option1": "F3",
+    "option2": "F1",
+    "option3": "F11",
+    "option4": "F7",
+    "correct": "F1",
+    "explanation": "F1 is the universal Help key across Windows and MS Office. F3 opens Search, F7 runs spell-check in Office, F11 toggles full-screen in browsers."
+  },
+  {
+    "question": "Which command copies files in Windows Command Prompt?",
+    "option1": "move",
+    "option2": "del",
+    "option3": "copy",
+    "option4": "rename",
+    "correct": "copy",
+    "explanation": "'copy' duplicates a file to another location leaving the original intact. 'move' transfers (removes original), 'del' deletes, 'rename' only changes the name."
+  },
+  {
+    "question": "What is the primary purpose of Task Manager?",
+    "option1": "Browse websites",
+    "option2": "Edit images",
+    "option3": "Create documents",
+    "option4": "Monitor running applications and processes",
+    "correct": "Monitor running applications and processes",
+    "explanation": "Task Manager shows active apps, background processes, and CPU/RAM usage, and can end unresponsive tasks. Opened via Ctrl+Shift+Esc or Ctrl+Alt+Del."
+  },
+  {
+    "question": "Which key opens the Start Menu in Windows?",
+    "option1": "Shift Key",
+    "option2": "Tab Key",
+    "option3": "Ctrl Key",
+    "option4": "Windows Key",
+    "correct": "Windows Key",
+    "explanation": "The Windows logo key toggles the Start Menu. Ctrl+Esc also opens it (legacy shortcut). Tab cycles focus; Shift/Ctrl are modifier keys with no standalone menu action."
+  },
+  {
+    "question": "Which Windows feature allows users to restore deleted files?",
+    "option1": "Paint",
+    "option2": "Notepad",
+    "option3": "Task Manager",
+    "option4": "Recycle Bin",
+    "correct": "Recycle Bin",
+    "explanation": "Files deleted from the hard drive go to the Recycle Bin first and can be restored. Note: Shift+Delete bypasses the Recycle Bin and deletes permanently."
+  },
+  {
+    "question": "Which command displays the IP address of a Windows computer?",
+    "option1": "ipconfig",
+    "option2": "copy",
+    "option3": "format",
+    "option4": "ping",
+    "correct": "ipconfig",
+    "explanation": "ipconfig shows IP address, subnet mask, and default gateway. 'ipconfig /all' shows full details including MAC address. Ping tests connectivity but doesn't display your own configuration."
+  },
+  {
+    "question": "What is the purpose of a screensaver?",
+    "option1": "Delete files",
+    "option2": "Increase RAM",
+    "option3": "Install software",
+    "option4": "Display graphics during inactivity",
+    "correct": "Display graphics during inactivity",
+    "explanation": "Screensavers activate after a set idle time. Originally they prevented phosphor burn-in on CRT monitors; today they are decorative/security (lock on resume)."
+  },
+  {
+    "question": "Which Windows utility manages system configuration and startup programs?",
+    "option1": "Paint",
+    "option2": "Calculator",
+    "option3": "Notepad",
+    "option4": "MSConfig",
+    "correct": "MSConfig",
+    "explanation": "MSConfig (System Configuration) controls boot options, startup items, and services — used for troubleshooting slow boots. The other options are basic accessories."
+  },
+  {
+    "question": "What is the purpose of disk defragmentation?",
+    "option1": "Remove viruses",
+    "option2": "Delete files",
+    "option3": "Improve HDD performance",
+    "option4": "Increase RAM",
+    "correct": "Improve HDD performance",
+    "explanation": "Defrag reorganizes scattered file fragments into contiguous blocks so the HDD read-head moves less, speeding access. Note: SSDs should NOT be defragmented — they have no moving parts."
+  },
+  {
+    "question": "Which function key is used to rename a file in Windows?",
+    "option1": "F2",
+    "option2": "F3",
+    "option3": "F6",
+    "option4": "F9",
+    "correct": "F2",
+    "explanation": "Select a file and press F2 to edit its name instantly. F3 opens search, F6 cycles panes, F9 refreshes fields in Word — all plausible but incorrect."
+  },
+  {
+    "question": "Which Run command opens Task Manager directly?",
+    "option1": "taskmgr",
+    "option2": "msconfig",
+    "option3": "calc",
+    "option4": "cmd",
+    "correct": "taskmgr",
+    "explanation": "Typing 'taskmgr' in Win+R launches Task Manager. 'cmd' opens Command Prompt, 'calc' opens Calculator, 'msconfig' opens System Configuration."
+  },
+  {
+    "question": "What is the primary purpose of antivirus software?",
+    "option1": "Detect and remove malware",
+    "option2": "Increase storage capacity",
+    "option3": "Manage databases",
+    "option4": "Create documents",
+    "correct": "Detect and remove malware",
+    "explanation": "Antivirus scans for, quarantines, and removes malicious software (viruses, worms, trojans) using signature databases and heuristic behavior analysis."
+  },
+  {
+    "question": "Which file extension is associated with plain text files?",
+    "option1": ".txt",
+    "option2": ".mp3",
+    "option3": ".pptx",
+    "option4": ".jpg",
+    "correct": ".txt",
+    "explanation": ".txt stores unformatted plain text (Notepad default). .jpg is an image, .pptx a PowerPoint file, .mp3 an audio format."
+  },
+  {
+    "question": "Which Windows utility checks drives for file system errors?",
+    "option1": "Calculator",
+    "option2": "CHKDSK (Check Disk)",
+    "option3": "Paint",
+    "option4": "WordPad",
+    "correct": "CHKDSK (Check Disk)",
+    "explanation": "CHKDSK scans the disk for logical/physical errors and bad sectors; 'chkdsk /f' fixes errors and '/r' recovers readable data from bad sectors."
+  },
+  {
+    "question": "What does Ctrl + Shift + Esc do in Windows?",
+    "option1": "Opens File Explorer",
+    "option2": "Restarts the system",
+    "option3": "Locks the computer",
+    "option4": "Opens Task Manager directly",
+    "correct": "Opens Task Manager directly",
+    "explanation": "Ctrl+Shift+Esc opens Task Manager in one step. Ctrl+Alt+Del opens a security screen first; Win+L locks; Win+E opens File Explorer — commonly confused shortcuts."
+  },
+  {
+    "question": "Which file extension is associated with compressed folders?",
+    "option1": ".exe",
+    "option2": ".bat",
+    "option3": ".zip",
+    "option4": ".dll",
+    "correct": ".zip",
+    "explanation": ".zip archives compress multiple files into one smaller file. .exe is an executable program, .bat a batch script, .dll a shared library — none are archives."
+  },
+  {
+    "question": "Which Windows shortcut immediately locks the computer?",
+    "option1": "Windows + E",
+    "option2": "Windows + D",
+    "option3": "Windows + L",
+    "option4": "Windows + R",
+    "correct": "Windows + L",
+    "explanation": "Win+L locks the session (L = Lock). Win+R opens Run, Win+D shows Desktop, Win+E opens Explorer — memorize by the letter meaning."
+  },
+  {
+    "question": "Which data storage unit is smaller than a Kilobyte?",
+    "option1": "Terabyte",
+    "option2": "Megabyte",
+    "option3": "Byte",
+    "option4": "Gigabyte",
+    "correct": "Byte",
+    "explanation": "Hierarchy: Bit < Byte < KB < MB < GB < TB. 1 Byte = 8 bits; 1 KB = 1024 Bytes. GB, TB, MB are all LARGER than KB."
+  },
+  {
+    "question": "Which key combination closes the active window in Windows?",
+    "option1": "Ctrl + F4",
+    "option2": "Shift + F4",
+    "option3": "Tab + F4",
+    "option4": "Alt + F4",
+    "correct": "Alt + F4",
+    "explanation": "Alt+F4 closes the entire active application/window. Ctrl+F4 only closes the current document/tab INSIDE an application — a classic close-distractor pair."
+  },
+  {
+    "question": "Which device makes a digital copy of a physical photograph?",
+    "option1": "Printer",
+    "option2": "Speaker",
+    "option3": "Plotter",
+    "option4": "Scanner",
+    "correct": "Scanner",
+    "explanation": "A scanner is an INPUT device converting physical documents/images into digital files. A printer does the reverse (digital → physical output); a plotter prints large vector drawings."
+  },
+  {
+    "question": "What is the primary function of a modem?",
+    "option1": "Print documents",
+    "option2": "Play audio",
+    "option3": "Store files",
+    "option4": "Connect a computer to the Internet",
+    "correct": "Connect a computer to the Internet",
+    "explanation": "MODEM = MOdulator-DEModulator. It converts digital computer signals to analog for transmission over phone/cable lines and back, enabling ISP connectivity."
+  },
+  {
+    "question": "Which extension is used for modern PowerPoint presentations?",
+    "option1": ".xlsx",
+    "option2": ".docx",
+    "option3": ".pptx",
+    "option4": ".html",
+    "correct": ".pptx",
+    "explanation": ".pptx is the PowerPoint format (2007+). .xlsx = Excel, .docx = Word, .html = web page. The 'x' suffix denotes the newer XML-based Office formats."
+  },
+  {
+    "question": "What is the main function of the taskbar in Windows?",
+    "option1": "Print reports",
+    "option2": "Store files",
+    "option3": "Scan documents",
+    "option4": "Manage and switch between open applications",
+    "correct": "Manage and switch between open applications",
+    "explanation": "The taskbar displays buttons for running programs, allowing quick switching, plus the Start button, search, and system tray (clock/background apps)."
+  },
+  {
+    "question": "Which key cancels an operation or closes a dialog box?",
+    "option1": "Esc",
+    "option2": "Shift",
+    "option3": "Tab",
+    "option4": "Caps Lock",
+    "correct": "Esc",
+    "explanation": "Esc (Escape) aborts the current action, closes menus/dialogs, and exits full-screen modes. Tab moves focus between fields; Shift/Caps Lock modify typing."
+  },
+  {
+    "question": "Which key combination cuts selected text or files?",
+    "option1": "Ctrl + C",
+    "option2": "Ctrl + Z",
+    "option3": "Ctrl + X",
+    "option4": "Ctrl + V",
+    "correct": "Ctrl + X",
+    "explanation": "Ctrl+X removes the selection and places it on the clipboard (move). Ctrl+C copies (original stays), Ctrl+V pastes, Ctrl+Z undoes."
+  },
+  {
+    "question": "Which storage unit is larger than a Megabyte (MB)?",
+    "option1": "Byte",
+    "option2": "Kilobyte",
+    "option3": "Gigabyte",
+    "option4": "Bit",
+    "correct": "Gigabyte",
+    "explanation": "1 GB = 1024 MB. Byte, Kilobyte, and Bit are all smaller units. Order: Bit → Byte → KB → MB → GB → TB → PB."
+  },
+  {
+    "question": "Which type of software is used to browse websites?",
+    "option1": "Antivirus",
+    "option2": "Compiler",
+    "option3": "Spreadsheet",
+    "option4": "Browser",
+    "correct": "Browser",
+    "explanation": "A browser (Chrome, Firefox, Edge) renders HTML/web content. A compiler translates source code to machine code; antivirus protects; spreadsheets calculate."
+  },
+  {
+    "question": "What does SSD stand for?",
+    "option1": "Solid Storage Data",
+    "option2": "Secure Storage Disk",
+    "option3": "Solid State Drive",
+    "option4": "System Storage Device",
+    "correct": "Solid State Drive",
+    "explanation": "SSD = Solid State Drive: flash-memory storage with no moving parts, making it faster, quieter, and more shock-resistant than a mechanical HDD."
+  },
+  {
+    "question": "Which storage retains data permanently even when power is off?",
+    "option1": "RAM",
+    "option2": "Register",
+    "option3": "Hard Disk",
+    "option4": "Cache",
+    "correct": "Hard Disk",
+    "explanation": "Hard disks are non-volatile secondary storage. Cache, RAM, and CPU registers are all volatile — they lose contents the moment power is cut."
+  },
+  {
+    "question": "MS Word is primarily classified as a:",
+    "option1": "Word processing program",
+    "option2": "Database program",
+    "option3": "Web browser",
+    "option4": "Spreadsheet program",
+    "correct": "Word processing program",
+    "explanation": "Word processors create, edit, format, and print text documents. Databases (Access) store structured records; spreadsheets (Excel) compute numbers."
+  },
+  {
+    "question": "Which component performs arithmetic and logical calculations?",
+    "option1": "Mouse",
+    "option2": "Monitor",
+    "option3": "CPU",
+    "option4": "Keyboard",
+    "correct": "CPU",
+    "explanation": "The ALU (Arithmetic Logic Unit) inside the CPU performs all calculations and comparisons. Mouse/keyboard are input devices; the monitor is output only."
+  },
+  {
+    "question": "Which memory is volatile and loses data when power is off?",
+    "option1": "RAM",
+    "option2": "Hard Disk",
+    "option3": "DVD",
+    "option4": "ROM",
+    "correct": "RAM",
+    "explanation": "RAM (Random Access Memory) is temporary working memory — everything in it vanishes at shutdown, which is why unsaved work is lost. ROM, HDD, and DVD are non-volatile."
+  },
+  {
+    "question": "What is the default file extension for modern Excel workbooks?",
+    "option1": ".txt",
+    "option2": ".pptx",
+    "option3": ".docx",
+    "option4": ".xlsx",
+    "correct": ".xlsx",
+    "explanation": "Excel 2007 and later save as .xlsx (XML-based). The older format was .xls. .docx belongs to Word and .pptx to PowerPoint."
+  }
+]

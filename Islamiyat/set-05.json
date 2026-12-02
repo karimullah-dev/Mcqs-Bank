@@ -1,0 +1,452 @@
+[
+  {
+    "question": "The first Islamic summit conference was held in:",
+    "option1": "Rabat, Morocco (1969)",
+    "option2": "Istanbul",
+    "option3": "Makkah",
+    "option4": "Lahore",
+    "correct": "Rabat, Morocco (1969)",
+    "explanation": "The first ever Islamic Summit Conference was held in Rabat, Morocco, in September 1969, leading to the formation of the Organisation of Islamic Cooperation (OIC)."
+  },
+  {
+    "question": "Which companion was given the title 'Ghassil-ul-Malaika' (The one washed by Angels)?",
+    "option1": "Hazrat Hamza (RA)",
+    "option2": "Hazrat Abdullah bin Jahsh (RA)",
+    "option3": "Hazrat Hanzala (RA)",
+    "option4": "Hazrat Mus'ab bin Umair (RA)",
+    "correct": "Hazrat Hanzala (RA)",
+    "explanation": "Hazrat Hanzala (RA) was martyred in the Battle of Uhud in a state of Janabah (requiring Ghusl). The Prophet (PBUH) informed the Sahaba that Angels were washing him."
+  },
+  {
+    "question": "The Battle of 'Zat-us-Salasil' took place during the caliphate of:",
+    "option1": "Hazrat Ali (RA)",
+    "option2": "Hazrat Umar (RA)",
+    "option3": "Hazrat Abu Bakr (RA)",
+    "option4": "Hazrat Usman (RA)",
+    "correct": "Hazrat Abu Bakr (RA)",
+    "explanation": "This battle occurred during the Ridda Wars under Hazrat Abu Bakr (RA), where Khalid bin Waleed (RA) defeated the rebellious tribes."
+  },
+  {
+    "question": "Who was the foster brother of the Holy Prophet (PBUH)?",
+    "option1": "Hazrat Hamza (RA) and Hazrat Abu Salamah",
+    "option2": "Hazrat Ali (RA)",
+    "option3": "Hazrat Zaid bin Haritha (RA)",
+    "option4": "Hazrat Jafar (RA)",
+    "correct": "Hazrat Hamza (RA) and Hazrat Abu Salamah",
+    "explanation": "Hazrat Hamza (RA) was nursed by the same foster mother (Thuwaybah) as the Prophet (PBUH), making them foster brothers."
+  },
+  {
+    "question": "Which Sahabi was known as 'Bab-ul-Ilm' (Gate of Knowledge)?",
+    "option1": "Hazrat Ubayy bin Kaab (RA)",
+    "option2": "Hazrat Ali (RA)",
+    "option3": "Hazrat Muadh bin Jabal (RA)",
+    "option4": "Hazrat Abdullah bin Abbas (RA)",
+    "correct": "Hazrat Ali (RA)",
+    "explanation": "The Prophet (PBUH) said, 'I am the city of knowledge and Ali is its gate,' highlighting Hazrat Ali's (RA) profound understanding of Islam."
+  },
+  {
+    "question": "The Treaty of Hudaibiya was violated by the Quraish ally tribe:",
+    "option1": "Banu Mustaliq",
+    "option2": "Banu Quraizah",
+    "option3": "Banu Nadir",
+    "option4": "Banu Bakr (attacking Banu Khuza'ah)",
+    "correct": "Banu Bakr (attacking Banu Khuza'ah)",
+    "explanation": "The Banu Bakr, allied with the Quraish, attacked the Banu Khuza'ah, who were allied with the Muslims, directly violating the 10-year truce."
+  },
+  {
+    "question": "Who was the first Ansari to embrace Islam?",
+    "option1": "Hazrat Ubadah bin Samit (RA)",
+    "option2": "Hazrat Abu Ayyub Ansari (RA)",
+    "option3": "Hazrat Saad bin Muadh (RA) / Hazrat Asad bin Zurarah (RA)",
+    "option4": "Hazrat Aws bin Thabit (RA)",
+    "correct": "Hazrat Saad bin Muadh (RA) / Hazrat Asad bin Zurarah (RA)",
+    "explanation": "Hazrat Asad bin Zurarah (RA) and Hazrat Saad bin Muadh (RA) were among the very first prominent Ansar to accept Islam during the Pledge of Aqabah."
+  },
+  {
+    "question": "The event of 'Mubahala' took place with the Christians of:",
+    "option1": "Syria",
+    "option2": "Abyssinia",
+    "option3": "Yemen",
+    "option4": "Najran",
+    "correct": "Najran",
+    "explanation": "The Prophet (PBUH) engaged in Mubahala (invoking Allah's curse on the liars) with the Christian delegation from Najran to prove the truth of Islam."
+  },
+  {
+    "question": "Which companion was appointed as the governor of Makkah after Fatah Makkah?",
+    "option1": "Hazrat Amr bin Aas (RA)",
+    "option2": "Hazrat Khalid bin Waleed (RA)",
+    "option3": "Hazrat Attab bin Asid (RA)",
+    "option4": "Hazrat Muawiyah (RA)",
+    "correct": "Hazrat Attab bin Asid (RA)",
+    "explanation": "The Prophet (PBUH) appointed the young Hazrat Attab bin Asid (RA) as the first governor of Makkah after its conquest."
+  },
+  {
+    "question": "Who was the maternal uncle of the Holy Prophet (PBUH)?",
+    "option1": "Hazrat Abbas (RA)",
+    "option2": "Hazrat Abu Talib (and others from Banu Zuhrah)",
+    "option3": "Hazrat Abu Lahab",
+    "option4": "Hazrat Hamza (RA)",
+    "correct": "Hazrat Abu Talib (and others from Banu Zuhrah)",
+    "explanation": "Hazrat Abu Talib was the son of Abdul Muttalib and the brother of the Prophet's mother, Amina, making him his maternal uncle and guardian."
+  },
+  {
+    "question": "The first migration (Hijrah) in Islam was to:",
+    "option1": "Syria",
+    "option2": "Abyssinia (Ethiopia)",
+    "option3": "Madinah",
+    "option4": "Taif",
+    "correct": "Abyssinia (Ethiopia)",
+    "explanation": "To escape severe persecution in Makkah, the Prophet (PBUH) advised a group of Muslims to migrate to the Christian kingdom of Abyssinia, ruled by the just Negus."
+  },
+  {
+    "question": "Which Surah was revealed regarding the incident of 'Ifk' (slander) against Hazrat Aisha (RA)?",
+    "option1": "Surah Al-Mumtahanah",
+    "option2": "Surah An-Nur",
+    "option3": "Surah Al-Ahzab",
+    "option4": "Surah At-Tahrim",
+    "correct": "Surah An-Nur",
+    "explanation": "Verses 11-20 of Surah An-Nur were revealed to explicitly clear Hazrat Aisha (RA) of the false slander and establish strict laws against false accusations."
+  },
+  {
+    "question": "Who was the standard bearer of the Ansar in the Battle of Badr?",
+    "option1": "Hazrat Abu Ayyub Ansari (RA)",
+    "option2": "Hazrat Usaid bin Hudair (RA)",
+    "option3": "Hazrat Saad bin Ubadah (RA)",
+    "option4": "Hazrat Saad bin Muadh (RA)",
+    "correct": "Hazrat Saad bin Muadh (RA)",
+    "explanation": "Hazrat Saad bin Muadh (RA) carried the white standard of the Ansar during the Battle of Badr."
+  },
+  {
+    "question": "The Prophet (PBUH) said: 'If there were to be a Prophet after me, it would be:'",
+    "option1": "Hazrat Usman (RA)",
+    "option2": "Hazrat Umar (RA)",
+    "option3": "Hazrat Abu Bakr (RA)",
+    "option4": "Hazrat Ali (RA)",
+    "correct": "Hazrat Umar (RA)",
+    "explanation": "The Prophet (PBUH) made this statement to highlight Hazrat Umar's (RA) exceptional justice, wisdom, and adherence to divine guidance."
+  },
+  {
+    "question": "Which companion was known for his extreme modesty (Haya), to the extent that the Prophet (PBUH) said Angels feel shy of him?",
+    "option1": "Hazrat Usman (RA)",
+    "option2": "Hazrat Talha (RA)",
+    "option3": "Hazrat Abu Ubaidah (RA)",
+    "option4": "Hazrat Saad bin Abi Waqqas (RA)",
+    "correct": "Hazrat Usman (RA)",
+    "explanation": "The Prophet (PBUH) said, 'Should I not feel shy of a man of whom the Angels feel shy?', referring to Hazrat Usman's (RA) profound modesty."
+  },
+  {
+    "question": "The Battle of 'Dhat-ur-Riqa' took place in:",
+    "option1": "5 AH",
+    "option2": "3 AH",
+    "option3": "6 AH",
+    "option4": "4 AH",
+    "correct": "4 AH",
+    "explanation": "Ghazwa Dhat-ur-Riqa occurred in 4 AH against the Bedouin tribes of Najd who were gathering to attack Madinah."
+  },
+  {
+    "question": "Who was the first person to embrace Islam from the 'Youth'?",
+    "option1": "Hazrat Abdullah bin Abbas (RA)",
+    "option2": "Hazrat Ali (RA)",
+    "option3": "Hazrat Zubair bin Awwam (RA)",
+    "option4": "Hazrat Zaid bin Haritha (RA)",
+    "correct": "Hazrat Ali (RA)",
+    "explanation": "Hazrat Ali (RA) was only 10 years old when he accepted Islam, making him the first child/youth to embrace the faith."
+  },
+  {
+    "question": "Which wife of the Prophet (PBUH) was the daughter of Hazrat Abu Bakr (RA)?",
+    "option1": "Hazrat Umm Salamah (RA)",
+    "option2": "Hazrat Aisha (RA)",
+    "option3": "Hazrat Hafsa (RA)",
+    "option4": "Hazrat Zainab bint Jahash (RA)",
+    "correct": "Hazrat Aisha (RA)",
+    "explanation": "Hazrat Aisha (RA) was the daughter of Hazrat Abu Bakr As-Siddiq (RA) and the most prominent narrator of Hadith among the Prophet's wives."
+  },
+  {
+    "question": "The 'Pledge of Ridwan' (Bay'at-e-Ridwan) took place under a tree during:",
+    "option1": "Hajjat-ul-Wida",
+    "option2": "Ghazwa-e-Tabuk",
+    "option3": "Fatah Makkah",
+    "option4": "Treaty of Hudaibiya",
+    "correct": "Treaty of Hudaibiya",
+    "explanation": "During the negotiations at Hudaibiya, rumors spread that Hazrat Usman (RA) had been killed. The Muslims pledged allegiance to the Prophet (PBUH) under a tree, which Allah praised in the Quran."
+  },
+  {
+    "question": "Who was the first Muslim to migrate to Madinah openly?",
+    "option1": "Hazrat Umar (RA)",
+    "option2": "Hazrat Abu Bakr (RA)",
+    "option3": "Hazrat Mus'ab bin Umair (RA)",
+    "option4": "Hazrat Ali (RA)",
+    "correct": "Hazrat Umar (RA)",
+    "explanation": "While others migrated secretly, Hazrat Umar (RA) openly declared his migration, armed himself, and left for Madinah without fear, earning great respect."
+  },
+  {
+    "question": "The Prophet (PBUH) appointed Hazrat Muadh bin Jabal (RA) as the governor of:",
+    "option1": "Yemen",
+    "option2": "Syria",
+    "option3": "Makkah",
+    "option4": "Bahrain",
+    "correct": "Yemen",
+    "explanation": "Hazrat Muadh bin Jabal (RA) was sent to Yemen as a governor and judge, where the Prophet (PBUH) famously questioned him on how he would judge, establishing the hierarchy of Quran, Sunnah, and Ijtihad."
+  },
+  {
+    "question": "Which companion is known as 'Asadullah al-Ghalib' (The Dominant Lion of Allah)?",
+    "option1": "Hazrat Khalid bin Waleed (RA)",
+    "option2": "Hazrat Hamza (RA)",
+    "option3": "Hazrat Zubair bin Awwam (RA)",
+    "option4": "Hazrat Ali (RA)",
+    "correct": "Hazrat Ali (RA)",
+    "explanation": "Hazrat Ali (RA) was given this title by the Prophet (PBUH) due to his unmatched bravery and dominance in battle, particularly at Khyber."
+  },
+  {
+    "question": "The event of 'Shaq-al-Qamar' (Splitting of the Moon) occurred in:",
+    "option1": "7th year",
+    "option2": "5th year of Prophethood",
+    "option3": "10th year",
+    "option4": "1st year",
+    "correct": "5th year of Prophethood",
+    "explanation": "The miracle of the moon splitting into two halves occurred in the 5th year of Prophethood in Makkah as a sign to the disbelievers."
+  },
+  {
+    "question": "Who was the nurse (Umm Ayman) of the Holy Prophet (PBUH) who later became a Sahabiya?",
+    "option1": "Hazrat Barakah (Umm Ayman) (RA)",
+    "option2": "Hazrat Halima Sadia (RA)",
+    "option3": "Hazrat Safiyyah (RA)",
+    "option4": "Hazrat Shifa bint Abdullah (RA)",
+    "correct": "Hazrat Barakah (Umm Ayman) (RA)",
+    "explanation": "Umm Ayman (Barakah) cared for the Prophet (PBUH) from infancy, and he honored her greatly, calling her 'my mother after my own mother'."
+  },
+  {
+    "question": "Which Ghazwa is known as the 'Battle of the Ditch'?",
+    "option1": "Ghazwa-e-Hunain",
+    "option2": "Ghazwa-e-Badr",
+    "option3": "Ghazwa-e-Uhud",
+    "option4": "Ghazwa-e-Khandaq",
+    "correct": "Ghazwa-e-Khandaq",
+    "explanation": "Ghazwa-e-Khandaq is known as the Battle of the Trench (or Ditch) because of the defensive trench dug around Madinah on the advice of Hazrat Salman Farsi (RA)."
+  },
+  {
+    "question": "The first woman to migrate to Madinah was:",
+    "option1": "Hazrat Aisha (RA)",
+    "option2": "Hazrat Fatima (RA)",
+    "option3": "Hazrat Khadija (RA)",
+    "option4": "Hazrat Umm Salamah (RA)",
+    "correct": "Hazrat Umm Salamah (RA)",
+    "explanation": "Hazrat Umm Salamah (RA) is widely recognized in historical accounts as the first woman to undertake the Hijrah to Madinah."
+  },
+  {
+    "question": "Who was the commander of the Muslim forces at the Battle of Yarmouk initially, before Khalid bin Waleed took supreme command?",
+    "option1": "Hazrat Shurahbil bin Hasana (RA)",
+    "option2": "Hazrat Yazid bin Abu Sufyan (RA)",
+    "option3": "Hazrat Amr bin Aas (RA)",
+    "option4": "Hazrat Abu Ubaidah bin Al-Jarrah (RA)",
+    "correct": "Hazrat Abu Ubaidah bin Al-Jarrah (RA)",
+    "explanation": "Hazrat Abu Ubaidah (RA) was the overall commander, but he willingly handed over supreme tactical command to Hazrat Khalid bin Waleed (RA) during the battle."
+  },
+  {
+    "question": "The Prophet (PBUH) said: 'The most truthful of my Ummah is:'",
+    "option1": "Hazrat Abu Ubaidah (RA)",
+    "option2": "Hazrat Abu Bakr (RA)",
+    "option3": "Hazrat Umar (RA)",
+    "option4": "Hazrat Ali (RA)",
+    "correct": "Hazrat Abu Bakr (RA)",
+    "explanation": "The Prophet (PBUH) affirmed Hazrat Abu Bakr's (RA) title of 'As-Siddiq' (The Truthful) as the most truthful person in his Ummah."
+  },
+  {
+    "question": "Which companion was given the title 'Dhun-Nurayn'?",
+    "option1": "Hazrat Talha (RA)",
+    "option2": "Hazrat Ali (RA)",
+    "option3": "Hazrat Usman (RA)",
+    "option4": "Hazrat Zubair (RA)",
+    "correct": "Hazrat Usman (RA)",
+    "explanation": "Hazrat Usman (RA) earned the title 'Possessor of Two Lights' because he married two of the Prophet's daughters, Ruqayyah and Umm Kulthum, sequentially."
+  },
+  {
+    "question": "The Battle of 'Fijar' was fought before Prophethood. What was its nature?",
+    "option1": "A tribal alliance against Makkah",
+    "option2": "A series of sacrilegious wars during sacred months",
+    "option3": "A war against Romans",
+    "option4": "A war for water rights",
+    "correct": "A series of sacrilegious wars during sacred months",
+    "explanation": "The Fijar wars were a series of battles fought between the Quraish/Kinanah and the Qays tribes during the sacred months, violating the traditional truce."
+  },
+  {
+    "question": "Who was the first person to be buried in Jannat-ul-Baqi?",
+    "option1": "Hazrat Umm Kulthum (RA)",
+    "option2": "Hazrat Ibrahim (son of Prophet)",
+    "option3": "Hazrat As'ad bin Zurarah (RA)",
+    "option4": "Hazrat Usman bin Maz'un (RA)",
+    "correct": "Hazrat As'ad bin Zurarah (RA)",
+    "explanation": "Hazrat As'ad bin Zurarah (RA), a prominent Ansari leader, was the first companion to be laid to rest in the Jannat-ul-Baqi cemetery in Madinah."
+  },
+  {
+    "question": "The 'Year of Delegations' (Aam-ul-Wufud) was:",
+    "option1": "11 AH",
+    "option2": "8 AH",
+    "option3": "9 AH",
+    "option4": "10 AH",
+    "correct": "9 AH",
+    "explanation": "The 9th year of Hijrah is known as the Year of Delegations because numerous tribes from across Arabia sent delegations to Madinah to accept Islam."
+  },
+  {
+    "question": "Which Sahabi was known as 'Hibr-ul-Ummah' (The Inkwell of the Ummah)?",
+    "option1": "Hazrat Abu Huraira (RA)",
+    "option2": "Hazrat Zaid bin Thabit (RA)",
+    "option3": "Hazrat Ubayy bin Kaab (RA)",
+    "option4": "Hazrat Abdullah bin Abbas (RA)",
+    "correct": "Hazrat Abdullah bin Abbas (RA)",
+    "explanation": "Hazrat Abdullah bin Abbas (RA) was called the 'Inkwell of the Ummah' due to his vast, deep, and comprehensive knowledge of the Quran and Sunnah."
+  },
+  {
+    "question": "The first martyr in the Battle of Uhud was:",
+    "option1": "Hazrat Hamza (RA)",
+    "option2": "Hazrat Mus'ab bin Umair (RA)",
+    "option3": "Hazrat Amr bin Jamuh (RA)",
+    "option4": "Hazrat Abdullah bin Jahsh (RA)",
+    "correct": "Hazrat Amr bin Jamuh (RA)",
+    "explanation": "Hazrat Amr bin Jamuh (RA), an elderly Ansari who had longed for martyrdom, was the first to be martyred in the Battle of Uhud."
+  },
+  {
+    "question": "Who was the first person to accept Islam from the 'Youth' after Hazrat Ali?",
+    "option1": "Hazrat Abdullah bin Abbas (RA)",
+    "option2": "Hazrat Zubair bin Awwam (RA)",
+    "option3": "Hazrat Zaid bin Haritha (RA)",
+    "option4": "Hazrat Talha (RA)",
+    "correct": "Hazrat Zaid bin Haritha (RA)",
+    "explanation": "Hazrat Zaid bin Haritha (RA), the freed slave and adopted son of the Prophet (PBUH), was among the very first youths to embrace Islam."
+  },
+  {
+    "question": "The Prophet (PBUH) performed 'I'tikaf' for the last time in:",
+    "option1": "11 AH",
+    "option2": "9 AH",
+    "option3": "10 AH (for 20 days)",
+    "option4": "8 AH",
+    "correct": "10 AH (for 20 days)",
+    "explanation": "In the 10th year of Hijrah, the Prophet (PBUH) performed I'tikaf for 20 days during Ramadan, doubling the usual 10 days, indicating its importance."
+  },
+  {
+    "question": "Which companion was appointed as the first 'Amil' (collector) of Zakat?",
+    "option1": "Hazrat Muadh bin Jabal (RA)",
+    "option2": "Hazrat Zaid bin Thabit (RA)",
+    "option3": "Hazrat Bilal (RA)",
+    "option4": "Hazrat Abu Ubaidah bin Al-Jarrah (RA)",
+    "correct": "Hazrat Abu Ubaidah bin Al-Jarrah (RA)",
+    "explanation": "The Prophet (PBUH) appointed Hazrat Abu Ubaidah (RA) as the first collector of Zakat due to his absolute trustworthiness and integrity."
+  },
+  {
+    "question": "The 'Pledge of Aqabah' (First) involved how many people?",
+    "option1": "10",
+    "option2": "73",
+    "option3": "12",
+    "option4": "15",
+    "correct": "12",
+    "explanation": "The First Pledge of Aqabah involved 12 men from Madinah (10 from Khazraj and 2 from Aws) who pledged to worship one God and avoid major sins."
+  },
+  {
+    "question": "Who was the maternal grandfather of the Holy Prophet (PBUH)?",
+    "option1": "Abdullah",
+    "option2": "Abu Talib",
+    "option3": "Abdul Muttalib",
+    "option4": "Wahb bin Abdu Manaf",
+    "correct": "Wahb bin Abdu Manaf",
+    "explanation": "Wahb bin Abdu Manaf was the chief of the Banu Zuhrah clan and the father of Hazrat Amina, making him the maternal grandfather of the Prophet (PBUH)."
+  },
+  {
+    "question": "The Battle of 'Mustaliq' took place in:",
+    "option1": "4 AH",
+    "option2": "6 AH",
+    "option3": "5 AH",
+    "option4": "7 AH",
+    "correct": "5 AH",
+    "explanation": "The Battle of Banu Mustaliq occurred in 5 AH, during which the incident of the slander (Ifk) against Hazrat Aisha (RA) took place."
+  },
+  {
+    "question": "Which companion was known as 'Sayyid-us-Shuhada' (Master of Martyrs)?",
+    "option1": "Hazrat Umar (RA)",
+    "option2": "Hazrat Hamza (RA)",
+    "option3": "Hazrat Mus'ab bin Umair (RA)",
+    "option4": "Hazrat Hanzala (RA)",
+    "correct": "Hazrat Hamza (RA)",
+    "explanation": "Hazrat Hamza (RA), the beloved uncle of the Prophet (PBUH), was given the title 'Sayyid-us-Shuhada' for his supreme sacrifice and bravery at Uhud."
+  },
+  {
+    "question": "The first Islamic coin was minted during the caliphate of:",
+    "option1": "Hazrat Ali (RA)",
+    "option2": "Hazrat Abu Bakr (RA)",
+    "option3": "Hazrat Usman (RA)",
+    "option4": "Hazrat Umar (RA)",
+    "correct": "Hazrat Umar (RA)",
+    "explanation": "Hazrat Umar (RA) took the initial steps to mint distinct Islamic coins to establish economic independence, which was later fully standardized by the Umayyads."
+  },
+  {
+    "question": "Who was the first person to compile the Hadith in written form (Sahifa)?",
+    "option1": "Hazrat Anas bin Malik (RA)",
+    "option2": "Hazrat Aisha (RA)",
+    "option3": "Hazrat Abu Huraira (RA)",
+    "option4": "Hazrat Abdullah bin Amr bin Al-Aas (RA)",
+    "correct": "Hazrat Abdullah bin Amr bin Al-Aas (RA)",
+    "explanation": "Hazrat Abdullah bin Amr bin Al-Aas (RA) was given special permission by the Prophet (PBUH) to write down his sayings, resulting in the 'Sahifa al-Sadiqah'."
+  },
+  {
+    "question": "The 'Constitution of Madinah' (Misaq-e-Madinah) was drafted in:",
+    "option1": "3 AH",
+    "option2": "Hijrah year",
+    "option3": "2 AH",
+    "option4": "1 AH",
+    "correct": "1 AH",
+    "explanation": "The Charter of Madinah was drafted in the 1st year of Hijrah to establish a pluralistic state and define the rights and duties of all citizens, including Jews."
+  },
+  {
+    "question": "In which Surah is the verse of 'Ayat-ul-Kursi' located?",
+    "option1": "Surah Al-Baqarah",
+    "option2": "Surah Al-Imran",
+    "option3": "Surah Al-Maidah",
+    "option4": "Surah An-Nisa",
+    "correct": "Surah Al-Baqarah",
+    "explanation": "Ayat-ul-Kursi is verse 255 of Surah Al-Baqarah and is considered the greatest verse in the Holy Quran."
+  },
+  {
+    "question": "Which Prophet is known for his extreme patience and is called 'Ayyub' in Arabic?",
+    "option1": "Hazrat Yaqoob (A.S)",
+    "option2": "Hazrat Zakariya (A.S)",
+    "option3": "Hazrat Ayyub (A.S)",
+    "option4": "Hazrat Yunus (A.S)",
+    "correct": "Hazrat Ayyub (A.S)",
+    "explanation": "Hazrat Ayyub (A.S) is the epitome of patience (Sabr) in Islamic tradition, having endured severe illness and loss while remaining steadfast in faith."
+  },
+  {
+    "question": "The term 'Hajj' literally means:",
+    "option1": "To struggle",
+    "option2": "To fast",
+    "option3": "To purify",
+    "option4": "To intend or to head towards a revered place",
+    "correct": "To intend or to head towards a revered place",
+    "explanation": "Linguistically, 'Hajj' means to intend or set out for a specific, revered destination, which in Islam is the Kaaba in Makkah."
+  },
+  {
+    "question": "Which of the following is a 'Sunan-e-Fitr' (Sunnah act before Eid prayer)?",
+    "option1": "Reciting Takbeerat after prayer",
+    "option2": "Eating dates before Eid-ul-Fitr prayer",
+    "option3": "Fasting on Eid day",
+    "option4": "Performing Ghusl after Eid prayer",
+    "correct": "Eating dates before Eid-ul-Fitr prayer",
+    "explanation": "It is a confirmed Sunnah of the Prophet (PBUH) to eat an odd number of dates before going out for the Eid-ul-Fitr prayer to signify the end of fasting."
+  },
+  {
+    "question": "The Nisab for Zakat on goats/sheep is:",
+    "option1": "30",
+    "option2": "60",
+    "option3": "50",
+    "option4": "40",
+    "correct": "40",
+    "explanation": "According to Islamic jurisprudence, Zakat on sheep or goats becomes obligatory when a person owns a minimum of 40 animals."
+  },
+  {
+    "question": "The Prophet (PBUH) said: 'The best among you is the one who learns the Quran and:'",
+    "option1": "Memorizes it only",
+    "option2": "Writes it",
+    "option3": "Teaches it",
+    "option4": "Recites it loudly",
+    "correct": "Teaches it",
+    "explanation": "The Prophet (PBUH) emphasized that the highest virtue belongs to those who not only learn the Quran but also actively teach it to others."
+  }
+]

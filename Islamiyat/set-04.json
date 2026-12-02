@@ -1,0 +1,452 @@
+[
+  {
+    "question": "The companion who was given the title 'Khatib-ul-Ummah' (Orator of the Ummah) was:",
+    "option1": "Hazrat Ali (RA)",
+    "option2": "Hazrat Abdullah bin Zubair (RA)",
+    "option3": "Hazrat Abu Bakr (RA)",
+    "option4": "Hazrat Umar (RA)",
+    "correct": "Hazrat Abdullah bin Zubair (RA)",
+    "explanation": "Hazrat Abdullah bin Zubair (RA) was renowned for his exceptional eloquence and public speaking, earning him the title of the Ummah's orator."
+  },
+  {
+    "question": "The Prophet (PBUH) said: 'The best of my companions is:'",
+    "option1": "Hazrat Umar (RA)",
+    "option2": "Hazrat Abu Bakr (RA)",
+    "option3": "Hazrat Ali (RA)",
+    "option4": "Hazrat Abu Ubaidah (RA)",
+    "correct": "Hazrat Abu Bakr (RA)",
+    "explanation": "The Prophet (PBUH) explicitly stated that Hazrat Abu Bakr (RA) is the best of his companions, highlighting his unparalleled faith and sacrifice."
+  },
+  {
+    "question": "The first Islamic calendar month is:",
+    "option1": "Rabi-ul-Awal",
+    "option2": "Muharram",
+    "option3": "Ramadan",
+    "option4": "Safar",
+    "correct": "Muharram",
+    "explanation": "Muharram is the first month of the Islamic lunar calendar and is one of the four sacred months in Islam."
+  },
+  {
+    "question": "The Islamic month of fasting is:",
+    "option1": "Muharram",
+    "option2": "Shaban",
+    "option3": "Rajab",
+    "option4": "Ramadan",
+    "correct": "Ramadan",
+    "explanation": "Ramadan is the 9th month of the Islamic calendar, during which fasting from dawn to sunset is obligatory for all adult, healthy Muslims."
+  },
+  {
+    "question": "The month in which Hajj is performed is:",
+    "option1": "Safar",
+    "option2": "Dhul-Hijjah",
+    "option3": "Muharram",
+    "option4": "Dhul-Qadah",
+    "correct": "Dhul-Hijjah",
+    "explanation": "Hajj is performed in the 12th and final month of the Islamic calendar, Dhul-Hijjah, with the main rituals occurring from the 8th to the 12th."
+  },
+  {
+    "question": "The 'Night of Decree' (Laylat-ul-Qadr) is better than:",
+    "option1": "100 months",
+    "option2": "1000 months",
+    "option3": "500 months",
+    "option4": "10,000 months",
+    "correct": "1000 months",
+    "explanation": "Surah Al-Qadr explicitly states that Laylat-ul-Qadr is better than a thousand months of worship, highlighting its immense spiritual value."
+  },
+  {
+    "question": "Which caliph established the 'Diwan' (administrative departments)?",
+    "option1": "Hazrat Umar (RA)",
+    "option2": "Hazrat Usman (RA)",
+    "option3": "Hazrat Abu Bakr (RA)",
+    "option4": "Hazrat Ali (RA)",
+    "correct": "Hazrat Umar (RA)",
+    "explanation": "Hazrat Umar (RA) established the Diwan system to organize state administration, including military registries, pensions, and public finance."
+  },
+  {
+    "question": "The first Islamic university/center of learning was:",
+    "option1": "Bait-ul-Hikmah",
+    "option2": "Dar-ul-Arqam (Makkah) / Masjid-e-Nabwi (Madinah)",
+    "option3": "Nizamiyyah",
+    "option4": "Al-Azhar",
+    "correct": "Dar-ul-Arqam (Makkah) / Masjid-e-Nabwi (Madinah)",
+    "explanation": "Dar-ul-Arqam served as the first secret center of Islamic learning in Makkah, followed by Masjid-e-Nabwi, which became the first formal Islamic university in Madinah."
+  },
+  {
+    "question": "Who was the first Caliph to establish a regular police force (Shurta)?",
+    "option1": "Hazrat Abu Bakr (RA)",
+    "option2": "Hazrat Ali (RA)",
+    "option3": "Hazrat Umar (RA)",
+    "option4": "Hazrat Usman (RA)",
+    "correct": "Hazrat Ali (RA)",
+    "explanation": "Hazrat Ali (RA) is credited with establishing the first formal police force (Shurta) in Islam to maintain law and order in the capital, Kufa."
+  },
+  {
+    "question": "The famous Islamic scholar Imam Abu Hanifa was born in:",
+    "option1": "80 AH",
+    "option2": "100 AH",
+    "option3": "70 AH",
+    "option4": "90 AH",
+    "correct": "80 AH",
+    "explanation": "Imam Abu Hanifa, the founder of the Hanafi school of jurisprudence, was born in Kufa in 80 AH."
+  },
+  {
+    "question": "The book 'Al-Muwatta' was compiled by:",
+    "option1": "Imam Ahmad bin Hanbal",
+    "option2": "Imam Shafi'i",
+    "option3": "Imam Malik",
+    "option4": "Imam Abu Hanifa",
+    "correct": "Imam Malik",
+    "explanation": "Imam Malik ibn Anas compiled 'Al-Muwatta', which is considered one of the earliest and most authentic collections of Hadith and Fiqh."
+  },
+  {
+    "question": "The term 'Ijma' means:",
+    "option1": "Analogical reasoning",
+    "option2": "Independent reasoning",
+    "option3": "Consensus of Islamic scholars",
+    "option4": "Literal text",
+    "correct": "Consensus of Islamic scholars",
+    "explanation": "Ijma is the third source of Islamic law, referring to the unanimous consensus of qualified Muslim jurists on a specific legal issue."
+  },
+  {
+    "question": "The term 'Qiyas' means:",
+    "option1": "Public interest",
+    "option2": "Analogical deduction",
+    "option3": "Consensus",
+    "option4": "Juristic preference",
+    "correct": "Analogical deduction",
+    "explanation": "Qiyas is the process of analogical reasoning, where a new legal ruling is derived by comparing it to an existing ruling in the Quran or Sunnah based on a shared effective cause."
+  },
+  {
+    "question": "Who was the first Muslim ruler of the Indian subcontinent (Sultanate)?",
+    "option1": "Babar",
+    "option2": "Qutb-ud-din Aibak",
+    "option3": "Muhammad Ghori",
+    "option4": "Muhammad bin Qasim",
+    "correct": "Qutb-ud-din Aibak",
+    "explanation": "Qutb-ud-din Aibak founded the Mamluk (Slave) Dynasty in 1206, becoming the first Sultan of the Delhi Sultanate."
+  },
+  {
+    "question": "The Battle of Plassey (1757) marked the beginning of British rule in:",
+    "option1": "Afghanistan",
+    "option2": "Punjab",
+    "option3": "Sindh",
+    "option4": "India (Bengal)",
+    "correct": "India (Bengal)",
+    "explanation": "The Battle of Plassey in 1757, where Robert Clive defeated Siraj-ud-Daulah, marked the beginning of formal British political control in the Indian subcontinent."
+  },
+  {
+    "question": "The founder of the Mughal Empire in India was:",
+    "option1": "Babar",
+    "option2": "Humayun",
+    "option3": "Akbar",
+    "option4": "Sher Shah Suri",
+    "correct": "Babar",
+    "explanation": "Zahir-ud-din Muhammad Babar founded the Mughal Empire in India after defeating Ibrahim Lodi at the First Battle of Panipat in 1526."
+  },
+  {
+    "question": "The 'Two-Nation Theory' was formally presented by:",
+    "option1": "Chaudhry Rehmat Ali",
+    "option2": "Liaquat Ali Khan",
+    "option3": "Quaid-e-Azam",
+    "option4": "Sir Syed Ahmed Khan (concept) / Allama Iqbal (philosophy)",
+    "correct": "Sir Syed Ahmed Khan (concept) / Allama Iqbal (philosophy)",
+    "explanation": "Sir Syed Ahmed Khan first articulated the concept that Hindus and Muslims are two distinct nations, which Allama Iqbal later formalized philosophically in his 1930 Allahabad Address."
+  },
+  {
+    "question": "The Lahore Resolution was passed in:",
+    "option1": "1930",
+    "option2": "1947",
+    "option3": "1940",
+    "option4": "1946",
+    "correct": "1940",
+    "explanation": "The historic Lahore Resolution, demanding independent states for Muslims, was passed by the All-India Muslim League on March 23, 1940."
+  },
+  {
+    "question": "The first Governor General of Pakistan was:",
+    "option1": "Quaid-e-Azam Muhammad Ali Jinnah",
+    "option2": "Khawaja Nazimuddin",
+    "option3": "Iskander Mirza",
+    "option4": "Liaquat Ali Khan",
+    "correct": "Quaid-e-Azam Muhammad Ali Jinnah",
+    "explanation": "Quaid-e-Azam Muhammad Ali Jinnah served as the first Governor General of Pakistan from its independence in 1947 until his death in 1948."
+  },
+  {
+    "question": "The Objectives Resolution was passed in:",
+    "option1": "1949",
+    "option2": "1956",
+    "option3": "1973",
+    "option4": "1947",
+    "correct": "1949",
+    "explanation": "The Objectives Resolution, which laid the foundational principles for Pakistan's future constitutions based on Islamic democracy, was passed on March 12, 1949."
+  },
+  {
+    "question": "The first constitution of Pakistan was enforced in:",
+    "option1": "1947",
+    "option2": "1973",
+    "option3": "1956",
+    "option4": "1962",
+    "correct": "1956",
+    "explanation": "Pakistan's first constitution was enforced on March 23, 1956, officially declaring the country an 'Islamic Republic'."
+  },
+  {
+    "question": "The term 'Jihad' literally means:",
+    "option1": "To conquer",
+    "option2": "To strive or struggle",
+    "option3": "To fight",
+    "option4": "To migrate",
+    "correct": "To strive or struggle",
+    "explanation": "Linguistically, 'Jihad' means to strive, struggle, or exert maximum effort. In Islam, it encompasses both the internal spiritual struggle and external defense."
+  },
+  {
+    "question": "The greater Jihad (Jihad-e-Akbar) is the struggle against:",
+    "option1": "One's own self (Nafs)",
+    "option2": "Poverty",
+    "option3": "Ignorance",
+    "option4": "The enemy",
+    "correct": "One's own self (Nafs)",
+    "explanation": "The Prophet (PBUH) referred to the struggle against one's own base desires and ego (Nafs) as the 'Greater Jihad'."
+  },
+  {
+    "question": "The first Islamic state was established in:",
+    "option1": "Kufa",
+    "option2": "Damascus",
+    "option3": "Madinah",
+    "option4": "Makkah",
+    "correct": "Madinah",
+    "explanation": "The first true Islamic state, complete with a written constitution (Misaq-e-Madinah) and defined citizenship, was established in Madinah after the Hijrah."
+  },
+  {
+    "question": "The capital of the Umayyad Caliphate was:",
+    "option1": "Baghdad",
+    "option2": "Madinah",
+    "option3": "Cairo",
+    "option4": "Damascus",
+    "correct": "Damascus",
+    "explanation": "The Umayyad Caliphate, founded by Hazrat Muawiyah (RA), established its capital in Damascus, Syria, ruling a vast empire from there."
+  },
+  {
+    "question": "The capital of the Abbasid Caliphate was:",
+    "option1": "Damascus",
+    "option2": "Kufa",
+    "option3": "Cairo",
+    "option4": "Baghdad",
+    "correct": "Baghdad",
+    "explanation": "The Abbasid Caliphate moved the capital to Baghdad, which became a global center of Islamic culture, science, and learning during the Golden Age."
+  },
+  {
+    "question": "The famous Islamic scholar Imam Ghazali wrote the book:",
+    "option1": "Tahafut al-Falasifa",
+    "option2": "Al-Hawi",
+    "option3": "Al-Qanun",
+    "option4": "Ihya Ulum-ud-Din",
+    "correct": "Ihya Ulum-ud-Din",
+    "explanation": "Imam Al-Ghazali's magnum opus is 'Ihya Ulum-ud-Din' (The Revival of the Religious Sciences), a foundational text in Islamic spirituality and ethics."
+  },
+  {
+    "question": "The term 'Zakat' literally means:",
+    "option1": "Obligation",
+    "option2": "Charity",
+    "option3": "Tax",
+    "option4": "Purification and growth",
+    "correct": "Purification and growth",
+    "explanation": "Linguistically, 'Zakat' means to purify and to grow. It purifies the giver's wealth and soul, and causes their remaining wealth to grow in blessings."
+  },
+  {
+    "question": "The term 'Sadaqah' refers to:",
+    "option1": "State tax",
+    "option2": "Inheritance",
+    "option3": "Obligatory Zakat",
+    "option4": "Voluntary charity",
+    "correct": "Voluntary charity",
+    "explanation": "While Zakat is obligatory, 'Sadaqah' refers to any voluntary act of charity or kindness given freely to please Allah."
+  },
+  {
+    "question": "The first Islamic gold coin (Dinar) was standardized by:",
+    "option1": "Harun al-Rashid",
+    "option2": "Abdul Malik bin Marwan (Umayyad)",
+    "option3": "Salahuddin Ayyubi",
+    "option4": "Hazrat Umar (RA)",
+    "correct": "Abdul Malik bin Marwan (Umayyad)",
+    "explanation": "Caliph Abdul Malik bin Marwan reformed the currency, introducing the first standardized Islamic gold Dinar and silver Dirham, replacing Byzantine and Persian coins."
+  },
+  {
+    "question": "The famous Muslim scientist who wrote 'Al-Qanun fi al-Tibb' (The Canon of Medicine) was:",
+    "option1": "Ibn Rushd (Averroes)",
+    "option2": "Ibn Sina (Avicenna)",
+    "option3": "Al-Khwarizmi",
+    "option4": "Al-Razi (Rhazes)",
+    "correct": "Ibn Sina (Avicenna)",
+    "explanation": "Ibn Sina (Avicenna) authored 'The Canon of Medicine', which served as the standard medical textbook in both the Islamic world and Europe for centuries."
+  },
+  {
+    "question": "The term 'Fatwa' means:",
+    "option1": "A sermon",
+    "option2": "A prayer",
+    "option3": "A historical account",
+    "option4": "A formal legal opinion or ruling",
+    "correct": "A formal legal opinion or ruling",
+    "explanation": "A Fatwa is a non-binding but authoritative legal opinion or ruling issued by a qualified Islamic jurist (Mufti) on a specific issue."
+  },
+  {
+    "question": "The first woman to accept Islam was:",
+    "option1": "Hazrat Sumayyah (RA)",
+    "option2": "Hazrat Khadija (RA)",
+    "option3": "Hazrat Aisha (RA)",
+    "option4": "Hazrat Fatima (RA)",
+    "correct": "Hazrat Khadija (RA)",
+    "explanation": "Hazrat Khadija (RA), the wife of the Prophet (PBUH), was the very first person, male or female, to believe in his prophethood and accept Islam."
+  },
+  {
+    "question": "The companion who was given the title 'Asadullah' (Lion of Allah) along with Hazrat Ali was:",
+    "option1": "Hazrat Hamza (RA)",
+    "option2": "Hazrat Saad bin Abi Waqqas (RA)",
+    "option3": "Hazrat Zubair bin Awwam (RA)",
+    "option4": "Hazrat Khalid bin Waleed (RA)",
+    "correct": "Hazrat Hamza (RA)",
+    "explanation": "Both Hazrat Hamza (RA) and Hazrat Ali (RA) were honored with the title 'Asadullah' by the Prophet (PBUH) for their extraordinary courage in battle."
+  },
+  {
+    "question": "The Battle of 'Hunain' took place in:",
+    "option1": "7 AH",
+    "option2": "10 AH",
+    "option3": "9 AH",
+    "option4": "8 AH",
+    "correct": "8 AH",
+    "explanation": "The Battle of Hunain occurred in 8 AH, shortly after the conquest of Makkah, against the Hawazin and Thaqif tribes."
+  },
+  {
+    "question": "The Prophet (PBUH) said: 'Seeking knowledge is obligatory upon every:'",
+    "option1": "Man",
+    "option2": "Scholar",
+    "option3": "Muslim",
+    "option4": "Leader",
+    "correct": "Muslim",
+    "explanation": "This famous Hadith emphasizes that acquiring beneficial knowledge is a fundamental duty incumbent upon every single Muslim, male or female."
+  },
+  {
+    "question": "The term 'Taqwa' means:",
+    "option1": "God-consciousness and piety",
+    "option2": "Wealth",
+    "option3": "Power",
+    "option4": "Knowledge",
+    "correct": "God-consciousness and piety",
+    "explanation": "Taqwa is a central Islamic concept meaning God-consciousness, mindfulness of Allah, and piety that protects a person from sin."
+  },
+  {
+    "question": "The first Islamic hospital (Bimaristan) was established in:",
+    "option1": "Makkah",
+    "option2": "Cairo",
+    "option3": "Madinah",
+    "option4": "Damascus (Umayyad period) / Baghdad (Abbasid)",
+    "correct": "Damascus (Umayyad period) / Baghdad (Abbasid)",
+    "explanation": "The first dedicated Islamic hospitals (Bimaristans) with wards and teaching facilities were established in Damascus during the Umayyad era and later expanded in Baghdad."
+  },
+  {
+    "question": "The famous Muslim traveler who wrote 'Rihla' (The Journey) was:",
+    "option1": "Al-Masudi",
+    "option2": "Ibn Jubayr",
+    "option3": "Ibn Battuta",
+    "option4": "Ibn Khaldun",
+    "correct": "Ibn Battuta",
+    "explanation": "Ibn Battuta, a Moroccan scholar, traveled extensively across the Islamic world and beyond for 30 years, documenting his journeys in his famous book 'Rihla'."
+  },
+  {
+    "question": "The term 'Halal' means:",
+    "option1": "Doubtful",
+    "option2": "Permissible",
+    "option3": "Forbidden",
+    "option4": "Recommended",
+    "correct": "Permissible",
+    "explanation": "In Islamic law, 'Halal' refers to any action, object, or food that is explicitly permissible and lawful for a Muslim to engage with or consume."
+  },
+  {
+    "question": "The term 'Haram' means:",
+    "option1": "Recommended",
+    "option2": "Permissible",
+    "option3": "Disliked",
+    "option4": "Forbidden",
+    "correct": "Forbidden",
+    "explanation": "'Haram' refers to any action, object, or food that is explicitly forbidden and unlawful in Islam, and engaging in it is considered a sin."
+  },
+  {
+    "question": "The day of 'Ashura' falls on the:",
+    "option1": "10th of Muharram",
+    "option2": "1st of Muharram",
+    "option3": "9th of Muharram",
+    "option4": "15th of Muharram",
+    "correct": "10th of Muharram",
+    "explanation": "The 10th day of the Islamic month of Muharram is known as the Day of Ashura, a day of great historical and spiritual significance."
+  },
+  {
+    "question": "The Prophet (PBUH) fasted on the day of Ashura to:",
+    "option1": "Mourn a tragedy",
+    "option2": "Follow the tradition of Hazrat Musa (A.S) and thank Allah",
+    "option3": "Celebrate a victory",
+    "option4": "Prepare for Ramadan",
+    "correct": "Follow the tradition of Hazrat Musa (A.S) and thank Allah",
+    "explanation": "Upon arriving in Madinah, the Prophet (PBUH) found the Jews fasting on Ashura to commemorate Hazrat Musa's (A.S) deliverance from Pharaoh, and he adopted it to thank Allah."
+  },
+  {
+    "question": "The term 'Eid-ul-Fitr' marks the end of:",
+    "option1": "Ramadan",
+    "option2": "Hajj",
+    "option3": "Shaban",
+    "option4": "Rajab",
+    "correct": "Ramadan",
+    "explanation": "Eid-ul-Fitr is the 'Festival of Breaking the Fast', celebrated on the 1st of Shawwal to mark the successful completion of the month of Ramadan."
+  },
+  {
+    "question": "The term 'Eid-ul-Adha' is also known as:",
+    "option1": "The Festival of Sacrifice",
+    "option2": "The Festival of Breaking Fast",
+    "option3": "The Day of Arafah",
+    "option4": "The Night of Power",
+    "correct": "The Festival of Sacrifice",
+    "explanation": "Eid-ul-Adha is known as the Festival of Sacrifice, commemorating the willingness of Hazrat Ibrahim (A.S) to sacrifice his son in obedience to Allah."
+  },
+  {
+    "question": "The first Islamic conquest of Constantinople was attempted by:",
+    "option1": "Salahuddin Ayyubi",
+    "option2": "Hazrat Muawiyah (RA) / Yazid bin Muawiyah",
+    "option3": "Harun al-Rashid",
+    "option4": "Mehmed the Conqueror",
+    "correct": "Hazrat Muawiyah (RA) / Yazid bin Muawiyah",
+    "explanation": "The first major Islamic siege of Constantinople was launched during the Umayyad period under the command of Yazid bin Muawiyah, fulfilling a prophecy of the Prophet (PBUH)."
+  },
+  {
+    "question": "The famous Muslim philosopher who wrote 'Muqaddimah' was:",
+    "option1": "Al-Farabi",
+    "option2": "Ibn Khaldun",
+    "option3": "Ibn Sina",
+    "option4": "Al-Ghazali",
+    "correct": "Ibn Khaldun",
+    "explanation": "Ibn Khaldun wrote the 'Muqaddimah' (Prolegomena), a groundbreaking work that laid the foundations for sociology, historiography, and economics."
+  },
+  {
+    "question": "The term 'Ihsan' means:",
+    "option1": "Excellence in worship and conduct",
+    "option2": "Submission",
+    "option3": "Struggle",
+    "option4": "Faith",
+    "correct": "Excellence in worship and conduct",
+    "explanation": "In the famous Hadith of Jibreel, 'Ihsan' is defined as worshipping Allah as if you see Him, and if you cannot see Him, knowing that He sees you, representing spiritual excellence."
+  },
+  {
+    "question": "The first Islamic bank was established in:",
+    "option1": "Malaysia",
+    "option2": "Turkey",
+    "option3": "Egypt (1963) / Pakistan (1979 - Meezan/State Bank initiatives)",
+    "option4": "Saudi Arabia",
+    "correct": "Egypt (1963) / Pakistan (1979 - Meezan/State Bank initiatives)",
+    "explanation": "The Mit Ghamr Local Savings Bank in Egypt (1963) is widely recognized as the first modern Islamic banking experiment, while Pakistan pioneered state-level Islamization in 1979."
+  },
+  {
+    "question": "The companion who was known as 'The Sword of Allah' was:",
+    "option1": "Hazrat Khalid bin Waleed (RA)",
+    "option2": "Hazrat Hamza (RA)",
+    "option3": "Hazrat Ali (RA)",
+    "option4": "Hazrat Saad bin Abi Waqqas (RA)",
+    "correct": "Hazrat Khalid bin Waleed (RA)",
+    "explanation": "The Prophet (PBUH) bestowed the title 'Saifullah' (Sword of Allah) upon Hazrat Khalid bin Waleed (RA) for his brilliant and undefeated military leadership."
+  }
+]

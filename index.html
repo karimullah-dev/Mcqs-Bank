@@ -33,54 +33,114 @@
         </div>
       </header>
 
-      <!-- MAIN CLEAN 3-CARD HUB VIEW -->
-      <section class="category-card hub-overview-card" id="dashboard-hub-view" aria-label="Main Preparation Categories">
-        <div class="category-header">
-          <div>
-            <p class="eyebrow">Overview</p>
-            <h2 class="category-title">Select a Track</h2>
+      <!-- MAIN HUB VIEW -->
+      <div class="dashboard-categories" id="dashboard-hub-view">
+        <section class="category-card hub-overview-card" aria-label="Main Preparation Categories">
+          <div class="category-header">
+            <div>
+              <p class="eyebrow">Overview</p>
+              <h2 class="category-title">Select a Track</h2>
+            </div>
+            <span class="category-count">4 Tracks</span>
           </div>
-          <span class="category-count">4 Tracks</span>
-        </div>
 
-        <div class="hub-cards-grid">
-          <button class="quiz-tile tile-blue hub-main-card" type="button" data-hub-target="academic">
-            <span class="tile-content">
-              <span class="tile-tag">7 Subjects</span>
-              <strong>Academic</strong>
-              <span class="tile-meta">1,072 MCQs across core subjects</span>
-            </span>
-            <span class="tile-progress" id="hub-badge-academic">Explore →</span>
-          </button>
+          <div class="hub-cards-grid">
+            <button class="quiz-tile tile-blue hub-main-card" type="button" data-hub-target="academic">
+              <span class="tile-content">
+                <span class="tile-tag">7 Subjects</span>
+                <strong>Academic</strong>
+                <span class="tile-meta">1,072 MCQs across core subjects</span>
+              </span>
+              <span class="tile-progress" id="hub-badge-academic">Explore →</span>
+            </button>
 
-          <button class="quiz-tile tile-green hub-main-card" type="button" data-hub-target="issb-practice">
-            <span class="tile-content">
-              <span class="tile-tag">Untimed · Practice</span>
-              <strong>ISSB Practice</strong>
-              <span class="tile-meta">6 modules · No timer · 3x inputs</span>
-            </span>
-            <span class="tile-progress" id="hub-badge-practice">Practice →</span>
-          </button>
+            <button class="quiz-tile tile-green hub-main-card" type="button" data-hub-target="issb-practice">
+              <span class="tile-content">
+                <span class="tile-tag">Untimed · Practice</span>
+                <strong>ISSB Practice</strong>
+                <span class="tile-meta">6 modules · No timer · 3x inputs</span>
+              </span>
+              <span class="tile-progress" id="hub-badge-practice">Practice →</span>
+            </button>
 
-          <button class="quiz-tile tile-purple hub-main-card" type="button" data-hub-target="attempt-issb">
-            <span class="tile-content">
-              <span class="tile-tag">Timed · Simulator</span>
-              <strong>Attempt ISSB</strong>
-              <span class="tile-meta">6 psych tests &amp; 2 GTO tasks</span>
-            </span>
-            <span class="tile-progress" id="hub-badge-attempt">Start →</span>
-          </button>
+            <button class="quiz-tile tile-purple hub-main-card" type="button" data-hub-target="attempt-issb">
+              <span class="tile-content">
+                <span class="tile-tag">Timed · Simulator</span>
+                <strong>Attempt ISSB</strong>
+                <span class="tile-meta">6 psych tests &amp; 2 GTO tasks</span>
+              </span>
+              <span class="tile-progress" id="hub-badge-attempt">Start →</span>
+            </button>
 
-          <button class="quiz-tile tile-orange hub-main-card" type="button" data-hub-target="asf-prep">
-            <span class="tile-content">
-              <span class="tile-tag">13 Sets</span>
-              <strong>ASF Prep</strong>
-              <span class="tile-meta">630 MCQs across ASF prep sets</span>
-            </span>
-            <span class="tile-progress" id="hub-badge-asf">Explore →</span>
-          </button>
-        </div>
-      </section>
+            <button class="quiz-tile tile-orange hub-main-card" type="button" data-hub-target="asf-prep">
+              <span class="tile-content">
+                <span class="tile-tag">13 Sets</span>
+                <strong>ASF Prep</strong>
+                <span class="tile-meta">630 MCQs across ASF prep sets</span>
+              </span>
+              <span class="tile-progress" id="hub-badge-asf">Explore →</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- SUBJECT WISE TRACK -->
+        <section class="category-card hub-overview-card" aria-label="Subject Wise Preparation">
+          <div class="category-header">
+            <div>
+              <p class="eyebrow">Subject Collection</p>
+              <h2 class="category-title">Subject Wise</h2>
+            </div>
+            <span class="category-count">5 Subjects</span>
+          </div>
+
+          <div class="hub-cards-grid subject-wise-grid">
+            <button class="quiz-tile tile-green hub-main-card" type="button" data-hub-target="subject-islamiyat">
+              <span class="tile-content">
+                <span class="tile-tag">6 Sets</span>
+                <strong>Islamiyat</strong>
+                <span class="tile-meta">287 MCQs across 6 sets</span>
+              </span>
+              <span class="tile-progress" id="hub-badge-islamiyat">Explore →</span>
+            </button>
+
+            <button class="quiz-tile tile-blue hub-main-card" type="button" data-hub-target="subject-computer">
+              <span class="tile-content">
+                <span class="tile-tag">4 Sets</span>
+                <strong>Computer</strong>
+                <span class="tile-meta">200 MCQs across 4 sets</span>
+              </span>
+              <span class="tile-progress" id="hub-badge-computer">Explore →</span>
+            </button>
+
+            <button class="quiz-tile tile-purple hub-main-card" type="button" data-hub-target="subject-gk">
+              <span class="tile-content">
+                <span class="tile-tag">Subject</span>
+                <strong>General Knowledge</strong>
+                <span class="tile-meta">World, current affairs &amp; GK MCQs</span>
+              </span>
+              <span class="tile-progress" id="hub-badge-gk">Explore →</span>
+            </button>
+
+            <button class="quiz-tile tile-teal hub-main-card" type="button" data-hub-target="subject-science">
+              <span class="tile-content">
+                <span class="tile-tag">Subject</span>
+                <strong>Science</strong>
+                <span class="tile-meta">Everyday &amp; general science MCQs</span>
+              </span>
+              <span class="tile-progress" id="hub-badge-science">Explore →</span>
+            </button>
+
+            <button class="quiz-tile tile-rose hub-main-card" type="button" data-hub-target="subject-english">
+              <span class="tile-content">
+                <span class="tile-tag">Subject</span>
+                <strong>English</strong>
+                <span class="tile-meta">Grammar, vocabulary &amp; comprehension</span>
+              </span>
+              <span class="tile-progress" id="hub-badge-english">Explore →</span>
+            </button>
+          </div>
+        </section>
+      </div>
 
       <!-- DETAIL VIEW 1: ACADEMIC -->
       <div class="hub-detail-view hidden" id="view-academic" aria-labelledby="academic-title">
@@ -481,6 +541,189 @@
           </div>
         </section>
       </div>
+
+      <!-- SUBJECT WISE DETAIL VIEWS -->
+      <div class="hub-detail-view hidden" id="view-subject-islamiyat" aria-labelledby="subject-islamiyat-title">
+        <div class="hub-detail-header">
+          <button class="hub-back-button" type="button" data-back-to-hub>← Back to Main Categories</button>
+          <span class="hub-breadcrumb">Dashboard / Subject Wise / <strong>Islamiyat</strong></span>
+        </div>
+
+        <section class="category-card">
+          <div class="category-header">
+            <div>
+              <p class="eyebrow">Subject Wise · MCQs</p>
+              <h2 class="category-title" id="subject-islamiyat-title">Islamiyat</h2>
+            </div>
+            <span class="category-count">6 sets · 287 MCQs</span>
+          </div>
+
+          <div class="quiz-grid" aria-label="Islamiyat MCQ sets">
+            <a class="quiz-tile tile-blue" href="quiz.html?subject=islamiyat-01" data-subject-group="islamiyat" data-subject-key="islamiyat-01" data-total="50">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>Islamiyat Set 01</strong>
+                <span class="tile-meta">50 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-green" href="quiz.html?subject=islamiyat-02" data-subject-group="islamiyat" data-subject-key="islamiyat-02" data-total="50">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>Islamiyat Set 02</strong>
+                <span class="tile-meta">50 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-orange" href="quiz.html?subject=islamiyat-03" data-subject-group="islamiyat" data-subject-key="islamiyat-03" data-total="50">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>Islamiyat Set 03</strong>
+                <span class="tile-meta">50 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-purple" href="quiz.html?subject=islamiyat-04" data-subject-group="islamiyat" data-subject-key="islamiyat-04" data-total="50">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>Islamiyat Set 04</strong>
+                <span class="tile-meta">50 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-teal" href="quiz.html?subject=islamiyat-05" data-subject-group="islamiyat" data-subject-key="islamiyat-05" data-total="50">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>Islamiyat Set 05</strong>
+                <span class="tile-meta">50 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-slate" href="quiz.html?subject=islamiyat-06" data-subject-group="islamiyat" data-subject-key="islamiyat-06" data-total="37">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>Islamiyat Set 06</strong>
+                <span class="tile-meta">37 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <div class="hub-detail-view hidden" id="view-subject-computer" aria-labelledby="subject-computer-title">
+        <div class="hub-detail-header">
+          <button class="hub-back-button" type="button" data-back-to-hub>← Back to Main Categories</button>
+          <span class="hub-breadcrumb">Dashboard / Subject Wise / <strong>Computer</strong></span>
+        </div>
+
+        <section class="category-card">
+          <div class="category-header">
+            <div>
+              <p class="eyebrow">Subject Wise · MCQs</p>
+              <h2 class="category-title" id="subject-computer-title">Computer</h2>
+            </div>
+            <span class="category-count">4 sets · 200 MCQs</span>
+          </div>
+
+          <div class="quiz-grid" aria-label="Computer MCQ sets">
+            <a class="quiz-tile tile-blue" href="quiz.html?subject=computer-01" data-subject-group="computer" data-subject-key="computer-01" data-total="50">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>Computer Set 01</strong>
+                <span class="tile-meta">50 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-green" href="quiz.html?subject=computer-02" data-subject-group="computer" data-subject-key="computer-02" data-total="50">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>Computer Set 02</strong>
+                <span class="tile-meta">50 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-orange" href="quiz.html?subject=computer-03" data-subject-group="computer" data-subject-key="computer-03" data-total="50">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>Computer Set 03</strong>
+                <span class="tile-meta">50 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+
+            <a class="quiz-tile tile-purple" href="quiz.html?subject=computer-04" data-subject-group="computer" data-subject-key="computer-04" data-total="50">
+              <span class="tile-content">
+                <span class="tile-tag">MCQs</span>
+                <strong>Computer Set 04</strong>
+                <span class="tile-meta">50 questions</span>
+              </span>
+              <span class="tile-progress" data-progress-badge>Start →</span>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <div class="hub-detail-view hidden" id="view-subject-gk" aria-labelledby="subject-gk-title">
+        <div class="hub-detail-header">
+          <button class="hub-back-button" type="button" data-back-to-hub>← Back to Main Categories</button>
+          <span class="hub-breadcrumb">Dashboard / Subject Wise / <strong>General Knowledge</strong></span>
+        </div>
+
+        <section class="category-card">
+          <div class="category-header">
+            <div>
+              <p class="eyebrow">Subject Wise · MCQs</p>
+              <h2 class="category-title" id="subject-gk-title">General Knowledge</h2>
+            </div>
+            <span class="category-count">Coming soon</span>
+          </div>
+          <div class="subject-empty-state">No question sets added yet. Once JSON sets are added for this subject, they will appear here.</div>
+        </section>
+      </div>
+
+      <div class="hub-detail-view hidden" id="view-subject-science" aria-labelledby="subject-science-title">
+        <div class="hub-detail-header">
+          <button class="hub-back-button" type="button" data-back-to-hub>← Back to Main Categories</button>
+          <span class="hub-breadcrumb">Dashboard / Subject Wise / <strong>Science</strong></span>
+        </div>
+
+        <section class="category-card">
+          <div class="category-header">
+            <div>
+              <p class="eyebrow">Subject Wise · MCQs</p>
+              <h2 class="category-title" id="subject-science-title">Science</h2>
+            </div>
+            <span class="category-count">Coming soon</span>
+          </div>
+          <div class="subject-empty-state">No question sets added yet. Once JSON sets are added for this subject, they will appear here.</div>
+        </section>
+      </div>
+
+      <div class="hub-detail-view hidden" id="view-subject-english" aria-labelledby="subject-english-title">
+        <div class="hub-detail-header">
+          <button class="hub-back-button" type="button" data-back-to-hub>← Back to Main Categories</button>
+          <span class="hub-breadcrumb">Dashboard / Subject Wise / <strong>English</strong></span>
+        </div>
+
+        <section class="category-card">
+          <div class="category-header">
+            <div>
+              <p class="eyebrow">Subject Wise · MCQs</p>
+              <h2 class="category-title" id="subject-english-title">English</h2>
+            </div>
+            <span class="category-count">Coming soon</span>
+          </div>
+          <div class="subject-empty-state">No question sets added yet. Once JSON sets are added for this subject, they will appear here.</div>
+        </section>
+      </div>
     </main>
 
     <script>
@@ -491,6 +734,11 @@
           "issb-practice": document.getElementById("view-issb-practice"),
           "attempt-issb": document.getElementById("view-attempt-issb"),
           "asf-prep": document.getElementById("view-asf-prep"),
+          "subject-islamiyat": document.getElementById("view-subject-islamiyat"),
+          "subject-computer": document.getElementById("view-subject-computer"),
+          "subject-gk": document.getElementById("view-subject-gk"),
+          "subject-science": document.getElementById("view-subject-science"),
+          "subject-english": document.getElementById("view-subject-english"),
         };
 
         function showSection(sectionKey, updateHash = true) {
@@ -541,6 +789,7 @@
         let practiceActive = 0;
         let attemptActive = 0;
         let asfActive = 0;
+        const subjectGroups = {};
 
         // Migrate legacy OPI storage if present
         try {
@@ -658,6 +907,27 @@
                 }
               }
             });
+            document.querySelectorAll("[data-subject-key]").forEach((tile) => {
+              const group = tile.getAttribute("data-subject-group");
+              const key = tile.getAttribute("data-subject-key");
+              const total = Number(tile.getAttribute("data-total")) || 0;
+              const badge = tile.querySelector("[data-progress-badge]");
+              if (group) {
+                if (!subjectGroups[group]) subjectGroups[group] = { total: 0, active: 0 };
+                subjectGroups[group].total += 1;
+              }
+              const subjAnswers = academicSaved.answers[key];
+              if (total > 0 && Array.isArray(subjAnswers)) {
+                const answered = subjAnswers.filter(Boolean).length;
+                if (answered > 0) {
+                  activeSessions += 1;
+                  if (group) subjectGroups[group].active += 1;
+                  const pct = Math.round((answered / total) * 100);
+                  badge.textContent = answered >= total ? `✓ Done (${answered}/${total})` : `${answered}/${total} saved (${pct}%)`;
+                  badge.classList.add("has-progress");
+                }
+              }
+            });
           }
         } catch (_) {}
 
@@ -724,6 +994,13 @@
           hubAsf.textContent = `${asfActive}/${asfTotal} active →`;
           hubAsf.classList.add("has-progress");
         }
+        Object.entries(subjectGroups).forEach(([group, counts]) => {
+          const hubGroup = document.getElementById(`hub-badge-${group}`);
+          if (hubGroup && counts.active > 0) {
+            hubGroup.textContent = `${counts.active}/${counts.total} active →`;
+            hubGroup.classList.add("has-progress");
+          }
+        });
 
         const chip = document.getElementById("saved-sessions-chip");
         if (chip && activeSessions > 0) {

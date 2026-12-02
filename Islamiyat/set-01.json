@@ -1,0 +1,452 @@
+[
+  {
+    "question": "What was the first major Ghazwa of Islam?",
+    "option1": "Ghazwa-e-Uhud",
+    "option2": "Ghazwa-e-Khyber",
+    "option3": "Ghazwa-e-Badr",
+    "option4": "Ghazwa-e-Khandaq",
+    "correct": "Ghazwa-e-Badr",
+    "explanation": "Ghazwa-e-Badr (17 Ramadan, 2 AH) was the first major, full-scale battle between the Muslims and the Quraish of Makkah, resulting in a decisive Muslim victory."
+  },
+  {
+    "question": "On which exact date did Ghazwa-e-Badr take place?",
+    "option1": "15 Ramadan, 2 AH",
+    "option2": "17 Shawwal, 2 AH",
+    "option3": "17 Ramadan, 2 AH",
+    "option4": "10 Ramadan, 3 AH",
+    "correct": "17 Ramadan, 2 AH",
+    "explanation": "The Battle of Badr occurred on Friday, the 17th of Ramadan, in the 2nd year of Hijrah. This date is also known as Youm-ul-Furqan (Day of Distinction)."
+  },
+  {
+    "question": "What was the total number of Muslim soldiers in Ghazwa-e-Badr?",
+    "option1": "300",
+    "option2": "350",
+    "option3": "400",
+    "option4": "313",
+    "correct": "313",
+    "explanation": "The Muslim army consisted of exactly 313 companions, including 82-86 Muhajireen, 61 Aws, and 170 Khazraj, facing a much larger Quraish force."
+  },
+  {
+    "question": "How many Muslims were martyred in Ghazwa-e-Badr?",
+    "option1": "12",
+    "option2": "20",
+    "option3": "16",
+    "option4": "14",
+    "correct": "14",
+    "explanation": "Only 14 Muslims attained martyrdom in the Battle of Badr (6 from Muhajireen and 8 from Ansar), which is considered a remarkably low number for such a major battle."
+  },
+  {
+    "question": "How many enemy combatants were killed in Ghazwa-e-Badr?",
+    "option1": "60",
+    "option2": "75",
+    "option3": "70",
+    "option4": "80",
+    "correct": "70",
+    "explanation": "Exactly 70 prominent leaders and combatants of the Quraish were killed, and 70 were taken as prisoners of war."
+  },
+  {
+    "question": "In which year did Ghazwa-e-Uhud take place?",
+    "option1": "4 AH",
+    "option2": "2 AH",
+    "option3": "5 AH",
+    "option4": "3 AH",
+    "correct": "3 AH",
+    "explanation": "Ghazwa-e-Uhud took place in the 3rd year of Hijrah, exactly one year after the Battle of Badr, as the Quraish sought revenge."
+  },
+  {
+    "question": "What was the primary reason for the initial setback in Ghazwa-e-Uhud?",
+    "option1": "Heavy rainfall",
+    "option2": "Archers left their post on the hill",
+    "option3": "Betrayal by hypocrites",
+    "option4": "Lack of weapons",
+    "correct": "Archers left their post on the hill",
+    "explanation": "The Prophet (PBUH) ordered 50 archers to stay on Jabal-e-Rumat (Mount of Archers) under all circumstances. They left their post to collect spoils, allowing Khalid bin Waleed to attack from the rear."
+  },
+  {
+    "question": "How many Muslims were martyred in Ghazwa-e-Uhud?",
+    "option1": "75",
+    "option2": "70",
+    "option3": "60",
+    "option4": "80",
+    "correct": "70",
+    "explanation": "Seventy Muslims, including the beloved uncle of the Prophet (PBUH), Hazrat Hamza (RA), were martyred in the Battle of Uhud."
+  },
+  {
+    "question": "Ghazwa-e-Khandaq is also known as:",
+    "option1": "Ghazwa-e-Tabuk",
+    "option2": "Ghazwa-e-Ahzab",
+    "option3": "Ghazwa-e-Muta",
+    "option4": "Ghazwa-e-Hunain",
+    "correct": "Ghazwa-e-Ahzab",
+    "explanation": "It is called Ghazwa-e-Ahzab (Battle of the Confederates) because a coalition of 10,000 Quraish, Jewish tribes, and Bedouins united to attack Madinah."
+  },
+  {
+    "question": "In which year did Ghazwa-e-Khandaq occur?",
+    "option1": "7 AH",
+    "option2": "6 AH",
+    "option3": "5 AH",
+    "option4": "4 AH",
+    "correct": "5 AH",
+    "explanation": "The Battle of the Trench (Khandaq) took place in the 5th year of Hijrah during the month of Shawwal."
+  },
+  {
+    "question": "Who suggested digging the trench (Khandaq) around Madinah?",
+    "option1": "Hazrat Ali (RA)",
+    "option2": "Hazrat Salman Farsi (RA)",
+    "option3": "Hazrat Abu Bakr (RA)",
+    "option4": "Hazrat Umar (RA)",
+    "correct": "Hazrat Salman Farsi (RA)",
+    "explanation": "Hazrat Salman Farsi (RA), drawing from Persian military tactics, suggested digging a deep trench on the northern side of Madinah, which was the only unprotected approach."
+  },
+  {
+    "question": "How long did the siege of Ghazwa-e-Khandaq last?",
+    "option1": "About 1 month",
+    "option2": "2 months",
+    "option3": "15 days",
+    "option4": "3 months",
+    "correct": "About 1 month",
+    "explanation": "The confederate armies besieged Madinah for approximately one month (some sources say 20 to 30 days) before a severe storm forced them to retreat."
+  },
+  {
+    "question": "In which year did Ghazwa-e-Khyber take place?",
+    "option1": "9 AH",
+    "option2": "7 AH",
+    "option3": "8 AH",
+    "option4": "6 AH",
+    "correct": "7 AH",
+    "explanation": "Ghazwa-e-Khyber was fought in the 7th year of Hijrah (Muharram) against the Jewish fortresses of Khyber."
+  },
+  {
+    "question": "Who was the commander of the Muslim army in Ghazwa-e-Khyber?",
+    "option1": "Hazrat Abu Ubaidah (RA)",
+    "option2": "Hazrat Ali (RA)",
+    "option3": "Hazrat Khalid bin Waleed (RA)",
+    "option4": "Hazrat Umar (RA)",
+    "correct": "Hazrat Ali (RA)",
+    "explanation": "The Prophet (PBUH) declared that he would give the flag to a man who loves Allah and His Messenger, and Allah and His Messenger love him. He then gave it to Hazrat Ali (RA), who conquered the fort."
+  },
+  {
+    "question": "The conquest of Makkah (Fatah Makkah) occurred in:",
+    "option1": "9 AH",
+    "option2": "8 AH",
+    "option3": "10 AH",
+    "option4": "7 AH",
+    "correct": "8 AH",
+    "explanation": "Fatah Makkah took place in the 8th year of Hijrah (20th Ramadan), marking a bloodless and triumphant return of the Muslims to Makkah."
+  },
+  {
+    "question": "Approximately how many Muslims accompanied the Prophet (PBUH) during Fatah Makkah?",
+    "option1": "12,000",
+    "option2": "3,000",
+    "option3": "5,000",
+    "option4": "10,000",
+    "correct": "10,000",
+    "explanation": "A massive army of approximately 10,000 well-equipped Muslims marched towards Makkah, demonstrating the immense growth of the Islamic state."
+  },
+  {
+    "question": "Ghazwa-e-Hunain took place in which year?",
+    "option1": "7 AH",
+    "option2": "10 AH",
+    "option3": "9 AH",
+    "option4": "8 AH",
+    "correct": "8 AH",
+    "explanation": "Ghazwa-e-Hunain occurred in the 8th year of Hijrah, shortly after the conquest of Makkah, against the Hawazin and Thaqif tribes."
+  },
+  {
+    "question": "Which Ghazwa is explicitly mentioned by name in the Holy Quran?",
+    "option1": "Ghazwa-e-Khyber",
+    "option2": "Ghazwa-e-Khandaq",
+    "option3": "Ghazwa-e-Uhud",
+    "option4": "Ghazwa-e-Badr",
+    "correct": "Ghazwa-e-Badr",
+    "explanation": "Ghazwa-e-Badr is mentioned by name in Surah Al-Imran, Verse 123: 'And Allah had already given you victory at Badr, when you were weak.'"
+  },
+  {
+    "question": "The last Ghazwa in which the Prophet (PBUH) personally participated was:",
+    "option1": "Ghazwa-e-Tabuk",
+    "option2": "Ghazwa-e-Hunain",
+    "option3": "Ghazwa-e-Muta",
+    "option4": "Ghazwa-e-Khyber",
+    "correct": "Ghazwa-e-Tabuk",
+    "explanation": "Ghazwa-e-Tabuk (9 AH) was the final military expedition led personally by the Prophet (PBUH), directed towards the northern frontier against the Byzantine Empire."
+  },
+  {
+    "question": "What is the generally accepted total number of Ghazwat in Islamic history?",
+    "option1": "27",
+    "option2": "29",
+    "option3": "31",
+    "option4": "25",
+    "correct": "27",
+    "explanation": "Most authentic historical sources, including Ibn Ishaq and Ibn Hisham, record that the Prophet (PBUH) participated in 27 Ghazwat (battles where he was physically present)."
+  },
+  {
+    "question": "The Holy Prophet (PBUH) was born in:",
+    "option1": "572 AD",
+    "option2": "570 AD",
+    "option3": "569 AD",
+    "option4": "571 AD (Year of the Elephant)",
+    "correct": "571 AD (Year of the Elephant)",
+    "explanation": "The Prophet (PBUH) was born in 571 AD, which corresponds to the 'Year of the Elephant' (Aam-ul-Fil), when Abraha's army attempted to destroy the Kaaba."
+  },
+  {
+    "question": "At what age did the Prophet (PBUH) receive the first revelation?",
+    "option1": "45 years",
+    "option2": "35 years",
+    "option3": "50 years",
+    "option4": "40 years",
+    "correct": "40 years",
+    "explanation": "Prophethood (Nubuwwat) was bestowed upon the Prophet (PBUH) at the age of 40, which is considered the age of perfect maturity in Islamic tradition."
+  },
+  {
+    "question": "The first revelation was revealed in which cave?",
+    "option1": "Cave Uhud",
+    "option2": "Cave Hira",
+    "option3": "Cave Thaur",
+    "option4": "Cave Safa",
+    "correct": "Cave Hira",
+    "explanation": "The first verses of the Quran (Surah Al-Alaq, verses 1-5) were revealed to the Prophet (PBUH) by Angel Jibreel in the Cave of Hira on Jabal-e-Noor."
+  },
+  {
+    "question": "The event of Hijrah (migration to Madinah) took place in:",
+    "option1": "610 AD",
+    "option2": "620 AD",
+    "option3": "622 AD",
+    "option4": "624 AD",
+    "correct": "622 AD",
+    "explanation": "The Hijrah occurred in 622 AD, marking the beginning of the Islamic lunar calendar (Hijri calendar) due to its significance in establishing the first Islamic state."
+  },
+  {
+    "question": "The construction of Masjid-e-Nabwi began in:",
+    "option1": "1 AH",
+    "option2": "2 AH",
+    "option3": "3 AH",
+    "option4": "5 AH",
+    "correct": "1 AH",
+    "explanation": "Upon arriving in Madinah, the Prophet (PBUH) immediately began the construction of Masjid-e-Nabwi in the 1st year of Hijrah, which served as a mosque, community center, and court."
+  },
+  {
+    "question": "The Qibla was changed from Bait-ul-Maqdis to Kaaba in:",
+    "option1": "1 AH",
+    "option2": "3 AH",
+    "option3": "4 AH",
+    "option4": "2 AH (Shaban)",
+    "correct": "2 AH (Shaban)",
+    "explanation": "The command to change the Qibla was revealed in the 2nd year of Hijrah, in the month of Shaban, approximately 16-17 months after the Hijrah."
+  },
+  {
+    "question": "Fasting (Roza) was made obligatory in:",
+    "option1": "2 AH",
+    "option2": "4 AH",
+    "option3": "1 AH",
+    "option4": "3 AH",
+    "correct": "2 AH",
+    "explanation": "Fasting during the month of Ramadan was made obligatory (Fard) in the 2nd year of Hijrah, the same year as the Battle of Badr."
+  },
+  {
+    "question": "Zakat was made obligatory in:",
+    "option1": "4 AH",
+    "option2": "2 AH",
+    "option3": "1 AH",
+    "option4": "3 AH",
+    "correct": "2 AH",
+    "explanation": "Zakat was institutionalized and made obligatory in the 2nd year of Hijrah, establishing the economic welfare system of the Islamic state."
+  },
+  {
+    "question": "Hajj was made obligatory in:",
+    "option1": "7 AH",
+    "option2": "10 AH",
+    "option3": "8 AH",
+    "option4": "9 AH",
+    "correct": "9 AH",
+    "explanation": "The obligation of Hajj was revealed in the 9th year of Hijrah, though the Prophet (PBUH) performed his only Hajj (Hajjat-ul-Wida) in the 10th year."
+  },
+  {
+    "question": "The Treaty of Hudaibiya was signed in:",
+    "option1": "7 AH",
+    "option2": "5 AH",
+    "option3": "8 AH",
+    "option4": "6 AH",
+    "correct": "6 AH",
+    "explanation": "The Treaty of Hudaibiya was signed in the 6th year of Hijrah (Dhul-Qadah). Though it seemed like a setback initially, the Quran calls it a 'Manifest Victory' (Fatah Mubeen)."
+  },
+  {
+    "question": "What was the duration of the Treaty of Hudaibiya?",
+    "option1": "5 years",
+    "option2": "15 years",
+    "option3": "7 years",
+    "option4": "10 years",
+    "correct": "10 years",
+    "explanation": "The treaty stipulated a 10-year truce between the Muslims and the Quraish, allowing for peaceful propagation of Islam, which ultimately led to the conquest of Makkah just two years later."
+  },
+  {
+    "question": "The Farewell Hajj (Hajjat-ul-Wida) was performed in:",
+    "option1": "11 AH",
+    "option2": "10 AH",
+    "option3": "8 AH",
+    "option4": "9 AH",
+    "correct": "10 AH",
+    "explanation": "The Prophet (PBUH) performed his first and only Hajj in the 10th year of Hijrah, delivering the famous Farewell Sermon at Mount Arafat."
+  },
+  {
+    "question": "The Holy Prophet (PBUH) passed away in:",
+    "option1": "13 AH",
+    "option2": "10 AH",
+    "option3": "12 AH",
+    "option4": "11 AH (12 Rabi-ul-Awal)",
+    "correct": "11 AH (12 Rabi-ul-Awal)",
+    "explanation": "The Prophet (PBUH) passed away on Monday, 12 Rabi-ul-Awal, 11 AH, at the age of 63, in the house of Hazrat Aisha (RA)."
+  },
+  {
+    "question": "Who was the first Muezzin of Islam?",
+    "option1": "Hazrat Abdullah bin Umm Maktum (RA)",
+    "option2": "Hazrat Anas bin Malik (RA)",
+    "option3": "Hazrat Zaid bin Haritha (RA)",
+    "option4": "Hazrat Bilal (RA)",
+    "correct": "Hazrat Bilal (RA)",
+    "explanation": "Hazrat Bilal (RA), an Abyssinian former slave, was chosen by the Prophet (PBUH) to be the first Muezzin due to his beautiful, resonant voice and unwavering faith."
+  },
+  {
+    "question": "Who was the first child to accept Islam?",
+    "option1": "Hazrat Zaid bin Haritha (RA)",
+    "option2": "Hazrat Abdullah bin Abbas (RA)",
+    "option3": "Hazrat Usman (RA)",
+    "option4": "Hazrat Ali (RA)",
+    "correct": "Hazrat Ali (RA)",
+    "explanation": "Hazrat Ali (RA) was only 10 years old when he accepted Islam, making him the first child to embrace the faith."
+  },
+  {
+    "question": "Who was the first woman to accept Islam?",
+    "option1": "Hazrat Khadija (RA)",
+    "option2": "Hazrat Sumayyah (RA)",
+    "option3": "Hazrat Aisha (RA)",
+    "option4": "Hazrat Fatima (RA)",
+    "correct": "Hazrat Khadija (RA)",
+    "explanation": "Hazrat Khadija (RA), the wife of the Prophet (PBUH), was the first person overall and the first woman to believe in his prophethood and accept Islam."
+  },
+  {
+    "question": "The title 'Siddiq' was given to:",
+    "option1": "Hazrat Usman (RA)",
+    "option2": "Hazrat Ali (RA)",
+    "option3": "Hazrat Umar (RA)",
+    "option4": "Hazrat Abu Bakr (RA)",
+    "correct": "Hazrat Abu Bakr (RA)",
+    "explanation": "Hazrat Abu Bakr (RA) was given the title 'Al-Siddiq' (The Truthful) by the Prophet (PBUH) because he immediately and without hesitation believed in the event of Miraj."
+  },
+  {
+    "question": "The title 'Farooq' was given to:",
+    "option1": "Hazrat Abu Bakr (RA)",
+    "option2": "Hazrat Ali (RA)",
+    "option3": "Hazrat Usman (RA)",
+    "option4": "Hazrat Umar (RA)",
+    "correct": "Hazrat Umar (RA)",
+    "explanation": "The Prophet (PBUH) titled Hazrat Umar (RA) as 'Al-Farooq' because he was the one who clearly distinguished (farq) between truth and falsehood."
+  },
+  {
+    "question": "The title 'Zun-Noorain' (Possessor of Two Lights) was given to:",
+    "option1": "Hazrat Umar (RA)",
+    "option2": "Hazrat Abu Bakr (RA)",
+    "option3": "Hazrat Usman (RA)",
+    "option4": "Hazrat Ali (RA)",
+    "correct": "Hazrat Usman (RA)",
+    "explanation": "Hazrat Usman (RA) earned this title because he married two daughters of the Prophet (PBUH) sequentially: first Hazrat Ruqayyah (RA), and after her death, Hazrat Umm Kulthum (RA)."
+  },
+  {
+    "question": "The title 'Asadullah' (Lion of Allah) was given to:",
+    "option1": "Hazrat Khalid bin Waleed (RA)",
+    "option2": "Hazrat Abu Ubaidah (RA)",
+    "option3": "Hazrat Ali (RA) and Hazrat Hamza (RA)",
+    "option4": "Hazrat Umar (RA)",
+    "correct": "Hazrat Ali (RA) and Hazrat Hamza (RA)",
+    "explanation": "Both Hazrat Hamza (RA), the uncle of the Prophet, and Hazrat Ali (RA) were bestowed the title 'Asadullah' for their extraordinary bravery in battle."
+  },
+  {
+    "question": "How many Surahs are there in the Holy Quran?",
+    "option1": "110",
+    "option2": "120",
+    "option3": "112",
+    "option4": "114",
+    "correct": "114",
+    "explanation": "The Holy Quran consists of exactly 114 Surahs, revealed over a period of approximately 23 years."
+  },
+  {
+    "question": "How many Rukus are there in the Holy Quran?",
+    "option1": "540",
+    "option2": "600",
+    "option3": "558",
+    "option4": "570",
+    "correct": "558",
+    "explanation": "There are 558 Rukus (sections) in the Holy Quran, which help in dividing the text for recitation and study."
+  },
+  {
+    "question": "How many Sajdahs (prostrations) are in the Holy Quran?",
+    "option1": "14",
+    "option2": "16",
+    "option3": "12",
+    "option4": "15",
+    "correct": "14",
+    "explanation": "There are 14 verses of Sajdah in the Quran. Reciting or hearing any of these verses makes a Sajdah Tilawat obligatory for the Muslim."
+  },
+  {
+    "question": "The longest Surah in the Holy Quran is:",
+    "option1": "Surah Al-Baqarah",
+    "option2": "Surah Al-Maidah",
+    "option3": "Surah Al-Imran",
+    "option4": "Surah An-Nisa",
+    "correct": "Surah Al-Baqarah",
+    "explanation": "Surah Al-Baqarah is the longest Surah, consisting of 286 verses, and it contains Ayat-ul-Kursi, the greatest verse in the Quran."
+  },
+  {
+    "question": "The shortest Surah in the Holy Quran is:",
+    "option1": "Surah Al-Kawthar",
+    "option2": "Surah Al-Ikhlas",
+    "option3": "Surah Al-Falaq",
+    "option4": "Surah An-Nas",
+    "correct": "Surah Al-Kawthar",
+    "explanation": "Surah Al-Kawthar is the shortest Surah, consisting of only 3 verses and 10 words, granting the Prophet (PBUH) the river of abundance in Paradise."
+  },
+  {
+    "question": "Which Surah is known as the 'Heart of the Quran'?",
+    "option1": "Surah Al-Mulk",
+    "option2": "Surah Yaseen",
+    "option3": "Surah Ar-Rahman",
+    "option4": "Surah Al-Fatihah",
+    "correct": "Surah Yaseen",
+    "explanation": "Based on various Hadiths, Surah Yaseen is referred to as the 'Heart of the Quran' due to its powerful emphasis on Tawheed, Prophethood, and the Afterlife."
+  },
+  {
+    "question": "The first complete compiled version of the Quran (in book form) was prepared under the caliphate of:",
+    "option1": "Hazrat Usman (RA)",
+    "option2": "Hazrat Umar (RA)",
+    "option3": "Hazrat Abu Bakr (RA)",
+    "option4": "Hazrat Ali (RA)",
+    "correct": "Hazrat Abu Bakr (RA)",
+    "explanation": "After the Battle of Yamama, where many Huffaz were martyred, Hazrat Umar (RA) advised Hazrat Abu Bakr (RA) to compile the Quran into a single manuscript (Mushaf)."
+  },
+  {
+    "question": "The standardized version of the Quran (with uniform dialect and dots/vowels) was compiled under:",
+    "option1": "Hazrat Usman (RA)",
+    "option2": "Hazrat Umar (RA)",
+    "option3": "Hazrat Ali (RA)",
+    "option4": "Hazrat Abu Bakr (RA)",
+    "correct": "Hazrat Usman (RA)",
+    "explanation": "To prevent disputes over recitation dialects as Islam expanded, Hazrat Usman (RA) ordered the standardization of the Quranic text, creating the 'Mushaf-e-Usmani'."
+  },
+  {
+    "question": "Who is the compiler of Sahih Bukhari?",
+    "option1": "Imam Abu Dawood",
+    "option2": "Imam Tirmidhi",
+    "option3": "Imam Muhammad bin Ismail Bukhari",
+    "option4": "Imam Muslim",
+    "correct": "Imam Muhammad bin Ismail Bukhari",
+    "explanation": "Imam Bukhari spent 16 years compiling Sahih Bukhari, applying the strictest criteria for Hadith authenticity, making it the most authentic book after the Quran."
+  },
+  {
+    "question": "How many Ahadith are approximately in Sahih Bukhari (with repetition)?",
+    "option1": "9,500",
+    "option2": "7,275",
+    "option3": "6,000",
+    "option4": "8,000",
+    "correct": "7,275",
+    "explanation": "Sahih Bukhari contains approximately 7,275 Ahadith including repetitions. Without repetitions, the number of unique Ahadith is around 4,000."
+  }
+]

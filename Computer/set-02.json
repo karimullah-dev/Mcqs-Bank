@@ -1,0 +1,452 @@
+[
+  {
+    "question": "Ctrl + M shortcut is used in Microsoft Word to:",
+    "option1": "Increase Right Indent",
+    "option2": "Close Document",
+    "option3": "New Document",
+    "option4": "Increase Left Indent",
+    "correct": "Increase Left Indent",
+    "explanation": "Ctrl+M indents the whole paragraph from the left; Ctrl+Shift+M decreases it. Ctrl+N makes a new document and Ctrl+W closes one — the classic trap options."
+  },
+  {
+    "question": "Which shortcut key makes selected text Bold in MS Word?",
+    "option1": "Ctrl + L",
+    "option2": "Ctrl + B",
+    "option3": "Alt + B",
+    "option4": "Ctrl + D",
+    "correct": "Ctrl + B",
+    "explanation": "Ctrl+B toggles bold (B = Bold). Ctrl+D opens the Font dialog box, Ctrl+L left-aligns text. Ctrl+I is italic and Ctrl+U underline."
+  },
+  {
+    "question": "Which shortcut centers the selected paragraph in MS Word?",
+    "option1": "Ctrl + E",
+    "option2": "Ctrl + J",
+    "option3": "Ctrl + C",
+    "option4": "Ctrl + R",
+    "correct": "Ctrl + E",
+    "explanation": "Ctrl+E centers text (C was taken by Copy, so E). Ctrl+J justifies, Ctrl+R right-aligns, Ctrl+L left-aligns. Ctrl+C copies."
+  },
+  {
+    "question": "Which shortcut applies Justify alignment in MS Word?",
+    "option1": "Ctrl + G",
+    "option2": "Ctrl + J",
+    "option3": "Ctrl + E",
+    "option4": "Ctrl + U",
+    "correct": "Ctrl + J",
+    "explanation": "Ctrl+J stretches lines to align both margins (justify). Ctrl+E centers, Ctrl+U underlines, Ctrl+G opens Go To."
+  },
+  {
+    "question": "Which shortcut inserts a Page Break in MS Word?",
+    "option1": "Alt + Enter",
+    "option2": "Shift + Enter",
+    "option3": "Ctrl + Enter",
+    "option4": "Ctrl + Space",
+    "correct": "Ctrl + Enter",
+    "explanation": "Ctrl+Enter starts a new page instantly. Shift+Enter inserts a soft line break (same paragraph), Alt+Enter repeats/edits — commonly confused pair."
+  },
+  {
+    "question": "Which function key starts Spelling and Grammar check in MS Word?",
+    "option1": "F5",
+    "option2": "F4",
+    "option3": "F7",
+    "option4": "F12",
+    "correct": "F7",
+    "explanation": "F7 runs the spell checker (Shift+F7 opens Thesaurus). F5 opens Go To, F4 repeats the last action, F12 opens Save As."
+  },
+  {
+    "question": "Which function key opens the Save As dialog in MS Word?",
+    "option1": "F9",
+    "option2": "F10",
+    "option3": "F2",
+    "option4": "F12",
+    "correct": "F12",
+    "explanation": "F12 opens Save As (save with new name/location), while Ctrl+S saves the existing file. F2 renames files in Windows, F9 updates fields in Word."
+  },
+  {
+    "question": "Which shortcut moves the cursor to the beginning of the document in MS Word?",
+    "option1": "Ctrl + End",
+    "option2": "Ctrl + Home",
+    "option3": "Alt + Home",
+    "option4": "Shift + Home",
+    "correct": "Ctrl + Home",
+    "explanation": "Ctrl+Home jumps to the very start of the document; Ctrl+End jumps to the very end. Shift+Home only selects to the start of the current LINE."
+  },
+  {
+    "question": "Which shortcut creates a New blank document in MS Word?",
+    "option1": "Ctrl + O",
+    "option2": "Ctrl + M",
+    "option3": "Ctrl + W",
+    "option4": "Ctrl + N",
+    "correct": "Ctrl + N",
+    "explanation": "Ctrl+N = New document, Ctrl+O = Open existing file, Ctrl+W = close document, Ctrl+M = indent. Learn N/O/W as a set."
+  },
+  {
+    "question": "Which shortcut closes the current document in MS Word?",
+    "option1": "Ctrl + W",
+    "option2": "Alt + F4",
+    "option3": "Ctrl + S",
+    "option4": "Ctrl + N",
+    "correct": "Ctrl + W",
+    "explanation": "Ctrl+W closes the current document window. Alt+F4 closes the whole application; Ctrl+N opens new, Ctrl+S saves."
+  },
+  {
+    "question": "Which shortcut applies Double line spacing in MS Word?",
+    "option1": "Ctrl + 2",
+    "option2": "Ctrl + 5",
+    "option3": "Ctrl + 1",
+    "option4": "Ctrl + D",
+    "correct": "Ctrl + 2",
+    "explanation": "Ctrl+1 = single spacing, Ctrl+2 = double, Ctrl+5 = 1.5 spacing. Ctrl+D opens the Font dialog — a frequent distractor."
+  },
+  {
+    "question": "Which shortcut applies Subscript in MS Word (e.g., H2O)?",
+    "option1": "Ctrl + Shift + =",
+    "option2": "Ctrl + -",
+    "option3": "Alt + =",
+    "option4": "Ctrl + =",
+    "correct": "Ctrl + =",
+    "explanation": "Ctrl+= makes subscript (lowered text); Ctrl+Shift+= makes superscript (raised text, e.g., X²). The Shift key is the only difference — a classic exam trap."
+  },
+  {
+    "question": "Which shortcut opens the Thesaurus in MS Word?",
+    "option1": "F7",
+    "option2": "Shift + F7",
+    "option3": "Ctrl + F7",
+    "option4": "Alt + F7",
+    "correct": "Shift + F7",
+    "explanation": "Shift+F7 opens the Thesaurus for synonyms/antonyms. Plain F7 runs spell check — remember: Shift adds the 'word meanings' layer."
+  },
+  {
+    "question": "What is the default font in MS Word 2007 and later?",
+    "option1": "Calibri",
+    "option2": "Tahoma",
+    "option3": "Times New Roman",
+    "option4": "Arial",
+    "correct": "Calibri",
+    "explanation": "Calibri 11pt replaced Times New Roman 12pt as the default from Office 2007 onward. Times New Roman was the default in Word 2003 and earlier."
+  },
+  {
+    "question": "What is the shortcut key to find text or a number in MS Excel?",
+    "option1": "Ctrl + P",
+    "option2": "Ctrl + G",
+    "option3": "Ctrl + H",
+    "option4": "Ctrl + F",
+    "correct": "Ctrl + F",
+    "explanation": "Ctrl+F = Find, Ctrl+H = Find & Replace, Ctrl+G = Go To a specific cell, Ctrl+P = Print. F for Find is the memory hook."
+  },
+  {
+    "question": "Which shortcut inserts a new worksheet in Excel?",
+    "option1": "Ctrl + F11",
+    "option2": "Alt + F4",
+    "option3": "Shift + F11",
+    "option4": "Shift + F10",
+    "correct": "Shift + F11",
+    "explanation": "Shift+F11 (or Alt+Shift+F1) inserts a new worksheet. Shift+F10 opens the right-click context menu — only one key different, the standard trap."
+  },
+  {
+    "question": "Which Excel component is used to enter and edit formulas?",
+    "option1": "Formula Bar",
+    "option2": "Title Bar",
+    "option3": "Status Bar",
+    "option4": "Name Box",
+    "correct": "Formula Bar",
+    "explanation": "The Formula Bar displays/edits the contents and formulas of the active cell. The Name Box (left of it) shows the cell address like A1; Status Bar shows sums/averages at the bottom."
+  },
+  {
+    "question": "Which formula calculates the total of cells B2 to B10 in Excel?",
+    "option1": "=COUNT(B2:B10)",
+    "option2": "=TOTAL(B2:B10)",
+    "option3": "=SUM(B2:B10)",
+    "option4": "=ADD(B2:B10)",
+    "correct": "=SUM(B2:B10)",
+    "explanation": "SUM is Excel's built-in addition function; TOTAL and ADD do not exist in Excel. COUNT counts numeric entries instead of adding them."
+  },
+  {
+    "question": "Every formula in Excel must begin with which symbol?",
+    "option1": "+ (plus sign)",
+    "option2": "# (hash sign)",
+    "option3": "@ (at sign)",
+    "option4": "= (equal sign)",
+    "correct": "= (equal sign)",
+    "explanation": "The = sign tells Excel the cell contains a formula, not plain text. Without it, 'SUM(A1:A5)' is treated as a literal string."
+  },
+  {
+    "question": "Which function key edits the contents of the active cell in Excel?",
+    "option1": "F11",
+    "option2": "F5",
+    "option3": "F2",
+    "option4": "F4",
+    "correct": "F2",
+    "explanation": "F2 places the cursor inside the cell for editing. F4 toggles absolute references ($A$1), F5 opens Go To, F11 creates a chart sheet."
+  },
+  {
+    "question": "Which key toggles absolute cell references (adds $ signs) in an Excel formula?",
+    "option1": "F4",
+    "option2": "F2",
+    "option3": "F6",
+    "option4": "F9",
+    "correct": "F4",
+    "explanation": "Pressing F4 while editing a reference cycles A1 → $A$1 → A$1 → $A1. Absolute references stay fixed when the formula is copied to other cells."
+  },
+  {
+    "question": "Which shortcut inserts the current date in an Excel cell?",
+    "option1": "Ctrl + T",
+    "option2": "Ctrl + ;",
+    "option3": "Ctrl + :",
+    "option4": "Ctrl + D",
+    "correct": "Ctrl + ;",
+    "explanation": "Ctrl+; (semicolon) inserts today's date as a static value. Ctrl+Shift+; inserts the current time. Unlike TODAY(), the shortcut value does not auto-update."
+  },
+  {
+    "question": "The intersection of a row and a column in Excel is called:",
+    "option1": "Cell",
+    "option2": "Range",
+    "option3": "Sheet",
+    "option4": "Table",
+    "correct": "Cell",
+    "explanation": "A cell is the single box where a row and column meet, addressed as ColumnRow (e.g., B5). A range is a group of cells; a sheet holds all cells."
+  },
+  {
+    "question": "How many columns are there in a modern Excel worksheet (2007+)?",
+    "option1": "1,024",
+    "option2": "256 (up to IV)",
+    "option3": "16,384 (up to XFD)",
+    "option4": "65,536",
+    "correct": "16,384 (up to XFD)",
+    "explanation": "Excel 2007+ has 16,384 columns ending at XFD and 1,048,576 rows. Old Excel 2003 had only 256 columns (IV) and 65,536 rows — the top distractors."
+  },
+  {
+    "question": "Which Excel function counts only the cells containing numbers?",
+    "option1": "COUNTBLANK",
+    "option2": "COUNT",
+    "option3": "COUNTA",
+    "option4": "SUM",
+    "correct": "COUNT",
+    "explanation": "COUNT counts numeric cells only; COUNTA counts all non-empty cells (text included); COUNTBLANK counts empty cells; SUM adds values."
+  },
+  {
+    "question": "Which shortcut moves to the next worksheet in Excel?",
+    "option1": "Ctrl + Page Up",
+    "option2": "Ctrl + Tab",
+    "option3": "Ctrl + Page Down",
+    "option4": "Alt + Page Down",
+    "correct": "Ctrl + Page Down",
+    "explanation": "Ctrl+Page Down goes to the next sheet, Ctrl+Page Up to the previous one. Ctrl+Tab switches between open workbooks, not sheets."
+  },
+  {
+    "question": "ICT stands for:",
+    "option1": "International Computer Technology",
+    "option2": "Internal Communication Tool",
+    "option3": "International Communication Technology",
+    "option4": "Information and Communication Technology",
+    "correct": "Information and Communication Technology",
+    "explanation": "ICT covers all technologies for collecting, storing, processing, and communicating information — computers, phones, internet, and networks."
+  },
+  {
+    "question": "What does UML stand for in software engineering?",
+    "option1": "User Modeling Language",
+    "option2": "United Machine Language",
+    "option3": "Universal Modeling Language",
+    "option4": "Unified Modeling Language",
+    "correct": "Unified Modeling Language",
+    "explanation": "UML = Unified Modeling Language, used to visualize and document software designs via Class, Use Case, Sequence, and Activity diagrams. 'Universal' is the near-miss trap."
+  },
+  {
+    "question": "LAN stands for:",
+    "option1": "Logical Area Network",
+    "option2": "Large Area Network",
+    "option3": "Local Area Network",
+    "option4": "Limited Area Network",
+    "correct": "Local Area Network",
+    "explanation": "LAN connects devices in a small area (home, office, lab) with high speed. MAN covers a city; WAN covers countries/continents."
+  },
+  {
+    "question": "What does SDLC stand for?",
+    "option1": "System Development Life Cycle",
+    "option2": "Software Development Life Cycle",
+    "option3": "System Design Life Cycle",
+    "option4": "Software Design Life Cycle",
+    "correct": "Software Development Life Cycle",
+    "explanation": "SDLC is the structured process of building software: Requirements → Design → Implementation → Testing → Deployment → Maintenance."
+  },
+  {
+    "question": "WMA stands for:",
+    "option1": "Windows Media Audio",
+    "option2": "Windows Music Adapter",
+    "option3": "Web Music Access",
+    "option4": "Wireless Media Application",
+    "correct": "Windows Media Audio",
+    "explanation": "WMA is Microsoft's digital audio file format, a competitor to MP3. The .wma extension identifies these audio files."
+  },
+  {
+    "question": "SIM stands for:",
+    "option1": "Single In-line Module",
+    "option2": "Single In-line Memory",
+    "option3": "Subscriber Internet Module",
+    "option4": "Subscriber Identity Module",
+    "correct": "Subscriber Identity Module",
+    "explanation": "A SIM securely stores the subscriber's identity to access a mobile network. First SIM made in 1991 in Munich by Giesecke+Devrient. PIN = Personal Identification Number."
+  },
+  {
+    "question": "HDMI stands for:",
+    "option1": "High-Definition Multimedia Interface",
+    "option2": "High-Definition Multimedia Input",
+    "option3": "High-Definition Multichip Interconnect",
+    "option4": "High-Density Multichip Interconnect",
+    "correct": "High-Definition Multimedia Interface",
+    "explanation": "HDMI is a proprietary audio/video interface transmitting uncompressed digital video and audio over one cable. 'Input' vs 'Interface' is the standard trap."
+  },
+  {
+    "question": "PNG stands for:",
+    "option1": "Public Network Graphics",
+    "option2": "Private Network Graphics",
+    "option3": "Printed Network Graphics",
+    "option4": "Portable Network Graphics",
+    "correct": "Portable Network Graphics",
+    "explanation": "PNG is a raster image format with LOSSLESS compression and transparent background support — ideal for web logos and graphics."
+  },
+  {
+    "question": "RAM stands for:",
+    "option1": "Read And Memorize",
+    "option2": "Random Access Memory",
+    "option3": "Random Available Memory",
+    "option4": "Read Access Memory",
+    "correct": "Random Access Memory",
+    "explanation": "RAM is volatile working memory the CPU reads/writes randomly at high speed. 'Read Access' is the trap — reading-only describes ROM, not RAM."
+  },
+  {
+    "question": "USB stands for:",
+    "option1": "Universal Serial Bus",
+    "option2": "United Serial Bus",
+    "option3": "Universal System Bus",
+    "option4": "Uniform Standard Bus",
+    "correct": "Universal Serial Bus",
+    "explanation": "USB is the standard interface for connecting peripherals (mouse, keyboard, flash drives). It supports hot-plugging and supplies power to devices."
+  },
+  {
+    "question": "HTTP stands for:",
+    "option1": "HyperText Transmission Protocol",
+    "option2": "High Transfer Text Protocol",
+    "option3": "HyperText Transfer Protocol",
+    "option4": "Hyperlink Text Transfer Process",
+    "correct": "HyperText Transfer Protocol",
+    "explanation": "HTTP is the protocol browsers and web servers use to exchange web pages. HTTPS adds TLS encryption (S = Secure). 'Transmission' vs 'Transfer' is the trap."
+  },
+  {
+    "question": "FTP stands for:",
+    "option1": "Folder Transfer Program",
+    "option2": "File Transfer Protocol",
+    "option3": "File Transmission Protocol",
+    "option4": "Fast Transfer Protocol",
+    "correct": "File Transfer Protocol",
+    "explanation": "FTP transfers files between client and server over a network, using ports 20 (data) and 21 (control). It supports upload and download."
+  },
+  {
+    "question": "HTML stands for:",
+    "option1": "HyperText Machine Language",
+    "option2": "HighText Markup Language",
+    "option3": "Hyperlink Text Making Language",
+    "option4": "HyperText Markup Language",
+    "correct": "HyperText Markup Language",
+    "explanation": "HTML is the MARKUP language (tags like <p>, <h1>) that structures web pages. It is not a programming language — it defines structure, not logic."
+  },
+  {
+    "question": "URL stands for:",
+    "option1": "Uniform Resource Locator",
+    "option2": "Uniform Reference Link",
+    "option3": "Universal Resource Locator",
+    "option4": "Universal Resource Link",
+    "correct": "Uniform Resource Locator",
+    "explanation": "A URL is the complete address of a resource on the web (protocol + domain + path). 'Universal' instead of 'Uniform' is the most common wrong option."
+  },
+  {
+    "question": "WAN stands for:",
+    "option1": "Wide Area Network",
+    "option2": "Wired Area Network",
+    "option3": "Wireless Area Network",
+    "option4": "Whole Area Network",
+    "correct": "Wide Area Network",
+    "explanation": "WAN spans large geography (cities, countries, continents). The Internet is the largest WAN. LAN = small area, MAN = one city."
+  },
+  {
+    "question": "Which network type covers a single city or metropolitan area?",
+    "option1": "PAN",
+    "option2": "LAN",
+    "option3": "MAN",
+    "option4": "WAN",
+    "correct": "MAN",
+    "explanation": "MAN (Metropolitan Area Network) covers a city — e.g., a city-wide cable network. LAN = building/campus, WAN = country+, PAN = personal devices around one person."
+  },
+  {
+    "question": "Which device connects different networks and forwards data packets between them?",
+    "option1": "Hub",
+    "option2": "Router",
+    "option3": "Switch",
+    "option4": "Repeater",
+    "correct": "Router",
+    "explanation": "A router works at Layer 3 (Network) using IP addresses to route packets BETWEEN networks. A switch connects devices WITHIN one LAN; a hub blindly broadcasts; a repeater only amplifies signals."
+  },
+  {
+    "question": "How many layers are in the OSI reference model?",
+    "option1": "6",
+    "option2": "5",
+    "option3": "7",
+    "option4": "4",
+    "correct": "7",
+    "explanation": "OSI has 7 layers: Physical, Data Link, Network, Transport, Session, Presentation, Application (mnemonic: Please Do Not Throw Sausage Pizza Away). TCP/IP model has 4."
+  },
+  {
+    "question": "An IPv4 address consists of how many bits?",
+    "option1": "128 bits",
+    "option2": "64 bits",
+    "option3": "32 bits",
+    "option4": "16 bits",
+    "correct": "32 bits",
+    "explanation": "IPv4 = 32 bits, written as four octets (e.g., 192.168.1.1), giving ~4.3 billion addresses. IPv6 = 128 bits, created because IPv4 addresses ran out."
+  },
+  {
+    "question": "An IPv6 address consists of how many bits?",
+    "option1": "64 bits",
+    "option2": "32 bits",
+    "option3": "256 bits",
+    "option4": "128 bits",
+    "correct": "128 bits",
+    "explanation": "IPv6 = 128 bits in hexadecimal groups (e.g., 2001:0db8::1), providing a virtually unlimited address space to replace exhausted 32-bit IPv4."
+  },
+  {
+    "question": "Which port number does HTTPS use by default?",
+    "option1": "21",
+    "option2": "25",
+    "option3": "443",
+    "option4": "80",
+    "correct": "443",
+    "explanation": "HTTPS (encrypted web traffic) uses port 443; plain HTTP uses 80; FTP uses 21; SMTP (email sending) uses 25. These four ports are the most tested."
+  },
+  {
+    "question": "Which transmission medium offers the highest data transfer speed?",
+    "option1": "Twisted pair cable",
+    "option2": "Fiber optic cable",
+    "option3": "Copper telephone line",
+    "option4": "Coaxial cable",
+    "correct": "Fiber optic cable",
+    "explanation": "Fiber optics carry data as light pulses through glass — fastest, longest distance, immune to electromagnetic interference. Copper media (coax/twisted pair) are slower and interference-prone."
+  },
+  {
+    "question": "In which network topology are all devices connected to a central hub or switch?",
+    "option1": "Bus topology",
+    "option2": "Mesh topology",
+    "option3": "Ring topology",
+    "option4": "Star topology",
+    "correct": "Star topology",
+    "explanation": "Star: every node links to a central device (easy to manage; hub failure kills the network). Bus: one shared backbone cable. Ring: closed loop. Mesh: every node connects to every other."
+  },
+  {
+    "question": "Which security system monitors and filters incoming/outgoing network traffic?",
+    "option1": "Firewall",
+    "option2": "Modem",
+    "option3": "Antivirus",
+    "option4": "Router",
+    "correct": "Firewall",
+    "explanation": "A firewall enforces rules to block unauthorized traffic between networks (hardware or software). Antivirus cleans malware on the device itself — different jobs, common confusion."
+  }
+]

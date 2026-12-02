@@ -1,0 +1,452 @@
+[
+  {
+    "question": "Email stands for:",
+    "option1": "Electronic Mail",
+    "option2": "Express Mail",
+    "option3": "Electric Mail",
+    "option4": "Easy Mail",
+    "correct": "Electronic Mail",
+    "explanation": "Email = Electronic Mail: digital messages sent over the internet. An address has two parts separated by @: the prefix (user) and the domain (e.g., mail.com)."
+  },
+  {
+    "question": "What is another name for Junk Email?",
+    "option1": "Spat",
+    "option2": "Spoof",
+    "option3": "Spam",
+    "option4": "Spill",
+    "correct": "Spam",
+    "explanation": "Spam = unsolicited commercial email sent in bulk without permission. Spoofing is DIFFERENT: pretending to be another sender. Email services use spam filters to block junk automatically."
+  },
+  {
+    "question": "What is the purpose of BCC in an email client like MS Outlook?",
+    "option1": "Block unwanted emails",
+    "option2": "Hide the recipient list from other recipients",
+    "option3": "Send an email without a subject",
+    "option4": "Attach a file to the email",
+    "correct": "Hide the recipient list from other recipients",
+    "explanation": "BCC = Blind Carbon Copy. BCC recipients receive the mail, but To/CC recipients cannot see them. CC (Carbon Copy) is visible to everyone — the blind/visible pair is the exam trap."
+  },
+  {
+    "question": "The first network that initiated the Internet was:",
+    "option1": "Inet",
+    "option2": "NSFNET",
+    "option3": "ARPANET",
+    "option4": "Vnet",
+    "correct": "ARPANET",
+    "explanation": "ARPANET (Advanced Research Projects Agency Network) was launched by the US DoD; first message sent 29 October 1969. It adopted TCP/IP on 1 January 1983 — the Internet's official birthday."
+  },
+  {
+    "question": "ARPANET, the precursor of the Internet, was launched in which year?",
+    "option1": "1991",
+    "option2": "1969",
+    "option3": "1975",
+    "option4": "1983",
+    "correct": "1969",
+    "explanation": "1969 = ARPANET launch. Distractor years are real milestones: 1983 = TCP/IP adoption, 1991 = WWW public release. Knowing which event belongs to which year is the actual test."
+  },
+  {
+    "question": "Which symbol separates the username from the domain in an email address?",
+    "option1": "#",
+    "option2": "&",
+    "option3": "%",
+    "option4": "@",
+    "correct": "@",
+    "explanation": "The @ ('at') symbol divides user@domain (e.g., ali@gmail.com). Ray Tomlinson chose @ in 1971 precisely because it could never appear inside a person's name."
+  },
+  {
+    "question": "Who sent the first network email in 1971?",
+    "option1": "Vint Cerf",
+    "option2": "Bill Gates",
+    "option3": "Tim Berners-Lee",
+    "option4": "Ray Tomlinson",
+    "correct": "Ray Tomlinson",
+    "explanation": "Ray Tomlinson sent the first ARPANET email in 1971 and introduced the @ symbol. Berners-Lee made the WWW (1989), Cerf made TCP/IP — three different 'internet fathers', one classic confusion set."
+  },
+  {
+    "question": "SMTP stands for:",
+    "option1": "Simple Message Transfer Protocol",
+    "option2": "Standard Mail Transfer Protocol",
+    "option3": "Simple Mail Transfer Protocol",
+    "option4": "Simple Mail Transmission Process",
+    "correct": "Simple Mail Transfer Protocol",
+    "explanation": "SMTP SENDS outgoing email from client to server (port 25). POP3/IMAP RECEIVE email. 'Message' vs 'Mail' is the near-miss trap — remember: SMTP pushes mail OUT."
+  },
+  {
+    "question": "POP3 stands for:",
+    "option1": "Post Office Protocol version 3",
+    "option2": "Public Office Protocol version 3",
+    "option3": "Post Online Protocol version 3",
+    "option4": "Private Office Protocol version 3",
+    "correct": "Post Office Protocol version 3",
+    "explanation": "POP3 downloads incoming email from the server to your device (then usually deletes it from server). IMAP is the alternative that keeps mail synced on the server across devices."
+  },
+  {
+    "question": "DNS stands for:",
+    "option1": "Domain Network Service",
+    "option2": "Data Name Server",
+    "option3": "Domain Name System",
+    "option4": "Digital Name System",
+    "correct": "Domain Name System",
+    "explanation": "DNS translates human-friendly domain names (google.com) into machine IP addresses — the 'phonebook of the Internet'. Without DNS you would type numbers instead of website names."
+  },
+  {
+    "question": "ISP stands for:",
+    "option1": "Internet Security Provider",
+    "option2": "Internet System Provider",
+    "option3": "Internal Service Protocol",
+    "option4": "Internet Service Provider",
+    "correct": "Internet Service Provider",
+    "explanation": "An ISP (e.g., PTCL, Jazz, Nayatel) sells you access to the Internet and assigns your IP address. 'Security' instead of 'Service' is the standard swap trap."
+  },
+  {
+    "question": "VPN stands for:",
+    "option1": "Virtual Protected Node",
+    "option2": "Virtual Private Network",
+    "option3": "Virtual Public Network",
+    "option4": "Verified Private Network",
+    "correct": "Virtual Private Network",
+    "explanation": "A VPN creates an encrypted tunnel over a public network, hiding your traffic and IP — used for secure remote access to office networks. 'Public' instead of 'Private' flips the whole meaning."
+  },
+  {
+    "question": "In exam terminology, Wi-Fi stands for:",
+    "option1": "Wireless Fidelity",
+    "option2": "Wide Fidelity",
+    "option3": "Wired Fidelity",
+    "option4": "Wireless Field",
+    "correct": "Wireless Fidelity",
+    "explanation": "Wi-Fi is popularly expanded as Wireless Fidelity (the standard answer key). It is a wireless LAN technology based on IEEE 802.11 standards. Strictly, 'Wi-Fi' is a brand name — but tests use Wireless Fidelity."
+  },
+  {
+    "question": "Who is known as the Father of the Internet (co-designer of TCP/IP)?",
+    "option1": "Vint Cerf",
+    "option2": "Charles Babbage",
+    "option3": "Ray Tomlinson",
+    "option4": "Tim Berners-Lee",
+    "correct": "Vint Cerf",
+    "explanation": "Vint Cerf, with Bob Kahn, designed TCP/IP — the Internet's core protocols. Berners-Lee invented the WWW, which RUNS ON the Internet. Internet ≠ WWW is the key distinction."
+  },
+  {
+    "question": "One Megabyte (MB) is equal to:",
+    "option1": "1024 Bytes",
+    "option2": "1024 Bits",
+    "option3": "1024 Gigabytes",
+    "option4": "1024 Kilobytes",
+    "correct": "1024 Kilobytes",
+    "explanation": "1 MB = 1024 KB = 1,048,576 bytes. The chain: 1024 B = 1 KB → 1024 KB = 1 MB → 1024 MB = 1 GB → 1024 GB = 1 TB. GB is the unit ABOVE MB, not below."
+  },
+  {
+    "question": "Which device is a common example of half-duplex communication?",
+    "option1": "Walkie-talkie",
+    "option2": "Telephone",
+    "option3": "Television",
+    "option4": "Radio broadcasting",
+    "correct": "Walkie-talkie",
+    "explanation": "Half-duplex: both directions but ONE at a time (walkie-talkie — 'over'). Telephone = full-duplex (both speak simultaneously). Radio/TV = simplex (one-way only). The three modes are always tested together."
+  },
+  {
+    "question": "Which of the following is an example of cloud storage services?",
+    "option1": "Skype and Internet Explorer",
+    "option2": "Google Drive and Dropbox",
+    "option3": "Mozilla Firefox and Chrome",
+    "option4": "Windows and Linux",
+    "correct": "Google Drive and Dropbox",
+    "explanation": "Cloud storage keeps files on remote servers accessed via internet (Google Drive, Dropbox, OneDrive). Skype is communication; browsers and OSes are not storage services. Amazon, Microsoft, Google are the biggest cloud providers."
+  },
+  {
+    "question": "VoIP stands for:",
+    "option1": "Voice over Internet Protocol",
+    "option2": "Virtual over Internet Protocol",
+    "option3": "Voice on Internal Protocol",
+    "option4": "Video over Internet Protocol",
+    "correct": "Voice over Internet Protocol",
+    "explanation": "VoIP carries phone calls over the Internet instead of phone lines (WhatsApp calls, Zoom, Skype audio). 'Video' instead of 'Voice' is the first-letter trap."
+  },
+  {
+    "question": "NCCIA stands for:",
+    "option1": "Network Cyber Crime Investigation Authority",
+    "option2": "National Computer Crime Investigation Agency",
+    "option3": "National Cyber Crime Intelligence Authority",
+    "option4": "National Cyber Crime Investigation Agency",
+    "correct": "National Cyber Crime Investigation Agency",
+    "explanation": "NCCIA is Pakistan's dedicated cybercrime agency (established 2025 under the Interior Ministry), taking over cybercrime investigation from the FIA Cybercrime Wing under the PECA Amendment Act 2025."
+  },
+  {
+    "question": "Pakistan's main law dealing with cybercrimes is:",
+    "option1": "Cyber Security Act 2021",
+    "option2": "PECA 2002",
+    "option3": "PECA 2016",
+    "option4": "Electronic Crimes Ordinance 2007",
+    "correct": "PECA 2016",
+    "explanation": "PECA = Prevention of Electronic Crimes Act 2016. It criminalizes unauthorized access, cyberstalking, online fraud, and hate speech; amended in 2025 (which also created NCCIA). The 2002/2007 options reference the older Electronic Transactions Ordinance era."
+  },
+  {
+    "question": "FIA stands for:",
+    "option1": "Federal Investigation Authority",
+    "option2": "Federal Intelligence Agency",
+    "option3": "Federal Inquiry Authority",
+    "option4": "Federal Investigation Agency",
+    "correct": "Federal Investigation Agency",
+    "explanation": "FIA (Federal Investigation Agency) works under the Interior Ministry, handling immigration, anti-corruption, and — until NCCIA's creation — cybercrime. 'Intelligence' vs 'Investigation' is the classic swap (Intelligence = IB/ISI)."
+  },
+  {
+    "question": "Fraudulent emails/websites that imitate legitimate ones to steal passwords and card details are called:",
+    "option1": "Phishing",
+    "option2": "Spamming",
+    "option3": "Hacking",
+    "option4": "Spoofing only",
+    "correct": "Phishing",
+    "explanation": "Phishing lures victims into revealing credentials via fake login pages/emails. Spam is bulk junk mail (not necessarily theft); spoofing is impersonation, which phishing USES as a technique. Phishing = the theft-by-deception package."
+  },
+  {
+    "question": "Which malware encrypts a victim's files and demands payment to unlock them?",
+    "option1": "Adware",
+    "option2": "Spyware",
+    "option3": "Ransomware",
+    "option4": "Trojan",
+    "correct": "Ransomware",
+    "explanation": "Ransomware locks/encrypts data and demands ransom (often cryptocurrency) — e.g., WannaCry (2017). Spyware spies silently; adware pushes ads; Trojans disguise themselves but don't necessarily demand money."
+  },
+  {
+    "question": "DDoS stands for:",
+    "option1": "Digital Denial of System",
+    "option2": "Distributed Denial of Service",
+    "option3": "Distributed Data of Service",
+    "option4": "Direct Denial of Service",
+    "correct": "Distributed Denial of Service",
+    "explanation": "A DDoS attack floods a server with traffic from MANY compromised machines (botnet) so real users cannot access it. Plain DoS comes from one source; 'Distributed' = many attackers."
+  },
+  {
+    "question": "Malware that disguises itself as legitimate/useful software is called:",
+    "option1": "Virus",
+    "option2": "Trojan Horse",
+    "option3": "Worm",
+    "option4": "Spyware",
+    "correct": "Trojan Horse",
+    "explanation": "A Trojan looks harmless (free game, crack) but carries a malicious payload — named after the Greek wooden horse. Unlike viruses/worms, Trojans do NOT self-replicate; they rely on tricking you into running them."
+  },
+  {
+    "question": "Software that secretly monitors and reports a user's activity is called:",
+    "option1": "Shareware",
+    "option2": "Adware",
+    "option3": "Spyware",
+    "option4": "Firmware",
+    "correct": "Spyware",
+    "explanation": "Spyware silently collects browsing habits, keystrokes, and credentials and sends them to third parties. Adware's goal is showing ads; shareware is legitimate trial software — different purposes, similar-sounding names."
+  },
+  {
+    "question": "Which encryption standard is currently recommended for securing Wi-Fi networks?",
+    "option1": "WPA",
+    "option2": "WEP",
+    "option3": "WPS",
+    "option4": "WPA3",
+    "correct": "WPA3",
+    "explanation": "WPA3 (2018) is the latest, strongest Wi-Fi security using SAE. WEP is obsolete and easily cracked; WPA is outdated; WPS is a setup feature, NOT an encryption standard — the odd-one-out trap."
+  },
+  {
+    "question": "CAPTCHA stands for:",
+    "option1": "Completely Automated Public Turing test to tell Computers and Humans Apart",
+    "option2": "Computer Automated Public Turing test for Human Access",
+    "option3": "Completely Automated Private Turing test to tell Computers and Humans Apart",
+    "option4": "Completely Automatic Public Test to Check Humans And Computers",
+    "correct": "Completely Automated Public Turing test to tell Computers and Humans Apart",
+    "explanation": "CAPTCHA is a challenge-response test proving you are human, not a bot — named after the Turing Test. Note 'Public' (not Private) and 'to tell Computers and Humans Apart' — the exact wording is what exams check."
+  },
+  {
+    "question": "OTP stands for:",
+    "option1": "One-Time Protocol",
+    "option2": "One-Time Pin",
+    "option3": "One-Time Password",
+    "option4": "Online Transfer Password",
+    "correct": "One-Time Password",
+    "explanation": "An OTP is a single-use code (usually 4–6 digits, valid ~minutes) sent by SMS/app for verification. It is a 'something you have' factor in two-factor authentication (2FA)."
+  },
+  {
+    "question": "SSL stands for:",
+    "option1": "Secure System Layer",
+    "option2": "Secure Sockets Layer",
+    "option3": "Secure Sockets Link",
+    "option4": "Standard Sockets Layer",
+    "correct": "Secure Sockets Layer",
+    "explanation": "SSL encrypts the link between browser and server (the padlock in HTTPS). Modern sites use its successor TLS, but exams still ask SSL. It prevents eavesdropping on passwords/card numbers in transit."
+  },
+  {
+    "question": "Who are the founders of Google?",
+    "option1": "Steve Jobs and Steve Wozniak",
+    "option2": "Jack Dorsey and Biz Stone",
+    "option3": "Larry Page and Sergey Brin",
+    "option4": "Bill Gates and Paul Allen",
+    "correct": "Larry Page and Sergey Brin",
+    "explanation": "Larry Page & Sergey Brin founded Google on 4 September 1998 (Stanford PhD project). Gates/Allen = Microsoft, Jobs/Wozniak = Apple, Dorsey/Stone = Twitter — the founder-pairs are cross-tested."
+  },
+  {
+    "question": "Google was officially founded in which year?",
+    "option1": "2000",
+    "option2": "1997",
+    "option3": "1998",
+    "option4": "1996",
+    "correct": "1998",
+    "explanation": "Google: founded 4 September 1998; the search engine itself ran from 1997 (the trap year). Its parent company Alphabet Inc. was created later in 2015."
+  },
+  {
+    "question": "The parent organization of Google is:",
+    "option1": "Microsoft",
+    "option2": "Alphabet Inc.",
+    "option3": "Meta Platforms",
+    "option4": "Amazon",
+    "correct": "Alphabet Inc.",
+    "explanation": "Alphabet Inc. (2015) is Google's holding parent. Meta is Facebook/Instagram/WhatsApp's parent — mixing up the two tech umbrellas is the standard trap."
+  },
+  {
+    "question": "Who founded Facebook in 2004?",
+    "option1": "Larry Page",
+    "option2": "Mark Zuckerberg",
+    "option3": "Jack Dorsey",
+    "option4": "Jan Koum",
+    "correct": "Mark Zuckerberg",
+    "explanation": "Zuckerberg launched Facebook from Harvard in February 2004. Dorsey = Twitter (2006), Koum = WhatsApp (2009). Facebook's parent company was renamed Meta Platforms in 2021."
+  },
+  {
+    "question": "YouTube was launched in which year?",
+    "option1": "2006",
+    "option2": "2004",
+    "option3": "2005",
+    "option4": "2008",
+    "correct": "2005",
+    "explanation": "YouTube launched February 2005 (founders: Chad Hurley, Steve Chen, Jawed Karim). Google ACQUIRED it in 2006 for $1.65 billion — 'launch year' vs 'acquisition year' is the exam trap."
+  },
+  {
+    "question": "Microsoft Corporation was founded by:",
+    "option1": "Bill Gates alone",
+    "option2": "Bill Gates and Paul Allen",
+    "option3": "Larry Page and Sergey Brin",
+    "option4": "Steve Jobs and Steve Wozniak",
+    "correct": "Bill Gates and Paul Allen",
+    "explanation": "Gates AND Allen founded Microsoft on 4 April 1975 in Albuquerque, New Mexico. 'Bill Gates alone' is the trap — Paul Allen co-founded it. Jobs/Wozniak founded Apple in 1976, one year later."
+  },
+  {
+    "question": "Facebook and Instagram are both owned by which company?",
+    "option1": "Twitter Inc.",
+    "option2": "Meta Platforms",
+    "option3": "Alphabet Inc.",
+    "option4": "Microsoft",
+    "correct": "Meta Platforms",
+    "explanation": "Meta Platforms owns Facebook, Instagram, and WhatsApp (Instagram bought 2012, WhatsApp 2014 for $19 billion). Alphabet owns Google/YouTube — the two umbrellas are always cross-tested."
+  },
+  {
+    "question": "SMS stands for:",
+    "option1": "Short Mail Service",
+    "option2": "Standard Message System",
+    "option3": "Simple Message Service",
+    "option4": "Short Message Service",
+    "correct": "Short Message Service",
+    "explanation": "SMS = Short Message Service, limited to 160 characters per text. First SMS ('Merry Christmas') sent in 1992. MMS (Multimedia Messaging Service) adds pictures/audio."
+  },
+  {
+    "question": "Which shortcut starts a PowerPoint presentation from the BEGINNING?",
+    "option1": "F4",
+    "option2": "Ctrl + F5",
+    "option3": "F5",
+    "option4": "F1",
+    "correct": "F5",
+    "explanation": "F5 starts the slideshow from slide 1. Same F5 key refreshes a browser — context decides the function. Ctrl+N makes a new presentation, Ctrl+S saves it."
+  },
+  {
+    "question": "In MS PowerPoint, which key starts the slideshow from the CURRENT slide?",
+    "option1": "Alt + F5",
+    "option2": "F5",
+    "option3": "Shift + F5",
+    "option4": "Ctrl + F5",
+    "correct": "Shift + F5",
+    "explanation": "Shift+F5 resumes from the slide you are on; plain F5 restarts from the beginning. The Shift key is the only difference — the most repeated PowerPoint shortcut pair."
+  },
+  {
+    "question": "Which shortcut inserts a NEW SLIDE in the current PowerPoint presentation?",
+    "option1": "Ctrl + S",
+    "option2": "Ctrl + N",
+    "option3": "Ctrl + D",
+    "option4": "Ctrl + M",
+    "correct": "Ctrl + M",
+    "explanation": "Ctrl+M = new SLIDE; Ctrl+N = new PRESENTATION. Cross-app trap: the SAME Ctrl+M in MS Word increases left indent. Examiners love this Word-vs-PowerPoint switch."
+  },
+  {
+    "question": "What is the use of 'Custom Slide Show' in PowerPoint?",
+    "option1": "To create a new presentation",
+    "option2": "To show selected slides in a specific order",
+    "option3": "To add animations",
+    "option4": "To change slide colors",
+    "correct": "To show selected slides in a specific order",
+    "explanation": "Custom Slide Show presents a chosen subset/order of existing slides for a particular audience — without duplicating or deleting slides. One file, many tailored shows."
+  },
+  {
+    "question": "SmartArt can be added in PowerPoint through which tab?",
+    "option1": "Insert",
+    "option2": "View",
+    "option3": "Design",
+    "option4": "Home",
+    "correct": "Insert",
+    "explanation": "Insert → SmartArt adds ready-made visual diagrams (processes, hierarchies, cycles). The Design tab handles themes; Home handles basic formatting — Insert is where all objects enter a slide."
+  },
+  {
+    "question": "Which of the following is NOT a PowerPoint view?",
+    "option1": "Slide Sorter View",
+    "option2": "Presentation View",
+    "option3": "Slide Show View",
+    "option4": "Outline View",
+    "correct": "Presentation View",
+    "explanation": "Real PowerPoint views: Normal, Slide Sorter, Outline, Reading, Slide Show. 'Presentation View' does not exist — it just SOUNDS right next to Slide Show View, which is the trap."
+  },
+  {
+    "question": "The default view in MS PowerPoint is:",
+    "option1": "Slide Sorter View",
+    "option2": "Normal View",
+    "option3": "Slide Show View",
+    "option4": "Outline View",
+    "correct": "Normal View",
+    "explanation": "Normal View (slide + thumbnails + notes pane) is the default editing view. Slide Sorter shows all slides as thumbnails for reordering; Slide Show is the full-screen presentation mode."
+  },
+  {
+    "question": "DBMS stands for:",
+    "option1": "Database Monitoring System",
+    "option2": "Data Backup Management System",
+    "option3": "Database Management System",
+    "option4": "Digital Base Management System",
+    "correct": "Database Management System",
+    "explanation": "A DBMS is software that stores, organizes, retrieves, and secures structured data (e.g., MySQL, Oracle, MS Access). It sits between users/applications and the raw database files."
+  },
+  {
+    "question": "SQL stands for:",
+    "option1": "Standard Query Logic",
+    "option2": "Structured Query Language",
+    "option3": "Structured Question Language",
+    "option4": "Simple Query Language",
+    "correct": "Structured Query Language",
+    "explanation": "SQL is the language for querying and managing relational databases (SELECT, INSERT, UPDATE, DELETE). 'Simple' instead of 'Structured' is the most common wrong option."
+  },
+  {
+    "question": "In a database table, a Primary Key is used to:",
+    "option1": "Encrypt the table",
+    "option2": "Uniquely identify each record",
+    "option3": "Link two tables",
+    "option4": "Sort records alphabetically",
+    "correct": "Uniquely identify each record",
+    "explanation": "A primary key must be UNIQUE and NOT NULL (e.g., CNIC number, roll number). Linking two tables is the FOREIGN key's job — primary vs foreign is the most-tested database pair."
+  },
+  {
+    "question": "In a database table, a ROW represents a:",
+    "option1": "Attribute",
+    "option2": "Record",
+    "option3": "Field",
+    "option4": "Query",
+    "correct": "Record",
+    "explanation": "Row = Record = one complete entry (e.g., one student's full data). Column = Field/Attribute = one property (e.g., name). Row/column ↔ record/field mapping is asked in every operator test."
+  },
+  {
+    "question": "Microsoft Access is best classified as a:",
+    "option1": "Spreadsheet program",
+    "option2": "Presentation program",
+    "option3": "Word processor",
+    "option4": "Relational Database Management System (RDBMS)",
+    "correct": "Relational Database Management System (RDBMS)",
+    "explanation": "MS Access stores data in related TABLES (rows/columns) with keys linking them — hence RDBMS. Excel is the spreadsheet; Access is the database. Confusing the two Office apps is the classic trap."
+  }
+]

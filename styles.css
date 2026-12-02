@@ -3999,6 +3999,10 @@ html[data-theme="dark"] .mp-paper-title {
   gap: 20px;
 }
 
+.hub-cards-grid.subject-wise-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
 button.quiz-tile.hub-main-card {
   width: 100%;
   min-height: 184px;
@@ -4312,12 +4316,30 @@ html[data-theme="dark"] .qa-v-badge {
 }
 
 @media (max-width: 900px) {
-  .hub-cards-grid {
+  .hub-cards-grid,
+  .hub-cards-grid.subject-wise-grid {
     grid-template-columns: 1fr;
   }
   button.quiz-tile.hub-main-card {
     min-height: 170px;
   }
+}
+
+.subject-empty-state {
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px dashed var(--apple-border);
+  background: var(--apple-card-nested);
+  color: var(--apple-secondary-label);
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+html[data-theme="dark"] .subject-empty-state {
+  border-color: #2e3645;
+  background: var(--apple-card-nested);
+  color: #94a3b8;
 }
 
 /* ============================================================================
