@@ -1,0 +1,452 @@
+[
+  {
+    "question": "What is the size of an 'int' data type in standard C++ on most modern architectures?",
+    "option_1": "2 bytes",
+    "option_2": "4 bytes",
+    "option_3": "8 bytes",
+    "option_4": "1 byte",
+    "correct": "option_2",
+    "explanation": "In standard C++, the size of an 'int' is typically 4 bytes (32 bits) on most modern 32-bit and 64-bit systems."
+  },
+  {
+    "question": "Which operator is used for logical AND in C++?",
+    "option_1": "&",
+    "option_2": "&&&",
+    "option_3": "AND",
+    "option_4": "&&",
+    "correct": "option_4",
+    "explanation": "The '&&' operator is the logical AND operator in C++, used to combine two boolean conditions."
+  },
+  {
+    "question": "What is the result of the expression 5 % 2 in C++?",
+    "option_1": "1",
+    "option_2": "2.5",
+    "option_3": "2",
+    "option_4": "0",
+    "correct": "option_1",
+    "explanation": "The '%' operator is the modulo operator, which returns the remainder of the division. 5 divided by 2 is 2 with a remainder of 1."
+  },
+  {
+    "question": "Which loop checks its condition at the end of the loop body?",
+    "option_1": "for loop",
+    "option_2": "while loop",
+    "option_3": "do-while loop",
+    "option_4": "foreach loop",
+    "correct": "option_3",
+    "explanation": "The do-while loop evaluates its condition at the bottom of the loop, guaranteeing that the loop body executes at least once."
+  },
+  {
+    "question": "In C++, default parameter values in a function must be specified from:",
+    "option_1": "Left to right",
+    "option_2": "Middle to outside",
+    "option_3": "Random order",
+    "option_4": "Right to left",
+    "correct": "option_4",
+    "explanation": "Default arguments must be added from the rightmost parameter to the left. You cannot have a default parameter before a non-default parameter."
+  },
+  {
+    "question": "In C++, what is the index of the first element in an array?",
+    "option_1": "1",
+    "option_2": "0",
+    "option_3": "-1",
+    "option_4": "Depends on the array size",
+    "correct": "option_2",
+    "explanation": "Array indexing in C++ (and most programming languages) starts at 0. The first element is accessed using index 0."
+  },
+  {
+    "question": "What does a pointer variable store?",
+    "option_1": "The value of a variable",
+    "option_2": "The name of a variable",
+    "option_3": "The memory address of a variable",
+    "option_4": "The data type of a variable",
+    "correct": "option_3",
+    "explanation": "A pointer is a special variable that stores the memory address of another variable as its value."
+  },
+  {
+    "question": "Which of the following is NOT a valid fundamental data type in C++?",
+    "option_1": "real",
+    "option_2": "float",
+    "option_3": "double",
+    "option_4": "char",
+    "correct": "option_1",
+    "explanation": "C++ has 'float' and 'double' for floating-point numbers, but 'real' is not a valid keyword or data type in standard C++."
+  },
+  {
+    "question": "A function prototype in C++ must end with which symbol?",
+    "option_1": "Semicolon (;)",
+    "option_2": "Colon (:)",
+    "option_3": "Comma (,)",
+    "option_4": "Period (.)",
+    "correct": "option_1",
+    "explanation": "A function prototype is a declaration that tells the compiler about the function's name, return type, and parameters, and it must end with a semicolon."
+  },
+  {
+    "question": "Which of the following operators CANNOT be overloaded in C++?",
+    "option_1": "+",
+    "option_2": "==",
+    "option_3": "[]",
+    "option_4": ":: (Scope Resolution)",
+    "correct": "option_4",
+    "explanation": "The scope resolution operator (::), along with sizeof, . (member access), and .* (pointer-to-member access), cannot be overloaded."
+  },
+  {
+    "question": "What is the standard size of a 'char' data type in C++?",
+    "option_1": "2 bytes",
+    "option_2": "1 byte",
+    "option_3": "4 bytes",
+    "option_4": "8 bytes",
+    "correct": "option_2",
+    "explanation": "The C++ standard guarantees that the size of a 'char' is exactly 1 byte (8 bits), which is the smallest addressable unit of memory."
+  },
+  {
+    "question": "Which keyword is used to declare a constant variable in C++?",
+    "option_1": "constant",
+    "option_2": "final",
+    "option_3": "const",
+    "option_4": "static",
+    "correct": "option_3",
+    "explanation": "The 'const' keyword is used to declare variables whose values cannot be changed after initialization."
+  },
+  {
+    "question": "What is the primary function of the 'break' statement inside a loop?",
+    "option_1": "Skips the current iteration",
+    "option_2": "Restarts the loop",
+    "option_3": "Exits the loop immediately",
+    "option_4": "Pauses the loop execution",
+    "correct": "option_3",
+    "explanation": "The 'break' statement immediately terminates the innermost loop or switch statement in which it is placed."
+  },
+  {
+    "question": "Which symbol is used to pass an argument by reference in C++?",
+    "option_1": "&",
+    "option_2": "*",
+    "option_3": "#",
+    "option_4": "@",
+    "correct": "option_1",
+    "explanation": "The ampersand (&) is used in the function parameter list to indicate that the argument is passed by reference, allowing the function to modify the original variable."
+  },
+  {
+    "question": "Which operator is used for bitwise OR in C++?",
+    "option_1": "||",
+    "option_2": "^^",
+    "option_3": "&",
+    "option_4": "|",
+    "correct": "option_4",
+    "explanation": "The single pipe '|' is the bitwise OR operator, whereas '||' is the logical OR operator."
+  },
+  {
+    "question": "Which data type is used to store boolean values (true/false) in C++?",
+    "option_1": "int",
+    "option_2": "bool",
+    "option_3": "char",
+    "option_4": "bit",
+    "correct": "option_2",
+    "explanation": "The 'bool' data type is specifically designed to hold boolean values, which can be either true or false."
+  },
+  {
+    "question": "What will be the output of the statement: cout << \"Hello\\n\";",
+    "option_1": "Hello\\n",
+    "option_2": "Hello n",
+    "option_3": "Hello followed by a backslash",
+    "option_4": "Hello followed by a newline",
+    "correct": "option_4",
+    "explanation": "The escape sequence '\\n' represents a newline character, so it will print 'Hello' and move the cursor to the next line."
+  },
+  {
+    "question": "Which operator is used to access members of a structure or class through a pointer?",
+    "option_1": ".",
+    "option_2": "::",
+    "option_3": "->",
+    "option_4": "*",
+    "correct": "option_3",
+    "explanation": "The arrow operator (->) is used to access members of an object through a pointer to that object."
+  },
+  {
+    "question": "Which header file must be included to use 'cin' and 'cout' in C++?",
+    "option_1": "iostream",
+    "option_2": "conio.h",
+    "option_3": "stdio.h",
+    "option_4": "string",
+    "correct": "option_1",
+    "explanation": "The <iostream> header file contains the definitions for standard input and output streams like cin and cout."
+  },
+  {
+    "question": "What is the scope of a variable declared inside a block (e.g., inside a function or a loop)?",
+    "option_1": "Global scope",
+    "option_2": "Limited to that specific block",
+    "option_3": "Accessible in the entire file",
+    "option_4": "Accessible in all derived classes",
+    "correct": "option_2",
+    "explanation": "Variables declared inside a block have block scope (local scope) and are only accessible within that specific block."
+  },
+  {
+    "question": "What does OOP stand for?",
+    "option_1": "Object-Oriented Protocol",
+    "option_2": "Object-Oriented Programming",
+    "option_3": "Operator-Oriented Programming",
+    "option_4": "Object-Optimized Process",
+    "correct": "option_2",
+    "explanation": "OOP stands for Object-Oriented Programming, a paradigm based on the concept of 'objects' containing data and code."
+  },
+  {
+    "question": "Which of the following is NOT one of the four main pillars of OOP?",
+    "option_1": "Encapsulation",
+    "option_2": "Inheritance",
+    "option_3": "Abstraction",
+    "option_4": "Compilation",
+    "correct": "option_4",
+    "explanation": "The four pillars of OOP are Encapsulation, Abstraction, Inheritance, and Polymorphism. Compilation is a separate process."
+  },
+  {
+    "question": "In OOP, a blueprint or template for creating objects is called a:",
+    "option_1": "Function",
+    "option_2": "Variable",
+    "option_3": "Class",
+    "option_4": "Module",
+    "correct": "option_3",
+    "explanation": "A class is a blueprint or template that defines the variables and methods common to all objects of a certain kind."
+  },
+  {
+    "question": "A constructor must have the same name as the:",
+    "option_1": "Class",
+    "option_2": "Object",
+    "option_3": "Function",
+    "option_4": "File",
+    "correct": "option_1",
+    "explanation": "A constructor is a special member function whose name is exactly the same as the class name."
+  },
+  {
+    "question": "Which symbol is used to define a destructor in C++?",
+    "option_1": "~",
+    "option_2": "#",
+    "option_3": "@",
+    "option_4": "&",
+    "correct": "option_1",
+    "explanation": "A destructor is defined with a tilde (~) followed by the class name (e.g., ~ClassName())."
+  },
+  {
+    "question": "How many constructors can a single class have in C++?",
+    "option_1": "Only one",
+    "option_2": "Maximum two",
+    "option_3": "Multiple (Overloaded)",
+    "option_4": "None",
+    "correct": "option_3",
+    "explanation": "A class can have multiple constructors as long as they have different parameter lists (constructor overloading)."
+  },
+  {
+    "question": "What is the default access modifier for members of a 'class' in C++?",
+    "option_1": "public",
+    "option_2": "protected",
+    "option_3": "friend",
+    "option_4": "private",
+    "correct": "option_4",
+    "explanation": "If no access specifier is provided, members of a 'class' are 'private' by default. (Note: For a 'struct', it is 'public')."
+  },
+  {
+    "question": "What does the 'static' keyword mean when applied to a class member?",
+    "option_1": "It cannot be modified",
+    "option_2": "It belongs to the class itself, not to any specific object",
+    "option_3": "It is automatically deleted",
+    "option_4": "It can only be accessed by derived classes",
+    "correct": "option_2",
+    "explanation": "Static members belong to the class as a whole rather than to individual objects, meaning they are shared among all instances of the class."
+  },
+  {
+    "question": "Function overloading is an example of which type of polymorphism?",
+    "option_1": "Runtime polymorphism",
+    "option_2": "Dynamic polymorphism",
+    "option_3": "Compile-time polymorphism",
+    "option_4": "Execution-time polymorphism",
+    "correct": "option_3",
+    "explanation": "Function overloading is resolved at compile time, making it a form of compile-time (or static) polymorphism."
+  },
+  {
+    "question": "Method overriding in C++ strictly requires which concept?",
+    "option_1": "Encapsulation",
+    "option_2": "Inheritance",
+    "option_3": "Abstraction",
+    "option_4": "Static binding",
+    "correct": "option_2",
+    "explanation": "Method overriding requires inheritance, as it involves a derived class providing a specific implementation for a method already defined in its base class."
+  },
+  {
+    "question": "Which OOP concept allows code reusability by creating new classes from existing ones?",
+    "option_1": "Inheritance",
+    "option_2": "Encapsulation",
+    "option_3": "Polymorphism",
+    "option_4": "Abstraction",
+    "correct": "option_1",
+    "explanation": "Inheritance allows a new class (derived class) to inherit the properties and methods of an existing class (base class), promoting code reusability."
+  },
+  {
+    "question": "Which pillar of OOP is primarily responsible for hiding the internal state and requiring interaction through methods?",
+    "option_1": "Inheritance",
+    "option_2": "Polymorphism",
+    "option_3": "Abstraction",
+    "option_4": "Encapsulation",
+    "correct": "option_4",
+    "explanation": "Encapsulation bundles data and methods together and restricts direct access to some of the object's components, hiding the internal state."
+  },
+  {
+    "question": "For a class to be considered 'abstract' in C++, it must contain:",
+    "option_1": "Only static members",
+    "option_2": "A private constructor",
+    "option_3": "No member functions",
+    "option_4": "At least one pure virtual function",
+    "correct": "option_4",
+    "explanation": "An abstract class is a class that contains at least one pure virtual function and cannot be instantiated directly."
+  },
+  {
+    "question": "The 'this' pointer in C++ points to:",
+    "option_1": "The current object",
+    "option_2": "The base class",
+    "option_3": "The parent object",
+    "option_4": "The main function",
+    "correct": "option_1",
+    "explanation": "The 'this' pointer is an implicit pointer available inside all non-static member functions, pointing to the object that invoked the function."
+  },
+  {
+    "question": "What is a 'friend' function in C++?",
+    "option_1": "A static member function",
+    "option_2": "A non-member function that has access to private and protected members of a class",
+    "option_3": "A function that can only be called by derived classes",
+    "option_4": "A function that overrides a virtual function",
+    "correct": "option_2",
+    "explanation": "A friend function is not a member of the class, but it is granted special permission to access all private and protected members of that class."
+  },
+  {
+    "question": "Which operator is known as the scope resolution operator in C++?",
+    "option_1": "->",
+    "option_2": ".",
+    "option_3": "::",
+    "option_4": "*",
+    "correct": "option_3",
+    "explanation": "The :: operator is used to define functions outside a class or to access global variables when there is a local variable with the same name."
+  },
+  {
+    "question": "Can a constructor in C++ be declared as 'virtual'?",
+    "option_1": "Yes, always",
+    "option_2": "No, never",
+    "option_3": "Only if it has parameters",
+    "option_4": "Only in abstract classes",
+    "correct": "option_2",
+    "explanation": "Constructors cannot be virtual because when a constructor is executed, the object is not yet fully created, and the vtable (virtual table) is not initialized."
+  },
+  {
+    "question": "Can a destructor in C++ be declared as 'virtual'?",
+    "option_1": "No, it causes compilation errors",
+    "option_2": "Only if the class has no base class",
+    "option_3": "Only if it is a pure virtual destructor",
+    "option_4": "Yes, and it is highly recommended for base classes",
+    "correct": "option_4",
+    "explanation": "Destructors can and should be declared virtual in base classes to ensure that the destructors of derived classes are called properly when an object is deleted through a base class pointer."
+  },
+  {
+    "question": "Which of the following is true regarding static member functions?",
+    "option_1": "They can access non-static members directly",
+    "option_2": "They require an object to be called",
+    "option_3": "They can only access static data members and other static functions",
+    "option_4": "They cannot be called using the class name",
+    "correct": "option_3",
+    "explanation": "Static member functions do not have a 'this' pointer, so they can only access static members of the class, not non-static instance variables."
+  },
+  {
+    "question": "What is the return type of a constructor?",
+    "option_1": "It does not have any return type",
+    "option_2": "void",
+    "option_3": "int",
+    "option_4": "The class type itself",
+    "correct": "option_1",
+    "explanation": "Constructors do not have a return type, not even void. They automatically return the newly created object instance."
+  },
+  {
+    "question": "Which OOP concept allows 'one interface, multiple methods'?",
+    "option_1": "Polymorphism",
+    "option_2": "Encapsulation",
+    "option_3": "Inheritance",
+    "option_4": "Abstraction",
+    "correct": "option_1",
+    "explanation": "Polymorphism allows objects to be treated as instances of their parent class rather than their actual class, enabling one interface to represent different underlying forms (methods)."
+  },
+  {
+    "question": "Which access specifier allows members to be accessed within the same class and by derived classes, but not from outside?",
+    "option_1": "public",
+    "option_2": "private",
+    "option_3": "protected",
+    "option_4": "internal",
+    "correct": "option_3",
+    "explanation": "The 'protected' modifier restricts access to the class itself and its subclasses, hiding the members from the outside world."
+  },
+  {
+    "question": "Which keyword is used in C++11 to prevent a class from being inherited?",
+    "option_1": "sealed",
+    "option_2": "final",
+    "option_3": "const",
+    "option_4": "static",
+    "correct": "option_2",
+    "explanation": "The 'final' specifier, when applied to a class, prevents any other class from inheriting from it."
+  },
+  {
+    "question": "Which of the following is the correct syntax for a pure virtual function?",
+    "option_1": "virtual void func() {}",
+    "option_2": "void func() = 0;",
+    "option_3": "abstract void func();",
+    "option_4": "virtual void func() = 0;",
+    "correct": "option_4",
+    "explanation": "A pure virtual function is declared by assigning = 0 in the declaration, and it must be preceded by the 'virtual' keyword."
+  },
+  {
+    "question": "What is the size of an empty class (a class with no data members) in C++?",
+    "option_1": "0 bytes",
+    "option_2": "4 bytes",
+    "option_3": "1 byte",
+    "option_4": "8 bytes",
+    "correct": "option_3",
+    "explanation": "To ensure that two different objects have different memory addresses, the C++ standard mandates that an empty class must have a size of at least 1 byte."
+  },
+  {
+    "question": "Which of the following is NOT an access modifier in C++?",
+    "option_1": "friend",
+    "option_2": "public",
+    "option_3": "private",
+    "option_4": "protected",
+    "correct": "option_1",
+    "explanation": "'friend' is a keyword used to grant access privileges to non-member functions or other classes, but it is not an access specifier like public, private, or protected."
+  },
+  {
+    "question": "Operator overloading and function overloading are examples of:",
+    "option_1": "Runtime polymorphism",
+    "option_2": "Dynamic binding",
+    "option_3": "Late binding",
+    "option_4": "Compile-time polymorphism",
+    "correct": "option_4",
+    "explanation": "Both operator and function overloading are resolved by the compiler during compilation, making them forms of compile-time (static) polymorphism."
+  },
+  {
+    "question": "Which of the following is strictly required to achieve runtime polymorphism in C++?",
+    "option_1": "Function overloading",
+    "option_2": "Virtual functions",
+    "option_3": "Friend functions",
+    "option_4": "Static members",
+    "correct": "option_2",
+    "explanation": "Runtime (dynamic) polymorphism is achieved through virtual functions and inheritance, allowing the exact function to be called to be determined at runtime."
+  },
+  {
+    "question": "If a class contains a pure virtual function, it becomes a(n):",
+    "option_1": "Final class",
+    "option_2": "Static class",
+    "option_3": "Abstract class",
+    "option_4": "Friend class",
+    "correct": "option_3",
+    "explanation": "A class with at least one pure virtual function is an abstract class and cannot be instantiated directly."
+  },
+  {
+    "question": "Which of the following is true about destructors in C++?",
+    "option_1": "They cannot be overloaded",
+    "option_2": "They can have parameters",
+    "option_3": "They return an integer value",
+    "option_4": "They must be called manually by the user",
+    "correct": "option_1",
+    "explanation": "A class can only have one destructor. It takes no parameters, returns nothing, and is called automatically when the object is destroyed."
+  }
+]

@@ -31,6 +31,15 @@ const DATA_URLS = {
   "computer-02": "Computer/set-02.json",
   "computer-03": "Computer/set-03.json",
   "computer-04": "Computer/set-04.json",
+  "computer-05": "Computer/set-05.json",
+  "computer-06": "Computer/set-06.json",
+  "computer-07": "Computer/set-07.json",
+  "computer-08": "Computer/set-08.json",
+  "computer-09": "Computer/set-09.json",
+  "computer-10": "Computer/set-10.json",
+  "computer-11": "Computer/set-11.json",
+  "computer-12": "Computer/set-12.json",
+  "computer-13": "Computer/set-13.json",
 };
 
 const state = {
@@ -201,6 +210,15 @@ function normalizeQuiz(subject, rawData) {
     "computer-02": "Computer — Set 02",
     "computer-03": "Computer — Set 03",
     "computer-04": "Computer — Set 04",
+    "computer-05": "Computer — Set 05",
+    "computer-06": "Computer — Set 06",
+    "computer-07": "Computer — Set 07",
+    "computer-08": "Computer — Set 08",
+    "computer-09": "Computer — Set 09",
+    "computer-10": "Computer — Set 10",
+    "computer-11": "Computer — Set 11",
+    "computer-12": "Computer — Set 12",
+    "computer-13": "Computer — Set 13",
   };
   const topics = {
     geography: "Geography of Pakistan",
@@ -231,6 +249,15 @@ function normalizeQuiz(subject, rawData) {
     "computer-02": "Computer · Set 02",
     "computer-03": "Computer · Set 03",
     "computer-04": "Computer · Set 04",
+    "computer-05": "Computer · Set 05",
+    "computer-06": "Computer · Set 06",
+    "computer-07": "Computer · Set 07",
+    "computer-08": "Computer · Set 08",
+    "computer-09": "Computer · Set 09",
+    "computer-10": "Computer · Set 10",
+    "computer-11": "Computer · Set 11",
+    "computer-12": "Computer · Set 12",
+    "computer-13": "Computer · Set 13",
   };
   const items = Array.isArray(rawData) ? rawData : [];
   return {
@@ -243,17 +270,28 @@ function normalizeQuiz(subject, rawData) {
       if (!options) {
         const letters = ["A", "B", "C", "D"];
         options = {};
+        const keyMap = {};
         letters.forEach((letter, optionIndex) => {
-          const value = question[`option${optionIndex + 1}`];
-          if (value !== undefined) options[letter] = value;
+          const idx = optionIndex + 1;
+          const value = question[`option${idx}`] ?? question[`option_${idx}`];
+          if (value !== undefined) {
+            options[letter] = value;
+            keyMap[`option${idx}`] = letter;
+            keyMap[`option_${idx}`] = letter;
+          }
         });
-        const matchedEntry =
-          Object.entries(options).find(([, text]) => text === correct) ||
-          Object.entries(options).find(
-            ([, text]) => String(text).trim() === String(correct).trim()
-          );
-        if (matchedEntry) {
-          correct = matchedEntry[0];
+        const rawCorrect = String(correct ?? "").trim();
+        if (Object.prototype.hasOwnProperty.call(keyMap, rawCorrect)) {
+          correct = keyMap[rawCorrect];
+        } else {
+          const matchedEntry =
+            Object.entries(options).find(([, text]) => text === correct) ||
+            Object.entries(options).find(
+              ([, text]) => String(text).trim() === rawCorrect
+            );
+          if (matchedEntry) {
+            correct = matchedEntry[0];
+          }
         }
       }
 

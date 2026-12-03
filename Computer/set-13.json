@@ -1,0 +1,453 @@
+[
+  {
+    "question": "What does SDLC stand for in software engineering?",
+    "option_1": "System Design Life Cycle",
+    "option_2": "Software Development Life Cycle",
+    "option_3": "Software Debugging Life Cycle",
+    "option_4": "System Deployment Life Cycle",
+    "correct": "option_2",
+    "explanation": "SDLC stands for Software Development Life Cycle, a structured process used to design, develop, and test high-quality software."
+  },
+  {
+    "question": "Which SDLC model is characterized by sequential phases where each phase must be completed before the next begins?",
+    "option_1": "Waterfall Model",
+    "option_2": "Agile Model",
+    "option_3": "Spiral Model",
+    "option_4": "Iterative Model",
+    "correct": "option_1",
+    "explanation": "The Waterfall Model is a linear, sequential approach where each phase (requirements, design, implementation, testing, deployment) must be fully completed before the next begins."
+  },
+  {
+    "question": "What is the primary focus of the Agile methodology?",
+    "option_1": "Extensive upfront documentation",
+    "option_2": "Strict adherence to a fixed plan",
+    "option_3": "Iterative development and customer collaboration",
+    "option_4": "Eliminating all testing phases",
+    "correct": "option_3",
+    "explanation": "Agile focuses on iterative development, adaptability to change, and continuous collaboration with customers to deliver working software in short cycles (sprints)."
+  },
+  {
+    "question": "Which SDLC model is best known for its strong emphasis on risk analysis?",
+    "option_1": "Waterfall Model",
+    "option_2": "V-Model",
+    "option_3": "Agile Model",
+    "option_4": "Spiral Model",
+    "correct": "option_4",
+    "explanation": "The Spiral Model combines iterative development with the systematic, controlled aspects of the Waterfall model, with a heavy emphasis on risk analysis at each loop."
+  },
+  {
+    "question": "In which phase of the SDLC are the project requirements gathered and documented?",
+    "option_1": "Requirement Analysis",
+    "option_2": "System Design",
+    "option_3": "Implementation",
+    "option_4": "Maintenance",
+    "correct": "option_1",
+    "explanation": "Requirement Analysis is the phase where business needs are gathered, analyzed, and documented, typically resulting in a Software Requirements Specification (SRS)."
+  },
+  {
+    "question": "Which of the following is an example of a functional requirement?",
+    "option_1": "The system must load within 2 seconds",
+    "option_2": "The system shall calculate the total tax on an order",
+    "option_3": "The system must be available 99.9% of the time",
+    "option_4": "The system must be secure against SQL injection",
+    "correct": "option_2",
+    "explanation": "Functional requirements describe what the system should do (specific behaviors or functions), such as calculating tax."
+  },
+  {
+    "question": "Which of the following is an example of a non-functional requirement?",
+    "option_1": "The system shall allow users to reset their password",
+    "option_2": "The system must generate a monthly sales report",
+    "option_3": "The system must respond to user inputs within 200 milliseconds",
+    "option_4": "The system shall send an email confirmation after purchase",
+    "correct": "option_3",
+    "explanation": "Non-functional requirements describe how the system should perform (e.g., speed, reliability, security), not what specific functions it performs."
+  },
+  {
+    "question": "What is the primary purpose of Unit Testing?",
+    "option_1": "Testing the complete integrated system",
+    "option_2": "Testing the system from the end-user's perspective",
+    "option_3": "Testing the interaction between different modules",
+    "option_4": "Testing individual components or functions in isolation",
+    "correct": "option_4",
+    "explanation": "Unit testing focuses on verifying the smallest testable parts of an application (units or functions) in isolation to ensure they work correctly."
+  },
+  {
+    "question": "Which testing level focuses on verifying the interfaces and interactions between combined modules?",
+    "option_1": "Integration Testing",
+    "option_2": "Unit Testing",
+    "option_3": "System Testing",
+    "option_4": "Acceptance Testing",
+    "correct": "option_1",
+    "explanation": "Integration testing is performed after unit testing to ensure that different modules or services work together correctly."
+  },
+  {
+    "question": "System Testing is performed to:",
+    "option_1": "Test individual lines of code",
+    "option_2": "Test the complete and fully integrated software product",
+    "option_3": "Test only the database connections",
+    "option_4": "Test the software during the design phase",
+    "correct": "option_2",
+    "explanation": "System testing evaluates the complete, integrated system to verify that it meets the specified requirements as a whole."
+  },
+  {
+    "question": "Who primarily performs User Acceptance Testing (UAT)?",
+    "option_1": "Software Developers",
+    "option_2": "QA Engineers",
+    "option_3": "End Users or Clients",
+    "option_4": "System Architects",
+    "correct": "option_3",
+    "explanation": "UAT is the final phase of testing, performed by the actual end users or clients to verify that the system meets their business needs and is ready for deployment."
+
+  },
+  {
+    "question": "Black-box testing focuses on:",
+    "option_1": "The internal logic and code structure",
+    "option_2": "Code coverage and branch testing",
+    "option_3": "The programmer's coding style",
+    "option_4": "Inputs and outputs without knowing the internal code",
+    "correct": "option_4",
+    "explanation": "Black-box testing treats the software as a 'black box', examining functionality without any knowledge of internal implementation or code structure."
+  },
+  {
+    "question": "White-box testing requires knowledge of:",
+    "option_1": "The internal logic and code structure",
+    "option_2": "Only the user requirements",
+    "option_3": "The external hardware environment",
+    "option_4": "The end-user's workflow",
+    "correct": "option_1",
+    "explanation": "White-box testing (or clear-box testing) requires the tester to have full knowledge of the internal code, logic, and structure to design test cases."
+  },
+  {
+    "question": "Where is Alpha Testing typically conducted?",
+    "option_1": "At the client's site",
+    "option_2": "At the developer's site",
+    "option_3": "In a public production environment",
+    "option_4": "By independent third-party testers",
+    "correct": "option_2",
+    "explanation": "Alpha testing is a type of acceptance testing conducted at the developer's site by internal staff or a select group of users before beta testing."
+  },
+  {
+    "question": "Beta Testing is characterized by being conducted:",
+    "option_1": "In a controlled laboratory environment",
+    "option_2": "By the development team only",
+    "option_3": "At the client's site or in a real-world environment by end users",
+    "option_4": "Before any code is written",
+    "correct": "option_3",
+    "explanation": "Beta testing releases the software to a limited group of real-world end users in their own environments to gather feedback before the final release."
+  },
+  {
+    "question": "Corrective maintenance in software engineering refers to:",
+    "option_1": "Adding new features requested by users",
+    "option_2": "Updating software to work on a new operating system",
+    "option_3": "Improving system performance and maintainability",
+    "option_4": "Fixing bugs, errors, or defects discovered after deployment",
+    "correct": "option_4",
+    "explanation": "Corrective maintenance involves fixing bugs, errors, or defects discovered after the software has been deployed."
+  },
+  {
+    "question": "Adaptive maintenance is performed to:",
+    "option_1": "Adapt the software to a new environment, hardware, or OS",
+    "option_2": "Fix logical errors in the code",
+    "option_3": "Add new features to the software",
+    "option_4": "Prevent future software failures",
+    "correct": "option_1",
+    "explanation": "Adaptive maintenance modifies the software to keep it working in a changed or changing environment (e.g., a new OS update or new database)."
+  },
+  {
+    "question": "Perfective maintenance involves:",
+    "option_1": "Fixing critical security vulnerabilities",
+    "option_2": "Adding new features or improving system performance",
+    "option_3": "Migrating the software to the cloud",
+    "option_4": "Updating documentation only",
+    "correct": "option_2",
+    "explanation": "Perfective maintenance is done to enhance the software by adding new features, improving performance, or refining the user experience based on user feedback."
+  },
+  {
+    "question": "Preventive maintenance aims to:",
+    "option_1": "Fix bugs reported by users",
+    "option_2": "Adapt to new government regulations",
+    "option_3": "Prevent future problems and improve maintainability",
+    "option_4": "Increase the software's market price",
+    "correct": "option_3",
+    "explanation": "Preventive maintenance involves making changes to the software to prevent future errors, improve reliability, or make future maintenance easier (e.g., code refactoring)."
+  },
+  {
+    "question": "In computer science, Artificial Intelligence (AI) is best defined as:",
+    "option_1": "The study of computer hardware",
+    "option_2": "The process of compiling code",
+    "option_3": "The management of database systems",
+    "option_4": "The simulation of human intelligence by machines",
+    "correct": "option_4",
+    "explanation": "AI is the branch of computer science dedicated to creating systems capable of performing tasks that typically require human intelligence, such as reasoning and learning."
+  },
+  {
+    "question": "Machine Learning (ML) is best described as:",
+    "option_1": "Programming a computer with explicit, step-by-step rules",
+    "option_2": "The ability of a system to learn from data without being explicitly programmed",
+    "option_3": "The physical hardware used to run neural networks",
+    "option_4": "A method for compressing large datasets",
+    "correct": "option_1",
+    "explanation": "ML is a subset of AI where algorithms learn patterns and make decisions from data, rather than following rigid, explicitly programmed instructions."
+  },
+  {
+    "question": "Deep Learning (DL) is a specialized subset of Machine Learning that primarily uses:",
+    "option_1": "Decision trees and random forests",
+    "option_2": "Artificial Neural Networks with multiple hidden layers",
+    "option_3": "Linear regression models",
+    "option_4": "Rule-based expert systems",
+    "correct": "option_2",
+    "explanation": "Deep Learning utilizes artificial neural networks with many layers (hence 'deep') to model complex patterns in large amounts of data."
+  },
+  {
+    "question": "Supervised learning algorithms require which type of data?",
+    "option_1": "Unlabeled data",
+    "option_2": "Randomized data",
+    "option_3": "Labeled data (input-output pairs)",
+    "option_4": "Unstructured text only",
+    "correct": "option_3",
+    "explanation": "Supervised learning trains models on labeled datasets, meaning the input data is paired with the correct output (label) so the model can learn the mapping."
+  },
+  {
+    "question": "Unsupervised learning algorithms are used when the dataset is:",
+    "option_1": "Fully labeled",
+    "option_2": "Partially labeled",
+    "option_3": "Completely unlabeled",
+    "option_4": "Already classified",
+    "correct": "option_4",
+    "explanation": "Unsupervised learning deals with unlabeled data, where the algorithm must find hidden patterns, structures, or groupings without predefined correct answers."
+  },
+  {
+    "question": "Reinforcement Learning trains an agent to make decisions by using:",
+    "option_1": "Labeled datasets",
+    "option_2": "Rewards and penalties",
+    "option_3": "Cluster analysis",
+    "option_4": "Gradient descent only",
+    "correct": "option_1",
+    "explanation": "In Reinforcement Learning, an agent learns to behave in an environment by performing actions and receiving rewards or penalties, similar to trial and error."
+  },
+  {
+    "question": "In Machine Learning, a 'Classification' problem involves predicting:",
+    "option_1": "A continuous numerical value",
+    "option_2": "A discrete category or class",
+    "option_3": "The next word in a sentence",
+    "option_4": "The clustering of data points",
+    "correct": "option_2",
+    "explanation": "Classification predicts discrete, categorical labels (e.g., 'spam' or 'not spam', 'cat' or 'dog')."
+  },
+  {
+    "question": "In Machine Learning, a 'Regression' problem involves predicting:",
+    "option_1": "A discrete category",
+    "option_2": "A continuous numerical value",
+    "option_3": "A boolean true/false value",
+    "option_4": "A cluster ID",
+    "correct": "option_3",
+    "explanation": "Regression predicts continuous, quantitative values (e.g., predicting house prices, temperature, or stock market trends)."
+  },
+  {
+    "question": "Clustering is a classic example of which type of Machine Learning?",
+    "option_1": "Supervised Learning",
+    "option_2": "Reinforcement Learning",
+    "option_3": "Semi-supervised Learning",
+    "option_4": "Unsupervised Learning",
+    "correct": "option_4",
+    "explanation": "Clustering (like K-Means) groups similar data points together without any prior knowledge of the groups, making it an unsupervised learning task."
+  },
+  {
+    "question": "The K-Means algorithm is primarily used for:",
+    "option_1": "Clustering",
+    "option_2": "Classification",
+    "option_3": "Regression",
+    "option_4": "Dimensionality Reduction",
+    "correct": "option_1",
+    "explanation": "K-Means is a popular unsupervised learning algorithm used to partition a dataset into 'K' distinct, non-overlapping clusters."
+  },
+  {
+    "question": "A Decision Tree algorithm can be used for:",
+    "option_1": "Clustering only",
+    "option_2": "Both classification and regression",
+    "option_3": "Reinforcement learning only",
+    "option_4": "Data compression only",
+    "correct": "option_2",
+    "explanation": "Decision Trees are versatile supervised learning algorithms that can be used for both classification (CART) and regression tasks."
+  },
+  {
+    "question": "In a Machine Learning dataset, a 'Feature' refers to:",
+    "option_1": "The final output of the model",
+    "option_2": "The error rate of the model",
+    "option_3": "An input variable or attribute used to make predictions",
+    "option_4": "The hyperparameter of the algorithm",
+    "correct": "option_3",
+    "explanation": "Features (also called independent variables or predictors) are the individual measurable properties or characteristics of the data used as input for the model."
+  },
+  {
+    "question": "In a supervised learning dataset, a 'Label' refers to:",
+    "option_1": "The input variable",
+    "option_2": "The missing values",
+    "option_3": "The metadata",
+    "option_4": "The output variable or target to be predicted",
+    "correct": "option_4",
+    "explanation": "A label (or target variable) is the correct answer or output that the model is trying to predict based on the input features."
+  },
+  {
+    "question": "What is 'Overfitting' in Machine Learning?",
+    "option_1": "When a model learns the training data too well, including noise, and fails to generalize to new data",
+    "option_2": "When a model is too simple to capture the underlying pattern",
+    "option_3": "When the training dataset is too small",
+    "option_4": "When the model runs out of memory",
+    "correct": "option_1",
+    "explanation": "Overfitting occurs when a model memorizes the training data (including its noise and outliers) rather than learning the general pattern, leading to poor performance on unseen test data."
+  },
+  {
+    "question": "What is 'Underfitting' in Machine Learning?",
+    "option_1": "When a model performs perfectly on both training and test data",
+    "option_2": "When a model is too simple to capture the underlying pattern of the data",
+    "option_3": "When a model has too many parameters",
+    "option_4": "When the learning rate is too high",
+    "correct": "option_2",
+    "explanation": "Underfitting occurs when a model is too simple (e.g., using a linear model for non-linear data) and fails to capture the underlying trends, resulting in poor performance on both training and test data."
+  },
+  {
+    "question": "The primary purpose of a 'Training Dataset' is to:",
+    "option_1": "Evaluate the final model performance",
+    "option_2": "Tune the hyperparameters",
+    "option_3": "Teach the model by adjusting its internal weights and parameters",
+    "option_4": "Deploy the model to production",
+    "correct": "option_3",
+    "explanation": "The training dataset is used to fit the model, allowing the algorithm to learn the relationship between features and labels by adjusting its parameters."
+  },
+  {
+    "question": "The primary purpose of a 'Test Dataset' is to:",
+    "option_1": "Train the model",
+    "option_2": "Tune hyperparameters",
+    "option_3": "Evaluate the model's performance on unseen data",
+    "option_4": "Clean the data",
+    "correct": "option_4",
+    "explanation": "The test dataset is held out during training and is used only at the end to provide an unbiased evaluation of the final model's generalization ability."
+  },
+  {
+    "question": "The primary purpose of a 'Validation Dataset' is to:",
+    "option_1": "Tune hyperparameters and select the best model",
+    "option_2": "Train the model from scratch",
+    "option_3": "Provide the final unbiased performance metric",
+    "option_4": "Generate new synthetic data",
+    "correct": "option_1",
+    "explanation": "The validation dataset is used during training to tune hyperparameters and prevent overfitting, acting as a proxy for the test set during model development."
+  },
+  {
+    "question": "In the SDLC, a 'Feasibility Study' is conducted to determine:",
+    "option_1": "The final code structure",
+    "option_2": "If the project is technically, economically, and operationally viable",
+    "option_3": "The number of bugs in the system",
+    "option_4": "The user interface design",
+    "correct": "option_2",
+    "explanation": "A feasibility study assesses whether a proposed project is practical and viable in terms of technical resources, cost, and operational impact before development begins."
+  },
+  {
+    "question": "In software engineering, SRS stands for:",
+    "option_1": "System Resource Specification",
+    "option_2": "Software Review System",
+    "option_3": "Software Requirements Specification",
+    "option_4": "Standard Runtime System",
+    "correct": "option_3",
+    "explanation": "SRS (Software Requirements Specification) is a comprehensive document that describes the intended purpose, features, and requirements of the software to be developed."
+  },
+  {
+    "question": "What is the main purpose of Regression Testing?",
+    "option_1": "To test the software for the first time",
+    "option_2": "To test the user interface",
+    "option_3": "To test the database schema",
+    "option_4": "To ensure that new code changes have not broken existing functionality",
+    "correct": "option_4",
+    "explanation": "Regression testing is performed after modifications (like bug fixes or new features) to verify that the existing functionality of the software still works as expected."
+  },
+  {
+    "question": "Smoke Testing is also commonly known as:",
+    "option_1": "Build Verification Testing",
+    "option_2": "Acceptance Testing",
+    "option_3": "Performance Testing",
+    "option_4": "Security Testing",
+    "correct": "option_1",
+    "explanation": "Smoke testing is a preliminary, shallow test performed on a new build to verify that the critical functionalities work, ensuring the build is stable enough for further testing."
+  },
+  {
+    "question": "Alpha Testing is formally classified as a type of:",
+    "option_1": "Unit Testing",
+    "option_2": "Acceptance Testing",
+    "option_3": "Integration Testing",
+    "option_4": "Performance Testing",
+    "correct": "option_2",
+    "explanation": "Alpha testing is a form of Acceptance Testing conducted internally to validate that the software meets business requirements before it is released to external users."
+  },
+  {
+    "question": "Which of the following is NOT a recognized type of software maintenance?",
+    "option_1": "Corrective",
+    "option_2": "Adaptive",
+    "option_3": "Destructive",
+    "option_4": "Perfective",
+    "correct": "option_3",
+    "explanation": "The four recognized types of software maintenance are Corrective, Adaptive, Perfective, and Preventive. 'Destructive' is not a valid maintenance category."
+  },
+  {
+    "question": "In Machine Learning, a 'model' is best described as:",
+    "option_1": "The raw input data",
+    "option_2": "The hardware used for training",
+    "option_3": "The user interface of the application",
+    "option_4": "The mathematical representation learned from data to make predictions",
+    "correct": "option_4",
+    "explanation": "An ML model is the output of the training process, representing the learned patterns and mathematical relationships between features and labels."
+  },
+  {
+    "question": "Which of the following algorithms is primarily used for supervised regression tasks?",
+    "option_1": "Linear Regression",
+    "option_2": "K-Means",
+    "option_3": "Apriori",
+    "option_4": "DBSCAN",
+    "correct": "option_1",
+    "explanation": "Linear Regression is a fundamental supervised learning algorithm used to model the relationship between a dependent continuous variable and one or more independent variables."
+  },
+  {
+    "question": "Which of the following algorithms is primarily used for supervised classification tasks?",
+    "option_1": "Principal Component Analysis (PCA)",
+    "option_2": "Logistic Regression",
+    "option_3": "K-Means Clustering",
+    "option_4": "Apriori Algorithm",
+    "correct": "option_2",
+    "explanation": "Despite its name, Logistic Regression is a supervised classification algorithm used to predict the probability of a categorical dependent variable (e.g., 0 or 1)."
+  },
+  {
+    "question": "Dimensionality reduction techniques like PCA (Principal Component Analysis) are examples of:",
+    "option_1": "Supervised Learning",
+    "option_2": "Reinforcement Learning",
+    "option_3": "Unsupervised Learning",
+    "option_4": "Semi-supervised Learning",
+    "correct": "option_3",
+    "explanation": "PCA is an unsupervised learning technique used to reduce the number of features in a dataset while preserving as much variance (information) as possible."
+  },
+  {
+    "question": "In Deep Learning, what does the term 'Epoch' refer to?",
+    "option_1": "A single forward and backward pass of one training example",
+    "option_2": "One complete pass of the entire training dataset through the neural network",
+    "option_3": "The final testing phase of the model",
+    "option_4": "The process of initializing weights",
+    "correct": "option_4",
+    "explanation": "An epoch is one full cycle through the entire training dataset. A model may require many epochs to learn the underlying patterns effectively."
+  },
+  {
+    "question": "What is the main goal of 'Regularization' (e.g., L1/L2) in Machine Learning?",
+    "option_1": "To increase the training speed",
+    "option_2": "To prevent overfitting by adding a penalty for complexity",
+    "option_3": "To increase the size of the dataset",
+    "option_4": "To eliminate the need for a test set",
+    "correct": "option_1",
+    "explanation": "Regularization techniques add a penalty term to the loss function to discourage the model from becoming too complex, thereby reducing overfitting and improving generalization."
+  },
+  {
+    "question": "Which of the following metrics is most commonly used to evaluate a classification model?",
+    "option_1": "Mean Squared Error (MSE)",
+    "option_2": "Accuracy or F1-Score",
+    "option_3": "R-squared (R²)",
+    "option_4": "Mean Absolute Error (MAE)",
+    "correct": "option_3",
+    "explanation": "Accuracy, Precision, Recall, and F1-Score are standard metrics for evaluating classification models, whereas MSE, MAE, and R² are used for regression models."
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "question": "Which OSI layer is responsible for MAC (Media Access Control) addressing?",
+    "option_1": "Network Layer",
+    "option_2": "Data Link Layer",
+    "option_3": "Physical Layer",
+    "option_4": "Transport Layer",
+    "correct": "option_2",
+    "explanation": "The Data Link Layer (Layer 2) is responsible for node-to-node data transfer and uses MAC addresses to identify devices on the same local network."
+  },
+  {
+    "question": "Which Linux command is used to search for a file by name within a directory hierarchy?",
+    "option_1": "grep",
+    "option_2": "search",
+    "option_3": "find",
+    "option_4": "locate",
+    "correct": "option_3",
+    "explanation": "The 'find' command is used to search for files and directories in a directory hierarchy based on various criteria, including name."
+  },
+  {
+    "question": "In the context of deadlock, what does the 'No Preemption' condition mean?",
+    "option_1": "Resources can be forcibly taken from a process",
+    "option_2": "Resources cannot be forcibly taken from a process holding them",
+    "option_3": "Processes do not need resources to execute",
+    "option_4": "All processes share resources equally",
+    "correct": "option_2",
+    "explanation": "The 'No Preemption' condition means that a resource can only be released voluntarily by the process holding it, after that process has completed its task."
+  },
+  {
+    "question": "What is the decimal range of the first octet for a Class E IPv4 address?",
+    "option_1": "1 to 126",
+    "option_2": "128 to 191",
+    "option_3": "192 to 223",
+    "option_4": "240 to 255",
+    "correct": "option_4",
+    "explanation": "Class E IPv4 addresses range from 240.0.0.0 to 255.255.255.255 and are reserved for experimental and research purposes."
+  },
+  {
+    "question": "Which system call is used by a process to terminate its own execution in Linux?",
+    "option_1": "fork()",
+    "option_2": "exec()",
+    "option_3": "exit()",
+    "option_4": "wait()",
+    "correct": "option_3",
+    "explanation": "The exit() system call is used by a process to terminate its own execution and return an exit status to the parent process."
+  },
+  {
+    "question": "Which type of NAT maps multiple private IP addresses to a single public IP address by using different port numbers?",
+    "option_1": "Static NAT",
+    "option_2": "Dynamic NAT",
+    "option_3": "PAT (Port Address Translation)",
+    "option_4": "NAT64",
+    "correct": "option_3",
+    "explanation": "PAT (Port Address Translation), also known as NAT Overload, allows multiple devices on a local network to be mapped to a single public IP address using unique source port numbers."
+  },
+  {
+    "question": "In Linux, what is the octal representation of the file permission 'rwxr-xr--'?",
+    "option_1": "754",
+    "option_2": "755",
+    "option_3": "644",
+    "option_4": "744",
+    "correct": "option_1",
+    "explanation": "rwx = 4+2+1 = 7 (owner), r-x = 4+0+1 = 5 (group), r-- = 4+0+0 = 4 (others). Therefore, the octal representation is 754."
+  },
+  {
+    "question": "In CPU scheduling, 'Waiting Time' is defined as:",
+    "option_1": "The total time a process spends in the ready queue",
+    "option_2": "The time from submission to completion",
+    "option_3": "The time taken to respond to a request",
+    "option_4": "The time the CPU spends executing the process",
+    "correct": "option_1",
+    "explanation": "Waiting time is the total amount of time a process spends waiting in the ready queue for its turn to get the CPU."
+  },
+  {
+    "question": "Which networking device operates exclusively at Layer 1 (Physical Layer) of the OSI model?",
+    "option_1": "Switch",
+    "option_2": "Router",
+    "option_3": "Hub",
+    "option_4": "Bridge",
+    "correct": "option_3",
+    "explanation": "A Hub operates at the Physical Layer (Layer 1). It simply receives a signal and broadcasts it to all other ports without any intelligence or filtering."
+  },
+  {
+    "question": "Which memory management technique is most prone to 'internal fragmentation'?",
+    "option_1": "Segmentation",
+    "option_2": "Paging",
+    "option_3": "Dynamic Partitioning",
+    "option_4": "Compaction",
+    "correct": "option_2",
+    "explanation": "Paging can lead to internal fragmentation because the last page allocated to a process may not be completely full, wasting the unused space within that page frame."
+  },
+  {
+    "question": "Which protocol is primarily used for retrieving email from a mail server?",
+    "option_1": "SMTP",
+    "option_2": "HTTP",
+    "option_3": "POP3",
+    "option_4": "SNMP",
+    "correct": "option_3",
+    "explanation": "POP3 (Post Office Protocol version 3) and IMAP are standard protocols used by email clients to retrieve messages from a mail server."
+  },
+  {
+    "question": "Which Linux command is used to create a new directory?",
+    "option_1": "touch",
+    "option_2": "mkdir",
+    "option_3": "newdir",
+    "option_4": "create",
+    "correct": "option_2",
+    "explanation": "The 'mkdir' (make directory) command is used to create new directories in Linux."
+  },
+  {
+    "question": "What is the correct sequence of messages in the DHCP process (DORA)?",
+    "option_1": "Discover, Offer, Request, Acknowledge",
+    "option_2": "Request, Discover, Offer, Acknowledge",
+    "option_3": "Discover, Request, Offer, Acknowledge",
+    "option_4": "Offer, Discover, Request, Acknowledge",
+    "correct": "option_1",
+    "explanation": "The DHCP process follows the DORA sequence: Client sends DHCP Discover, Server sends DHCP Offer, Client sends DHCP Request, Server sends DHCP Acknowledge."
+  },
+  {
+    "question": "What is the state of a process that is waiting for an I/O operation to complete?",
+    "option_1": "Running",
+    "option_2": "Ready",
+    "option_3": "Blocked (Waiting)",
+    "option_4": "Terminated",
+    "correct": "option_3",
+    "explanation": "A process enters the Blocked (or Waiting) state when it cannot proceed until a certain event occurs, such as the completion of an I/O operation."
+  },
+  {
+    "question": "What is the CIDR notation for the subnet mask 255.255.255.240?",
+    "option_1": "/26",
+    "option_2": "/27",
+    "option_3": "/28",
+    "option_4": "/29",
+    "correct": "option_3",
+    "explanation": "255.255.255.240 in binary is 11111111.11111111.11111111.11110000, which has 28 consecutive '1' bits, making it a /28 CIDR notation."
+  },
+  {
+    "question": "Which Linux command is used to display disk space usage of file systems?",
+    "option_1": "du",
+    "option_2": "df",
+    "option_3": "fdisk",
+    "option_4": "lsblk",
+    "correct": "option_2",
+    "explanation": "The 'df' (disk free) command displays disk space usage and availability of mounted file systems."
+  },
+  {
+    "question": "Which OSI layer is responsible for establishing, managing, and terminating sessions between applications?",
+    "option_1": "Transport Layer",
+    "option_2": "Session Layer",
+    "option_3": "Presentation Layer",
+    "option_4": "Application Layer",
+    "correct": "option_2",
+    "explanation": "The Session Layer (Layer 5) manages the dialogues (sessions) between computers, including establishment, maintenance, and synchronization."
+  },
+  {
+    "question": "Which algorithm is commonly used for deadlock avoidance in operating systems?",
+    "option_1": "Round Robin",
+    "option_2": "Banker's Algorithm",
+    "option_3": "Dijkstra's Algorithm",
+    "option_4": "LRU Algorithm",
+    "correct": "option_2",
+    "explanation": "The Banker's Algorithm is a resource allocation and deadlock avoidance algorithm that tests for safety by simulating the allocation of predetermined maximum possible amounts of all resources."
+  },
+  {
+    "question": "Which of the following is the valid private IP address range for Class C?",
+    "option_1": "10.0.0.0 to 10.255.255.255",
+    "option_2": "172.16.0.0 to 172.31.255.255",
+    "option_3": "192.168.0.0 to 192.168.255.255",
+    "option_4": "169.254.0.0 to 169.254.255.255",
+    "correct": "option_3",
+    "explanation": "The RFC 1918 private address range for Class C is 192.168.0.0 through 192.168.255.255."
+  },
+  {
+    "question": "Which Linux command is used to display the last few lines of a file?",
+    "option_1": "head",
+    "option_2": "tail",
+    "option_3": "cat",
+    "option_4": "less",
+    "correct": "option_2",
+    "explanation": "The 'tail' command is used to output the last part of files, which is particularly useful for monitoring log files in real-time (e.g., tail -f)."
+  },
+  {
+    "question": "Which signal is sent by the 'kill -9' command in Linux?",
+    "option_1": "SIGTERM",
+    "option_2": "SIGKILL",
+    "option_3": "SIGSTOP",
+    "option_4": "SIGINT",
+    "correct": "option_2",
+    "explanation": "The 'kill -9' command sends the SIGKILL signal, which forcefully terminates a process immediately and cannot be caught or ignored by the process."
+  },
+  {
+    "question": "In which network topology does data travel in a single direction from one node to the next until it reaches its destination?",
+    "option_1": "Star",
+    "option_2": "Bus",
+    "option_3": "Ring",
+    "option_4": "Mesh",
+    "correct": "option_3",
+    "explanation": "In a Ring topology, each device is connected to two other devices, forming a circular pathway for signals, and data typically travels in one direction."
+  },
+  {
+    "question": "A 'page fault' occurs in memory management when:",
+    "option_1": "A process tries to access an invalid memory address",
+    "option_2": "The requested page is not currently in main memory (RAM)",
+    "option_3": "The hard disk is full",
+    "option_4": "The CPU overheats",
+    "correct": "option_2",
+    "explanation": "A page fault is an interrupt raised by the hardware when a running program accesses a virtual memory page that is mapped in the address space but not currently loaded in physical memory."
+  },
+  {
+    "question": "In an IPv4 header, the 'Header Length' (IHL) field is measured in:",
+    "option_1": "Bytes",
+    "option_2": "32-bit words",
+    "option_3": "16-bit words",
+    "option_4": "Bits",
+    "correct": "option_2",
+    "explanation": "The Internet Header Length (IHL) field in an IPv4 header specifies the length of the header in 32-bit words (4-byte blocks). The minimum value is 5 (20 bytes)."
+  },
+  {
+    "question": "Which Linux command is used to count the number of lines, words, and characters in a file?",
+    "option_1": "count",
+    "option_2": "wc",
+    "option_3": "grep",
+    "option_4": "awk",
+    "correct": "option_2",
+    "explanation": "The 'wc' (word count) command prints newline, word, and byte counts for each specified file."
+  },
+  {
+    "question": "Which network protocol uses port number 53 by default?",
+    "option_1": "HTTP",
+    "option_2": "FTP",
+    "option_3": "DNS",
+    "option_4": "SSH",
+    "correct": "option_3",
+    "explanation": "DNS (Domain Name System) uses port 53 for both TCP and UDP to resolve domain names to IP addresses."
+  },
+  {
+    "question": "In CPU scheduling, what is a 'context switch'?",
+    "option_1": "Changing the priority of a process",
+    "option_2": "The process of storing and restoring the state of a CPU so that execution can be resumed later",
+    "option_3": "Moving a process from the hard disk to RAM",
+    "option_4": "Terminating a process",
+    "correct": "option_2",
+    "explanation": "A context switch is the mechanism that stores the state of the currently running process and loads the saved state of the next process to be executed, allowing multitasking."
+  },
+  {
+    "question": "What is the primary purpose of the special Linux file '/dev/null'?",
+    "option_1": "To store temporary system logs",
+    "option_2": "To discard all data written to it and return an EOF on read",
+    "option_3": "To act as a virtual memory swap space",
+    "option_4": "To store device driver configurations",
+    "correct": "option_2",
+    "explanation": "/dev/null is a special file that discards all data written to it (like a black hole) and provides an End-Of-File (EOF) indicator to any process that reads from it."
+  },
+  {
+    "question": "Which switching technique is traditionally used in public telephone networks?",
+    "option_1": "Packet Switching",
+    "option_2": "Message Switching",
+    "option_3": "Circuit Switching",
+    "option_4": "Cell Switching",
+    "correct": "option_3",
+    "explanation": "Circuit switching establishes a dedicated physical communication path (circuit) between two stations for the duration of the communication session, traditionally used in telephone networks."
+  },
+  {
+    "question": "Which data structure is primarily used by the operating system for deadlock detection?",
+    "option_1": "Page Table",
+    "option_2": "Resource Allocation Graph (RAG)",
+    "option_3": "Routing Table",
+    "option_4": "File Allocation Table",
+    "correct": "option_2",
+    "explanation": "A Resource Allocation Graph (RAG) is used to describe deadlocks. If the graph contains a cycle and each resource type has only one instance, a deadlock exists."
+  },
+  {
+    "question": "What is the directed broadcast address for the network 192.168.1.0 with a subnet mask of 255.255.255.0?",
+    "option_1": "192.168.1.0",
+    "option_2": "192.168.1.1",
+    "option_3": "192.168.1.254",
+    "option_4": "192.168.1.255",
+    "correct": "option_4",
+    "explanation": "The broadcast address is the last address in a subnet, where all host bits are set to 1. For a /24 network, this is 192.168.1.255."
+  },
+  {
+    "question": "Which Linux command is used to compare two files line by line?",
+    "option_1": "cmp",
+    "option_2": "diff",
+    "option_3": "comm",
+    "option_4": "compare",
+    "correct": "option_2",
+    "explanation": "The 'diff' command is used to compare two files line by line and output the differences between them."
+  },
+  {
+    "question": "Which OSI layer provides logical communication between application processes running on different hosts?",
+    "option_1": "Network Layer",
+    "option_2": "Transport Layer",
+    "option_3": "Session Layer",
+    "option_4": "Application Layer",
+    "correct": "option_2",
+    "explanation": "The Transport Layer (Layer 4) provides logical communication between application processes running on different hosts, using ports to distinguish between different applications."
+  },
+  {
+    "question": "Which memory management technique is used to solve external fragmentation by moving all free memory together?",
+    "option_1": "Paging",
+    "option_2": "Swapping",
+    "option_3": "Compaction",
+    "option_4": "Segmentation",
+    "correct": "option_3",
+    "explanation": "Compaction (or memory defragmentation) is a technique where the OS shuffles memory contents to place all free memory together in one large block, solving external fragmentation."
+  },
+  {
+    "question": "Which network device filters and forwards data frames based on MAC addresses?",
+    "option_1": "Router",
+    "option_2": "Hub",
+    "option_3": "Switch",
+    "option_4": "Repeater",
+    "correct": "option_3",
+    "explanation": "A Switch operates at Layer 2 and uses a MAC address table to intelligently filter and forward data frames only to the specific port where the destination device is connected."
+  },
+  {
+    "question": "Which Linux utility is used to schedule commands or scripts to run periodically at fixed times, dates, or intervals?",
+    "option_1": "at",
+    "option_2": "cron",
+    "option_3": "sleep",
+    "option_4": "timer",
+    "correct": "option_2",
+    "explanation": "The 'cron' daemon is used to schedule periodic background tasks (cron jobs) in Linux based on a specified time schedule."
+  },
+  {
+    "question": "Which system call is used to read data from a file descriptor in Linux?",
+    "option_1": "fopen()",
+    "option_2": "read()",
+    "option_3": "scanf()",
+    "option_4": "get()",
+    "correct": "option_2",
+    "explanation": "The read() system call attempts to read up to a specified number of bytes from a given file descriptor into a buffer."
+  },
+  {
+    "question": "What is the dotted-decimal subnet mask for a /20 CIDR notation?",
+    "option_1": "255.255.0.0",
+    "option_2": "255.255.240.0",
+    "option_3": "255.255.255.0",
+    "option_4": "255.255.255.240",
+    "correct": "option_2",
+    "explanation": "A /20 CIDR means the first 20 bits are 1s. This translates to 11111111.11111111.11110000.00000000, which is 255.255.240.0 in decimal."
+  },
+  {
+    "question": "In process management, the process that creates a new process using fork() is called the:",
+    "option_1": "Child process",
+    "option_2": "Orphan process",
+    "option_3": "Parent process",
+    "option_4": "Zombie process",
+    "correct": "option_3",
+    "explanation": "The process that invokes the fork() system call to create a new process is known as the parent process, and the newly created process is the child process."
+  },
+  {
+    "question": "Which protocol is primarily used for network management and monitoring of devices like routers and switches?",
+    "option_1": "SMTP",
+    "option_2": "SNMP",
+    "option_3": "FTP",
+    "option_4": "ICMP",
+    "correct": "option_2",
+    "explanation": "SNMP (Simple Network Management Protocol) is an Internet Standard protocol for collecting and organizing information about managed devices on IP networks."
+  },
+  {
+    "question": "Which Linux command is used by a user to change their own login password?",
+    "option_1": "chpass",
+    "option_2": "passwd",
+    "option_3": "pwd",
+    "option_4": "password",
+    "correct": "option_2",
+    "explanation": "The 'passwd' command is used to change the password for the current user (or for another user if executed with root privileges)."
+  },
+  {
+    "question": "How can the 'Hold and Wait' condition for deadlock be prevented?",
+    "option_1": "By allowing preemption of resources",
+    "option_2": "By requiring a process to request all its required resources at once before execution",
+    "option_3": "By assigning a strict ordering to all resource types",
+    "option_4": "By using the Banker's Algorithm",
+    "correct": "option_2",
+    "explanation": "To prevent 'Hold and Wait', a protocol can be implemented where a process must request and be allocated all its required resources before it begins execution, or it can only request resources when it has none."
+  },
+  {
+    "question": "Which network transmission media offers the highest bandwidth and is completely immune to electromagnetic interference (EMI)?",
+    "option_1": "Coaxial cable",
+    "option_2": "Unshielded Twisted Pair (UTP)",
+    "option_3": "Fiber optic cable",
+    "option_4": "Microwave",
+    "correct": "option_3",
+    "explanation": "Fiber optic cables transmit data using light pulses, providing extremely high bandwidth and complete immunity to electromagnetic interference (EMI) and radio frequency interference (RFI)."
+  },
+  {
+    "question": "Which CPU scheduling concept involves gradually increasing the priority of a process that waits in the ready queue for a long time?",
+    "option_1": "Starvation",
+    "option_2": "Aging",
+    "option_3": "Preemption",
+    "option_4": "Context Switching",
+    "correct": "option_2",
+    "explanation": "Aging is a technique used to prevent starvation in priority-based scheduling by gradually increasing the priority of processes that wait in the system for a long time."
+  },
+  {
+    "question": "Which Linux command is used to display the first 10 lines of a file by default?",
+    "option_1": "tail",
+    "option_2": "head",
+    "option_3": "top",
+    "option_4": "cat",
+    "correct": "option_2",
+    "explanation": "The 'head' command outputs the first part of files, defaulting to the first 10 lines unless specified otherwise."
+  },
+  {
+    "question": "The IPv4 address 224.0.0.5 belongs to which address class?",
+    "option_1": "Class B",
+    "option_2": "Class C",
+    "option_3": "Class D",
+    "option_4": "Class E",
+    "correct": "option_3",
+    "explanation": "Addresses ranging from 224.0.0.0 to 239.255.255.255 belong to Class D, which is reserved for multicast groups."
+  },
+  {
+    "question": "In a Linux file system, what does the 'superblock' contain?",
+    "option_1": "The actual data of the files",
+    "option_2": "Metadata about the file system (size, block size, free blocks)",
+    "option_3": "The mapping of file names to inodes",
+    "option_4": "The user password hashes",
+    "correct": "option_2",
+    "explanation": "The superblock contains critical metadata about the entire file system, including its size, block size, the number of free blocks, and the location of the inode table."
+  },
+  {
+    "question": "What is a major disadvantage of using NAT (Network Address Translation)?",
+    "option_1": "It conserves public IP addresses",
+    "option_2": "It improves network security",
+    "option_3": "It breaks true end-to-end connectivity and complicates some protocols",
+    "option_4": "It increases routing table size",
+    "correct": "option_3",
+    "explanation": "NAT modifies IP headers, which breaks true end-to-end IP connectivity and can cause issues for protocols that embed IP addresses in their payload (like FTP or SIP) without special ALG (Application Layer Gateway) support."
+  },
+  {
+    "question": "Which Linux command is used to extract specific columns or fields from a file?",
+    "option_1": "grep",
+    "option_2": "cut",
+    "option_3": "sort",
+    "option_4": "uniq",
+    "correct": "option_2",
+    "explanation": "The 'cut' command is used to extract specific sections (columns or fields) from each line of a file, often using a delimiter like a comma or tab."
+  },
+  {
+    "question": "Which system call is used to create a new directory in Linux?",
+    "option_1": "create()",
+    "option_2": "mkdir()",
+    "option_3": "makedir()",
+    "option_4": "newdir()",
+    "correct": "option_2",
+    "explanation": "The mkdir() system call is used by programs to create a new directory in the file system, analogous to the 'mkdir' shell command."
+  }
+]

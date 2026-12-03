@@ -1,0 +1,452 @@
+[
+  {
+    "question": "How many layers does the OSI model have?",
+    "option_1": "7",
+    "option_2": "5",
+    "option_3": "8",
+    "option_4": "6",
+    "correct": "option_1",
+    "explanation": "The OSI (Open Systems Interconnection) model has seven layers: Physical, Data Link, Network, Transport, Session, Presentation, and Application."
+  },
+  {
+    "question": "In the OSI model, as the data packet moves from the lower to the upper layer, headers are:",
+    "option_1": "encrypted",
+    "option_2": "rearranged",
+    "option_3": "added",
+    "option_4": "removed",
+    "correct": "option_4",
+    "explanation": "In the OSI reference model, when a data packet moves from lower layers to higher layers (decapsulation), headers get removed."
+  },
+  {
+    "question": "In IT networking, which of the following devices is used in the physical layer?",
+    "option_1": "Bridge",
+    "option_2": "Router",
+    "option_3": "Repeater",
+    "option_4": "Gateway",
+    "correct": "option_3",
+    "explanation": "Devices that operate at the physical layer include repeaters, hubs, network interface cards (NICs), cables, and connectors. Repeaters regenerate electrical signals."
+  },
+  {
+    "question": "A switch operates at which layer of the OSI model?",
+    "option_1": "Physical Layer",
+    "option_2": "Transport Layer",
+    "option_3": "Network Layer",
+    "option_4": "Data Link Layer",
+    "correct": "option_4",
+    "explanation": "A switch operates at the Data Link Layer (Layer 2) of the OSI model. It uses MAC addresses to forward data frames within a network."
+  },
+  {
+    "question": "What is the length of an IPv4 address?",
+    "option_1": "128 bits",
+    "option_2": "16 bits",
+    "option_3": "32 bits",
+    "option_4": "64 bits",
+    "correct": "option_3",
+    "explanation": "An IPv4 address is 32 bits in length, typically represented as four decimal numbers separated by dots (e.g., 192.168.1.1)."
+  },
+  {
+    "question": "The IP address 135.0.10.27 belongs to which address class?",
+    "option_1": "Class C",
+    "option_2": "Class B",
+    "option_3": "Class D",
+    "option_4": "Class A",
+    "correct": "option_2",
+    "explanation": "Class B IP addresses have a first octet range of 128 to 191. Since 135 falls in this range, it is a Class B address."
+  },
+  {
+    "question": "What is the default subnet mask for a Class C network?",
+    "option_1": "255.255.255.0",
+    "option_2": "255.255.255.255",
+    "option_3": "255.0.0.0",
+    "option_4": "255.255.0.0",
+    "correct": "option_1",
+    "explanation": "Class C networks use 24 bits for the network ID and 8 bits for the host ID, making the default subnet mask 255.255.255.0."
+  },
+  {
+    "question": "Which class of IPv4 addresses is reserved for multicasting?",
+    "option_1": "Class E",
+    "option_2": "Class B",
+    "option_3": "Class C",
+    "option_4": "Class D",
+    "correct": "option_4",
+    "explanation": "Class D addresses (224.0.0.0 to 239.255.255.255) are reserved exclusively for multicasting purposes."
+  },
+  {
+    "question": "For a Class C IP address, the first octet's highest state bits are:",
+    "option_1": "110",
+    "option_2": "100",
+    "option_3": "111",
+    "option_4": "101",
+    "correct": "option_1",
+    "explanation": "In classful addressing, a Class C address always starts with the binary prefix '110'."
+  },
+  {
+    "question": "Which network topology is the most expensive to implement?",
+    "option_1": "Mesh Topology",
+    "option_2": "Star Topology",
+    "option_3": "Ring Topology",
+    "option_4": "Bus Topology",
+    "correct": "option_1",
+    "explanation": "A mesh topology is the most expensive because each computer and network device is interconnected with one another, requiring extensive cabling and ports."
+  },
+  {
+    "question": "Which of the following techniques for deadlock recovery is considered easiest regarding CPU management?",
+    "option_1": "Resource Preemption",
+    "option_2": "Process Termination",
+    "option_3": "Starvation",
+    "option_4": "Deadlock Ignorance",
+    "correct": "option_2",
+    "explanation": "Process Termination is considered an 'easy' technique for deadlock recovery because it uses simple logic to break a deadlock cycle by aborting one or more processes."
+  },
+  {
+    "question": "Which CPU scheduling algorithm uses a 'time quantum' to allocate CPU time to processes?",
+    "option_1": "Shortest Job First (SJF)",
+    "option_2": "First Come First Serve (FCFS)",
+    "option_3": "Round Robin (RR)",
+    "option_4": "Priority Scheduling",
+    "correct": "option_3",
+    "explanation": "Round Robin (RR) is a preemptive CPU scheduling algorithm that assigns each process a fixed time slice called a time quantum."
+  },
+  {
+    "question": "Memory management primarily helps to improve the efficiency of:",
+    "option_1": "Cache",
+    "option_2": "Main Memory",
+    "option_3": "Secondary Storage",
+    "option_4": "CPU Registers",
+    "correct": "option_2",
+    "explanation": "Memory management primarily improves Main Memory by allocating and managing its space efficiently, ensuring the CPU can access data and instructions quickly."
+  },
+  {
+    "question": "Which of the following are functions of an operating system?",
+    "option_1": "Allocates resources",
+    "option_2": "Manages disks and files",
+    "option_3": "All of the above",
+    "option_4": "Monitors Activities",
+    "correct": "option_3",
+    "explanation": "An operating system performs all these functions: it allocates hardware resources, monitors system activities, and manages file systems and disks."
+  },
+  {
+    "question": "A host has IP address 192.168.10.130 with subnet mask 255.255.255.192. What is the network address?",
+    "option_1": "192.168.10.128",
+    "option_2": "192.168.10.0",
+    "option_3": "192.168.10.64",
+    "option_4": "192.168.10.192",
+    "correct": "option_1",
+    "explanation": "Performing a bitwise AND between 130 (10000010) and 192 (11000000) yields 128 (10000000). Thus, the network address is 192.168.10.128."
+  },
+  {
+    "question": "Which Linux command is used to check and repair a file system?",
+    "option_1": "chkdisk",
+    "option_2": "fsck",
+    "option_3": "fdisk",
+    "option_4": "df",
+    "correct": "option_2",
+    "explanation": "The File System Check (fsck) command automatically runs as necessary or can be manually invoked to check and repair Linux file systems."
+  },
+  {
+    "question": "Which of the following is an example of a private IP address range?",
+    "option_1": "11.0.0.1",
+    "option_2": "192.168.1.1",
+    "option_3": "172.32.0.1",
+    "option_4": "8.8.8.8",
+    "correct": "option_2",
+    "explanation": "192.168.0.0 to 192.168.255.255 is a reserved private IP address range defined by RFC 1918 for use within local networks."
+  },
+  {
+    "question": "What is the primary purpose of NAT (Network Address Translation)?",
+    "option_1": "To encrypt network traffic",
+    "option_2": "To translate private IP addresses to public IP addresses",
+    "option_3": "To assign dynamic IP addresses",
+    "option_4": "To route packets between different autonomous systems",
+    "correct": "option_2",
+    "explanation": "NAT allows multiple devices on a local network to share a single public IP address when communicating with the external internet."
+  },
+  {
+    "question": "Which protocol is responsible for dynamically assigning IP addresses to devices on a network?",
+    "option_1": "SNMP",
+    "option_2": "DNS",
+    "option_3": "FTP",
+    "option_4": "DHCP",
+    "correct": "option_4",
+    "explanation": "DHCP (Dynamic Host Configuration Protocol) automatically assigns IP addresses and other network configuration parameters to devices."
+  },
+  {
+    "question": "In operating system terminology, a 'process' is best defined as:",
+    "option_1": "A program stored on disk",
+    "option_2": "A program in execution",
+    "option_3": "A static set of instructions",
+    "option_4": "A hardware interrupt",
+    "correct": "option_2",
+    "explanation": "A process is an active entity representing a program currently being executed by the CPU, complete with its own memory space and state."
+  },
+  {
+    "question": "Which of the following is NOT a necessary condition for a deadlock to occur?",
+    "option_1": "Hold and Wait",
+    "option_2": "Circular Wait",
+    "option_3": "Mutual Exclusion",
+    "option_4": "Preemption",
+    "correct": "option_4",
+    "explanation": "The four necessary conditions for deadlock are Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait. 'Preemption' being absent is the condition, so 'Preemption' itself is not a condition for deadlock."
+  },
+  {
+    "question": "Which Linux command is used to display the current working directory?",
+    "option_1": "cd",
+    "option_2": "dir",
+    "option_3": "ls",
+    "option_4": "pwd",
+    "correct": "option_4",
+    "explanation": "The 'pwd' (print working directory) command displays the absolute path of the current directory in Linux."
+  },
+  {
+    "question": "Which system call is used in Linux to create a new process?",
+    "option_1": "fork()",
+    "option_2": "wait()",
+    "option_3": "exit()",
+    "option_4": "exec()",
+    "correct": "option_1",
+    "explanation": "The fork() system call is used in Linux to create a new process by duplicating the calling process."
+  },
+  {
+    "question": "What does CIDR stand for in networking?",
+    "option_1": "Classful Inter-Domain Routing",
+    "option_2": "Centralized IP Domain Routing",
+    "option_3": "Common Internet Domain Routing",
+    "option_4": "Classless Inter-Domain Routing",
+    "correct": "option_4",
+    "explanation": "CIDR (Classless Inter-Domain Routing) is a method for allocating IP addresses and IP routing, replacing the older classful network design."
+  },
+  {
+    "question": "What is the length of an IPv6 address?",
+    "option_1": "64 bits",
+    "option_2": "128 bits",
+    "option_3": "256 bits",
+    "option_4": "32 bits",
+    "correct": "option_2",
+    "explanation": "IPv6 addresses are 128 bits in length, providing a vastly larger address space compared to the 32-bit IPv4 addresses."
+  },
+  {
+    "question": "Which of the following is the default journaling file system for most modern Linux distributions?",
+    "option_1": "FAT32",
+    "option_2": "ext4",
+    "option_3": "NTFS",
+    "option_4": "HFS+",
+    "correct": "option_2",
+    "explanation": "ext4 (Fourth Extended Filesystem) is the default journaling file system used by most modern Linux distributions due to its reliability and performance."
+  },
+  {
+    "question": "Which Linux command is used to change file permissions?",
+    "option_1": "chmod",
+    "option_2": "chgrp",
+    "option_3": "chown",
+    "option_4": "umask",
+    "correct": "option_1",
+    "explanation": "The 'chmod' (change mode) command is used to change the access permissions of file system objects in Linux."
+  },
+  {
+    "question": "In which network topology are all devices connected to a central hub or switch?",
+    "option_1": "Mesh",
+    "option_2": "Ring",
+    "option_3": "Bus",
+    "option_4": "Star",
+    "correct": "option_4",
+    "explanation": "In a Star topology, all network devices are connected to a central connecting device like a hub or a switch."
+  },
+  {
+    "question": "Which protocol is used for secure remote login to a network device?",
+    "option_1": "HTTP",
+    "option_2": "SSH",
+    "option_3": "FTP",
+    "option_4": "Telnet",
+    "correct": "option_2",
+    "explanation": "SSH (Secure Shell) is a cryptographic network protocol used for secure remote login and other secure network services over an insecure network."
+  },
+  {
+    "question": "What is the well-known port number for HTTP?",
+    "option_1": "80",
+    "option_2": "443",
+    "option_3": "25",
+    "option_4": "21",
+    "correct": "option_1",
+    "explanation": "Port 80 is the default port used for unencrypted HTTP (Hypertext Transfer Protocol) web traffic."
+  },
+  {
+    "question": "What is the length of an Ethernet MAC address?",
+    "option_1": "48 bits",
+    "option_2": "64 bits",
+    "option_3": "32 bits",
+    "option_4": "16 bits",
+    "correct": "option_1",
+    "explanation": "An Ethernet MAC (Media Access Control) address is 48 bits in length, typically represented as six groups of two hexadecimal digits."
+  },
+  {
+    "question": "The operating system is often compared to a:",
+    "option_1": "Police",
+    "option_2": "Judge",
+    "option_3": "Parliament",
+    "option_4": "Government",
+    "correct": "option_4",
+    "explanation": "An operating system is like a government because it manages resources, enforces rules, and provides services to ensure the smooth functioning of the computer system."
+  },
+  {
+    "question": "Loading the operating system into the main memory of a personal computer is called:",
+    "option_1": "Compiling",
+    "option_2": "Processing",
+    "option_3": "Booting",
+    "option_4": "Installation",
+    "correct": "option_3",
+    "explanation": "Booting (or bootstrapping) is the process of loading the operating system into the computer's main memory when it is turned on."
+  },
+  {
+    "question": "Which type of terminal has its own processor and can perform calculations independently?",
+    "option_1": "Dumb Terminal",
+    "option_2": "Intelligent Terminal",
+    "option_3": "Smart Terminal",
+    "option_4": "Thin Client",
+    "correct": "option_2",
+    "explanation": "An intelligent terminal has its own processor and memory, allowing it to perform calculations and process data independently without relying entirely on a central host."
+  },
+  {
+    "question": "Which communication device is a common example of half-duplex communication?",
+    "option_1": "Telephone",
+    "option_2": "Walkie-talkie",
+    "option_3": "Radio broadcasting",
+    "option_4": "Television",
+    "correct": "option_2",
+    "explanation": "Half-duplex communication allows data to be transmitted in both directions, but not simultaneously. A walkie-talkie is a classic example."
+  },
+  {
+    "question": "Which of the following is an example of a cloud storage service?",
+    "option_1": "Mozilla Firefox",
+    "option_2": "Google Drive",
+    "option_3": "Microsoft Word",
+    "option_4": "Skype",
+    "correct": "option_2",
+    "explanation": "Google Drive and Dropbox are examples of cloud storage services that allow users to store and access data over the internet."
+  },
+  {
+    "question": "Which CPU scheduling algorithm is most likely to cause starvation for longer processes?",
+    "option_1": "First Come First Serve",
+    "option_2": "Round Robin",
+    "option_3": "Shortest Job First (SJF)",
+    "option_4": "Multilevel Queue",
+    "correct": "option_3",
+    "explanation": "In Shortest Job First (SJF) scheduling, if short processes keep arriving, a long process may never get CPU time, leading to starvation."
+  },
+  {
+    "question": "Which page replacement algorithm suffers from Belady's Anomaly?",
+    "option_1": "LFU (Least Frequently Used)",
+    "option_2": "LRU (Least Recently Used)",
+    "option_3": "FIFO (First In First Out)",
+    "option_4": "Optimal",
+    "correct": "option_3",
+    "explanation": "Belady's Anomaly is the phenomenon where increasing the number of page frames results in an increase in the number of page faults for a given memory access pattern. This is observed in the FIFO algorithm."
+  },
+  {
+    "question": "Which Linux command is used to view the contents of a file?",
+    "option_1": "cat",
+    "option_2": "cp",
+    "option_3": "mv",
+    "option_4": "rm",
+    "correct": "option_1",
+    "explanation": "The 'cat' (concatenate) command is commonly used in Linux to display the contents of a file on the standard output."
+  },
+  {
+    "question": "System calls like read(), write(), and ioctl() are primarily used for:",
+    "option_1": "File System Management",
+    "option_2": "Process Management",
+    "option_3": "Device Management",
+    "option_4": "Memory Management",
+    "correct": "option_3",
+    "explanation": "These system calls are used to control and communicate with the hardware devices attached to the system."
+  },
+  {
+    "question": "In IPv4 subnetting, how many usable host addresses are in a /30 subnet?",
+    "option_1": "6",
+    "option_2": "4",
+    "option_3": "1",
+    "option_4": "2",
+    "correct": "option_4",
+    "explanation": "A /30 subnet has 2 host bits (32 - 30 = 2). The formula for usable hosts is 2^n - 2, which is 2^2 - 2 = 2 usable host addresses."
+  },
+  {
+    "question": "Which device operates mainly at Layer 3 (Network Layer) of the OSI model?",
+    "option_1": "Switch",
+    "option_2": "Hub",
+    "option_3": "Router",
+    "option_4": "Repeater",
+    "correct": "option_3",
+    "explanation": "Routers operate at the Network Layer (Layer 3) of the OSI model, using logical IP addresses to route packets between different networks."
+  },
+  {
+    "question": "What is the binary prefix for a Class A IPv4 address?",
+    "option_1": "0",
+    "option_2": "110",
+    "option_3": "10",
+    "option_4": "1110",
+    "correct": "option_1",
+    "explanation": "Class A IPv4 addresses always begin with a binary '0' in the most significant bit of the first octet."
+  },
+  {
+    "question": "Which of the following is a valid private IP address range for Class B?",
+    "option_1": "172.16.0.0 to 172.31.255.255",
+    "option_2": "192.168.0.0 to 192.168.255.255",
+    "option_3": "169.254.0.0 to 169.254.255.255",
+    "option_4": "10.0.0.0 to 10.255.255.255",
+    "correct": "option_1",
+    "explanation": "The RFC 1918 private address range for Class B is 172.16.0.0 through 172.31.255.255."
+  },
+  {
+    "question": "What is the primary function of the Presentation Layer in the OSI model?",
+    "option_1": "Data formatting, encryption, and compression",
+    "option_2": "Physical transmission of bits",
+    "option_3": "Establishing sessions",
+    "option_4": "Routing packets",
+    "correct": "option_1",
+    "explanation": "The Presentation Layer (Layer 6) is responsible for translating, encrypting, and compressing data to ensure it is in a usable format for the Application layer."
+  },
+  {
+    "question": "Which Linux command is used to find the IP address of a machine?",
+    "option_1": "ip addr",
+    "option_2": "netstat",
+    "option_3": "traceroute",
+    "option_4": "ping",
+    "correct": "option_1",
+    "explanation": "The 'ip addr' (or 'ifconfig' in older systems) command is used in Linux to display the IP addresses and network interfaces of the machine."
+  },
+  {
+    "question": "In a paged memory system, what is the name of the table used to map logical addresses to physical addresses?",
+    "option_1": "Directory Table",
+    "option_2": "File Allocation Table",
+    "option_3": "Page Table",
+    "option_4": "Segment Table",
+    "correct": "option_3",
+    "explanation": "A Page Table is a data structure used by the virtual memory system to store the mapping between virtual addresses and physical addresses."
+  },
+  {
+    "question": "Which of the following is NOT a state of a process?",
+    "option_1": "Compiled",
+    "option_2": "Ready",
+    "option_3": "Running",
+    "option_4": "Blocked",
+    "correct": "option_1",
+    "explanation": "The standard states of a process are New, Ready, Running, Blocked (Waiting), and Terminated. 'Compiled' is a phase of program development, not a process state."
+  },
+  {
+    "question": "What does the 'ls -l' command do in Linux?",
+    "option_1": "Lists files in reverse order",
+    "option_2": "Lists files in long format with details",
+    "option_3": "Lists files sorted by size",
+    "option_4": "Lists hidden files",
+    "correct": "option_2",
+    "explanation": "The 'ls -l' command displays directory contents in a long listing format, showing permissions, number of links, owner, group, size, and timestamp."
+  },
+  {
+    "question": "Which protocol resolves an IP address to a MAC address?",
+    "option_1": "RARP",
+    "option_2": "ARP",
+    "option_3": "DHCP",
+    "option_4": "ICMP",
+    "correct": "option_2",
+    "explanation": "ARP (Address Resolution Protocol) is used to map a known IP address to an unknown MAC (physical) address on a local network."
+  }
+]

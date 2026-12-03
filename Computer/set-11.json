@@ -1,0 +1,452 @@
+[
+  {
+    "question": "A Stack follows which principle?",
+    "option_1": "FIFO",
+    "option_2": "LIFO",
+    "option_3": "LILO",
+    "option_4": "FILO",
+    "correct": "option_2",
+    "explanation": "A Stack follows the Last-In-First-Out (LIFO) principle, meaning the last element added is the first one to be removed."
+  },
+  {
+    "question": "A Queue follows which principle?",
+    "option_1": "LIFO",
+    "option_2": "LILO",
+    "option_3": "FILO",
+    "option_4": "FIFO",
+    "correct": "option_4",
+    "explanation": "A Queue follows the First-In-First-Out (FIFO) principle, where the first element added is the first one to be removed."
+  },
+  {
+    "question": "In most programming languages, the index of the first element in an array is:",
+    "option_1": "0",
+    "option_2": "1",
+    "option_3": "-1",
+    "option_4": "Depends on the array size",
+    "correct": "option_1",
+    "explanation": "Array indexing in C++, Java, Python, and most modern languages starts at 0."
+  },
+  {
+    "question": "In a circular queue, the condition for the queue being full is:",
+    "option_1": "rear == max - 1",
+    "option_2": "front == rear + 1",
+    "option_3": "(rear + 1) % max == front",
+    "option_4": "front == 0",
+    "correct": "option_3",
+    "explanation": "In a circular queue, the queue is full when the next position to insert (rear + 1) modulo the maximum size equals the front index."
+  },
+  {
+    "question": "A node in a singly linked list contains:",
+    "option_1": "Only data",
+    "option_2": "Only a pointer",
+    "option_3": "Data and two pointers",
+    "option_4": "Data and one pointer",
+    "correct": "option_4",
+    "explanation": "A singly linked list node consists of two parts: the data field and a single pointer (reference) to the next node."
+  },
+  {
+    "question": "The time complexity of accessing an element in an array by its index is:",
+    "option_1": "O(n)",
+    "option_2": "O(1)",
+    "option_3": "O(log n)",
+    "option_4": "O(n^2)",
+    "correct": "option_2",
+    "explanation": "Arrays provide constant time O(1) access to elements because the memory address can be calculated directly using the index."
+  },
+  {
+    "question": "The condition for stack overflow in an array-based stack is:",
+    "option_1": "top == max - 1",
+    "option_2": "top == 0",
+    "option_3": "top == -1",
+    "option_4": "front == rear",
+    "correct": "option_1",
+    "explanation": "Stack overflow occurs when the 'top' pointer reaches the maximum index of the array (max - 1), meaning no more elements can be pushed."
+  },
+  {
+    "question": "The condition for queue underflow is:",
+    "option_1": "rear == max - 1",
+    "option_2": "front == 0",
+    "option_3": "front == -1 or front > rear",
+    "option_4": "rear == -1",
+    "correct": "option_3",
+    "explanation": "Queue underflow occurs when trying to dequeue from an empty queue, which is indicated by front being -1 or front exceeding rear."
+  },
+  {
+    "question": "Which data structure is primarily used to implement recursion?",
+    "option_1": "Queue",
+    "option_2": "Stack",
+    "option_3": "Array",
+    "option_4": "Linked List",
+    "correct": "option_2",
+    "explanation": "Recursion relies on the call stack to keep track of function calls, local variables, and return addresses."
+  },
+  {
+    "question": "Breadth-First Search (BFS) algorithm uses which data structure?",
+    "option_1": "Stack",
+    "option_2": "Array",
+    "option_3": "Tree",
+    "option_4": "Queue",
+    "correct": "option_4",
+    "explanation": "BFS explores nodes level by level, which requires a Queue to keep track of the next nodes to visit."
+  },
+  {
+    "question": "Depth-First Search (DFS) algorithm uses which data structure?",
+    "option_1": "Stack",
+    "option_2": "Queue",
+    "option_3": "Array",
+    "option_4": "Hash Table",
+    "correct": "option_1",
+    "explanation": "DFS explores as far as possible along each branch before backtracking, which is naturally implemented using a Stack (or recursion)."
+  },
+  {
+    "question": "The time complexity of inserting a node at the beginning of a singly linked list is:",
+    "option_1": "O(n)",
+    "option_2": "O(log n)",
+    "option_3": "O(1)",
+    "option_4": "O(n^2)",
+    "correct": "option_3",
+    "explanation": "Inserting at the head of a linked list only requires updating a couple of pointers, which takes constant time O(1)."
+  },
+  {
+    "question": "A doubly linked list node contains how many pointers?",
+    "option_1": "0",
+    "option_2": "1",
+    "option_3": "3",
+    "option_4": "2",
+    "correct": "option_4",
+    "explanation": "A doubly linked list node contains two pointers: one pointing to the next node and one pointing to the previous node."
+  },
+  {
+    "question": "What is the main advantage of a circular queue over a linear queue?",
+    "option_1": "It uses less memory per element",
+    "option_2": "It overcomes the wastage of space in a linear queue",
+    "option_3": "It allows insertion in the middle",
+    "option_4": "It is faster to traverse",
+    "correct": "option_2",
+    "explanation": "In a linear queue, once the rear reaches the end, space cannot be reused even if elements are dequeued. A circular queue wraps around, utilizing the freed space."
+  },
+  {
+    "question": "Memory allocation for a standard array is:",
+    "option_1": "Contiguous",
+    "option_2": "Non-contiguous",
+    "option_3": "Dynamic only",
+    "option_4": "Random",
+    "correct": "option_1",
+    "explanation": "Arrays allocate a single, continuous block of memory, which allows for fast index-based access."
+  },
+  {
+    "question": "Memory allocation for a linked list is:",
+    "option_1": "Contiguous",
+    "option_2": "Static",
+    "option_3": "Non-contiguous / Dynamic",
+    "option_4": "Sequential",
+    "correct": "option_3",
+    "explanation": "Linked list nodes are allocated dynamically in memory as needed and are scattered (non-contiguous), linked together via pointers."
+  },
+  {
+    "question": "The operation to insert an element into a stack is called:",
+    "option_1": "Pop",
+    "option_2": "Enqueue",
+    "option_3": "Dequeue",
+    "option_4": "Push",
+    "correct": "option_4",
+    "explanation": "The 'Push' operation adds an element to the top of the stack."
+  },
+  {
+    "question": "The operation to remove an element from a stack is called:",
+    "option_1": "Push",
+    "option_2": "Pop",
+    "option_3": "Insert",
+    "option_4": "Delete",
+    "correct": "option_2",
+    "explanation": "The 'Pop' operation removes and returns the top element from the stack."
+  },
+  {
+    "question": "The operation to insert an element into a queue is called:",
+    "option_1": "Enqueue",
+    "option_2": "Dequeue",
+    "option_3": "Push",
+    "option_4": "Pop",
+    "correct": "option_1",
+    "explanation": "The 'Enqueue' operation adds an element to the rear (end) of the queue."
+  },
+  {
+    "question": "The operation to remove an element from a queue is called:",
+    "option_1": "Enqueue",
+    "option_2": "Push",
+    "option_3": "Dequeue",
+    "option_4": "Pop",
+    "correct": "option_3",
+    "explanation": "The 'Dequeue' operation removes and returns the element from the front of the queue."
+  },
+  {
+    "question": "A data structure that allows insertion and deletion at both ends is called:",
+    "option_1": "Circular Queue",
+    "option_2": "Priority Queue",
+    "option_3": "Simple Queue",
+    "option_4": "Deque",
+    "correct": "option_4",
+    "explanation": "A Deque (Double-Ended Queue) allows elements to be added or removed from both the front and the rear."
+  },
+  {
+    "question": "In a priority queue, elements are served based on:",
+    "option_1": "Arrival time",
+    "option_2": "Priority value",
+    "option_3": "Random order",
+    "option_4": "Alphabetical order",
+    "correct": "option_2",
+    "explanation": "In a priority queue, each element has a priority, and elements with higher priority are dequeued before those with lower priority."
+  },
+  {
+    "question": "The minimum number of queues needed to implement a stack is:",
+    "option_1": "2",
+    "option_2": "1",
+    "option_3": "3",
+    "option_4": "4",
+    "correct": "option_1",
+    "explanation": "A stack can be implemented using two queues by either making the push operation costly or the pop operation costly."
+  },
+  {
+    "question": "The minimum number of stacks needed to implement a queue is:",
+    "option_1": "1",
+    "option_2": "3",
+    "option_3": "2",
+    "option_4": "4",
+    "correct": "option_3",
+    "explanation": "A queue can be implemented using two stacks; one stack is used for enqueue operations, and the other is used to reverse the order for dequeue operations."
+  },
+  {
+    "question": "Which of the following is NOT a linear data structure?",
+    "option_1": "Array",
+    "option_2": "Stack",
+    "option_3": "Queue",
+    "option_4": "Tree",
+    "correct": "option_4",
+    "explanation": "Arrays, Stacks, and Queues are linear data structures. Trees are non-linear (hierarchical) data structures."
+  },
+  {
+    "question": "The CIA triad in cybersecurity stands for:",
+    "option_1": "Control, Integrity, Authentication",
+    "option_2": "Confidentiality, Integrity, Availability",
+    "option_3": "Confidentiality, Identity, Authorization",
+    "option_4": "Control, Identity, Availability",
+    "correct": "option_2",
+    "explanation": "The CIA triad is the foundational model for information security: Confidentiality, Integrity, and Availability."
+  },
+  {
+    "question": "Which type of malware is specifically designed to replicate itself across networks without human intervention?",
+    "option_1": "Worm",
+    "option_2": "Trojan",
+    "option_3": "Spyware",
+    "option_4": "Adware",
+    "correct": "option_1",
+    "explanation": "Worms are standalone malware that replicate themselves to spread across networks, unlike viruses which require a host file."
+  },
+  {
+    "question": "Phishing is a type of cyber attack that falls under the category of:",
+    "option_1": "Cryptography",
+    "option_2": "Network scanning",
+    "option_3": "Social Engineering",
+    "option_4": "Denial of Service",
+    "correct": "option_3",
+    "explanation": "Phishing relies on psychological manipulation to trick users into revealing sensitive information, making it a form of social engineering."
+  },
+  {
+    "question": "A Denial of Service (DoS) attack primarily targets which component of the CIA triad?",
+    "option_1": "Confidentiality",
+    "option_2": "Integrity",
+    "option_3": "Authentication",
+    "option_4": "Availability",
+    "correct": "option_4",
+    "explanation": "DoS attacks overwhelm a system with traffic to make it unavailable to legitimate users, directly attacking Availability."
+  },
+  {
+    "question": "What distinguishes a DDoS attack from a standard DoS attack?",
+    "option_1": "It uses a single machine",
+    "option_2": "It targets the database directly",
+    "option_3": "It uses multiple compromised systems (botnets)",
+    "option_4": "It encrypts the victim's files",
+    "correct": "option_2",
+    "explanation": "A Distributed Denial of Service (DDoS) attack originates from thousands of compromised devices (a botnet), whereas a standard DoS comes from a single source."
+  },
+  {
+    "question": "A brute-force attack is primarily used to:",
+    "option_1": "Crack passwords or encryption keys",
+    "option_2": "Flood a network with traffic",
+    "option_3": "Inject malicious SQL code",
+    "option_4": "Intercept network packets",
+    "correct": "option_1",
+    "explanation": "Brute-force attacks involve systematically trying all possible combinations of characters until the correct password or key is found."
+  },
+  {
+    "question": "Symmetric key encryption uses:",
+    "option_1": "Two different keys",
+    "option_2": "A public key only",
+    "option_3": "The same key for both encryption and decryption",
+    "option_4": "No keys at all",
+    "correct": "option_3",
+    "explanation": "Symmetric encryption (like AES) uses a single shared secret key for both encrypting and decrypting the data."
+  },
+  {
+    "question": "Asymmetric encryption uses:",
+    "option_1": "A single shared key",
+    "option_2": "No keys",
+    "option_3": "Hash functions",
+    "option_4": "A pair of public and private keys",
+    "correct": "option_4",
+    "explanation": "Asymmetric encryption (like RSA) uses a public key for encryption and a mathematically linked private key for decryption."
+  },
+  {
+    "question": "A digital signature primarily provides:",
+    "option_1": "Confidentiality and Availability",
+    "option_2": "Authentication and Non-repudiation",
+    "option_3": "Encryption and Decryption",
+    "option_4": "Firewall protection",
+    "correct": "option_2",
+    "explanation": "Digital signatures verify the sender's identity (Authentication) and ensure the sender cannot deny sending the message (Non-repudiation)."
+  },
+  {
+    "question": "A firewall is primarily used to:",
+    "option_1": "Filter and monitor network traffic",
+    "option_2": "Encrypt database records",
+    "option_3": "Generate digital signatures",
+    "option_4": "Recover deleted files",
+    "correct": "option_1",
+    "explanation": "Firewalls act as a barrier between trusted and untrusted networks, filtering traffic based on predefined security rules."
+  },
+  {
+    "question": "In cybersecurity, IDS stands for:",
+    "option_1": "Internet Data System",
+    "option_2": "Internal Defense Strategy",
+    "option_3": "Intrusion Detection System",
+    "option_4": "Identity Verification Service",
+    "correct": "option_3",
+    "explanation": "An Intrusion Detection System (IDS) monitors network traffic for suspicious activity and known threats, alerting administrators."
+  },
+  {
+    "question": "VPN stands for:",
+    "option_1": "Virtual Protected Network",
+    "option_2": "Verified Private Node",
+    "option_3": "Virtual Protocol Network",
+    "option_4": "Virtual Private Network",
+    "correct": "option_4",
+    "explanation": "VPN stands for Virtual Private Network, which creates a secure connection over a less secure network like the internet."
+  },
+  {
+    "question": "A VPN primarily provides:",
+    "option_1": "Faster internet speeds",
+    "option_2": "A secure, encrypted tunnel over a public network",
+    "option_3": "Free access to paid websites",
+    "option_4": "Protection against hardware failure",
+    "correct": "option_2",
+    "explanation": "VPNs encrypt the user's internet traffic and mask their IP address, providing privacy and security over public networks."
+  },
+  {
+    "question": "Authentication in cybersecurity verifies:",
+    "option_1": "The identity of a user or system",
+    "option_2": "The speed of the network",
+    "option_3": "The size of the database",
+    "option_4": "The physical location of the server",
+    "correct": "option_1",
+    "explanation": "Authentication is the process of confirming 'who you are' by verifying credentials like passwords, biometrics, or tokens."
+  },
+  {
+    "question": "Authorization determines:",
+    "option_1": "Who the user is",
+    "option_2": "How fast the data is transferred",
+    "option_3": "What resources a user is permitted to access",
+    "option_4": "The encryption algorithm used",
+    "correct": "option_3",
+    "explanation": "Authorization happens after authentication and determines 'what you are allowed to do' (access rights and permissions)."
+  },
+  {
+    "question": "Ransomware is a type of malware that:",
+    "option_1": "Monitors keystrokes",
+    "option_2": "Displays unwanted advertisements",
+    "option_3": "Hides the user's IP address",
+    "option_4": "Encrypts files and demands payment for decryption",
+    "correct": "option_4",
+    "explanation": "Ransomware locks or encrypts the victim's data and demands a ransom (usually in cryptocurrency) to restore access."
+  },
+  {
+    "question": "Spyware is designed to:",
+    "option_1": "Protect the system from viruses",
+    "option_2": "Secretly monitor and collect user activity",
+    "option_3": "Speed up internet browsing",
+    "option_4": "Encrypt network traffic",
+    "correct": "option_2",
+    "explanation": "Spyware runs in the background without the user's knowledge, collecting sensitive information like browsing habits or login credentials."
+  },
+  {
+    "question": "A Trojan horse is best described as:",
+    "option_1": "Malicious code disguised as legitimate software",
+    "option_2": "A self-replicating network worm",
+    "option_3": "A hardware device for network security",
+    "option_4": "A type of firewall",
+    "correct": "option_1",
+    "explanation": "Trojans trick users into downloading and executing them by appearing as useful or legitimate software, then they deliver a malicious payload."
+  },
+  {
+    "question": "SQL injection attacks primarily target:",
+    "option_1": "Firewalls",
+    "option_2": "Routers",
+    "option_3": "Databases",
+    "option_4": "Physical servers",
+    "correct": "option_3",
+    "explanation": "SQL injection involves inserting malicious SQL code into input fields to manipulate or extract data from the backend database."
+  },
+  {
+    "question": "Hashing is primarily used in cybersecurity for:",
+    "option_1": "Encrypting network traffic",
+    "option_2": "Generating public keys",
+    "option_3": "Compressing large files",
+    "option_4": "Data integrity and secure password storage",
+    "correct": "option_4",
+    "explanation": "Hashing converts data into a fixed-size string. It is used to verify data hasn't been altered (integrity) and to store passwords securely without storing the plaintext."
+  },
+  {
+    "question": "SSL/TLS protocols are primarily used to:",
+    "option_1": "Route internet traffic",
+    "option_2": "Secure communication over the web (HTTPS)",
+    "option_3": "Assign IP addresses",
+    "option_4": "Detect network intrusions",
+    "correct": "option_2",
+    "explanation": "SSL (Secure Sockets Layer) and its successor TLS (Transport Layer Security) encrypt data transmitted between a web browser and a server."
+  },
+  {
+    "question": "Two-factor authentication (2FA) requires:",
+    "option_1": "Two different types of evidence (e.g., password and SMS code)",
+    "option_2": "Two identical passwords",
+    "option_3": "Two different usernames",
+    "option_4": "Two separate internet connections",
+    "correct": "option_1",
+    "explanation": "2FA requires two distinct factors from different categories: something you know (password), something you have (phone/token), or something you are (biometrics)."
+  },
+  {
+    "question": "A zero-day vulnerability is:",
+    "option_1": "A flaw that takes zero days to patch",
+    "option_2": "A vulnerability that occurs every 24 hours",
+    "option_3": "A software flaw unknown to the vendor and unpatched",
+    "option_4": "A hardware defect",
+    "correct": "option_3",
+    "explanation": "A zero-day vulnerability is a software flaw that is unknown to the vendor, meaning developers have had 'zero days' to fix or patch it before it is exploited."
+  },
+  {
+    "question": "A honeypot in cybersecurity is used to:",
+    "option_1": "Strengthen the firewall",
+    "option_2": "Encrypt sensitive data",
+    "option_3": "Attract and study potential attackers",
+    "option_4": "Speed up network routing",
+    "correct": "option_3",
+    "explanation": "A honeypot is a decoy system designed to look like a legitimate target, luring attackers away from real systems so security teams can study their methods."
+  },
+  {
+    "question": "Which of the following is considered a passive cyber attack?",
+    "option_1": "Eavesdropping / Traffic analysis",
+    "option_2": "Denial of Service (DoS)",
+    "option_3": "SQL Injection",
+    "option_4": "Man-in-the-Middle modification",
+    "correct": "option_1",
+    "explanation": "Passive attacks (like eavesdropping) involve monitoring or reading data without altering it, making them hard to detect but they violate confidentiality."
+  }
+]

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f7fb" />
+    <title>Revise MCQs</title>
+    <script>
+      (function(){try{var t=localStorage.getItem("exam-portal-theme")||(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="theme.js" defer></script>
+  </head>
+  <body class="revise-page">
+    <main class="app-shell revise-shell">
+      <header class="topbar">
+        <a class="back-link" id="revise-back-link" href="index.html">← Dashboard</a>
+        <div class="topbar-actions">
+          <a class="secondary-link-btn" id="revise-explore-link" href="index.html">Attempt Quiz →</a>
+          <button class="theme-toggle-button" id="theme-toggle" type="button" aria-label="Toggle dark theme" title="Toggle dark mode">
+            <span class="theme-icon" aria-hidden="true">🌙</span>
+            <span class="theme-text">Dark</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="category-card revise-header-card">
+        <div class="category-header">
+          <div>
+            <p class="eyebrow" id="revise-eyebrow">Subject Wise · Read</p>
+            <h1 class="category-title" id="revise-title">Read</h1>
+          </div>
+          <span class="category-count" id="revise-count">Loading…</span>
+        </div>
+      </section>
+
+      <section class="category-card revise-sets-card hidden" id="revise-sets-card">
+        <div class="quiz-grid" id="revise-sets"></div>
+      </section>
+
+      <section class="category-card revise-sheet hidden" id="revise-list" aria-live="polite"></section>
+      <div class="subject-empty-state hidden" id="revise-empty"></div>
+    </main>
+    <script src="revise.js"></script>
+  </body>
+</html>

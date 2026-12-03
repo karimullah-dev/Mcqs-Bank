@@ -1,0 +1,452 @@
+[
+  {
+    "question": "In CIDR notation, what does a '/24' represent?",
+    "option_1": "255.255.0.0",
+    "option_2": "255.255.255.0",
+    "option_3": "255.0.0.0",
+    "option_4": "255.255.255.255",
+    "correct": "option_2",
+    "explanation": "A /24 CIDR notation means the first 24 bits are used for the network portion, which corresponds to the subnet mask 255.255.255.0."
+  },
+  {
+    "question": "Which OSI layer is responsible for end-to-end delivery, error recovery, and flow control?",
+    "option_1": "Network Layer",
+    "option_2": "Transport Layer",
+    "option_3": "Session Layer",
+    "option_4": "Data Link Layer",
+    "correct": "option_2",
+    "explanation": "The Transport Layer (Layer 4) ensures complete data transfer, providing error recovery and flow control (e.g., TCP)."
+  },
+  {
+    "question": "What is the standard IPv4 loopback address used for testing?",
+    "option_1": "192.168.1.1",
+    "option_2": "10.0.0.1",
+    "option_3": "127.0.0.1",
+    "option_4": "255.255.255.0",
+    "correct": "option_3",
+    "explanation": "The IP address 127.0.0.1 is the standard loopback address, used by a host to direct traffic to itself for testing purposes."
+  },
+  {
+    "question": "Which Linux command is used to terminate a running process?",
+    "option_1": "stop",
+    "option_2": "end",
+    "option_3": "kill",
+    "option_4": "exit",
+    "correct": "option_3",
+    "explanation": "The 'kill' command sends a signal (by default SIGTERM) to a process, requesting it to terminate."
+  },
+  {
+    "question": "In memory management, 'thrashing' occurs when:",
+    "option_1": "The CPU is underutilized",
+    "option_2": "A system spends more time paging than executing",
+    "option_3": "The hard disk is completely full",
+    "option_4": "A process is terminated unexpectedly",
+    "correct": "option_2",
+    "explanation": "Thrashing happens when the operating system spends more time swapping pages in and out of memory (paging) than executing actual processes, severely degrading performance."
+  },
+  {
+    "question": "Which of the following CPU scheduling algorithms is strictly non-preemptive?",
+    "option_1": "Round Robin",
+    "option_2": "Shortest Remaining Time First",
+    "option_3": "First Come First Serve (FCFS)",
+    "option_4": "Priority Scheduling (Preemptive)",
+    "correct": "option_3",
+    "explanation": "First Come First Serve (FCFS) is non-preemptive; once a process gets the CPU, it keeps it until it completes or voluntarily yields."
+  },
+  {
+    "question": "What is the primary function of the 'grep' command in Linux?",
+    "option_1": "To change file permissions",
+    "option_2": "To search for text patterns within files",
+    "option_3": "To display disk usage",
+    "option_4": "To copy files",
+    "correct": "option_2",
+    "explanation": "The 'grep' (Global Regular Expression Print) command is used to search for specific text patterns or strings within files."
+  },
+  {
+    "question": "What is the purpose of the 'exec()' family of system calls in Linux?",
+    "option_1": "To create a new child process",
+    "option_2": "To replace the current process image with a new program",
+    "option_3": "To wait for a child process to finish",
+    "option_4": "To terminate the current process",
+    "correct": "option_2",
+    "explanation": "The exec() system call replaces the current process's memory space with a new program, effectively running a new application within the same process ID."
+  },
+  {
+    "question": "Which network topology has a single point of failure at the central connecting device?",
+    "option_1": "Bus",
+    "option_2": "Ring",
+    "option_3": "Mesh",
+    "option_4": "Star",
+    "correct": "option_4",
+    "explanation": "In a Star topology, all devices connect to a central hub or switch. If this central device fails, the entire network goes down."
+  },
+  {
+    "question": "DHCP (Dynamic Host Configuration Protocol) primarily uses which transport layer protocol and port?",
+    "option_1": "TCP port 80",
+    "option_2": "UDP ports 67 and 68",
+    "option_3": "TCP port 21",
+    "option_4": "UDP port 53",
+    "correct": "option_2",
+    "explanation": "DHCP uses UDP, with port 67 for the DHCP server and port 68 for the DHCP client."
+  },
+  {
+    "question": "What is the maximum number of usable host addresses in a default Class C network?",
+    "option_1": "256",
+    "option_2": "254",
+    "option_3": "512",
+    "option_4": "128",
+    "correct": "option_2",
+    "explanation": "A Class C network has 8 bits for hosts (2^8 = 256). Subtracting the network address and broadcast address leaves 254 usable host addresses."
+  },
+  {
+    "question": "Which memory management technique allows the execution of processes that are not completely in main memory?",
+    "option_1": "Paging",
+    "option_2": "Virtual Memory",
+    "option_3": "Segmentation",
+    "option_4": "Swapping",
+    "correct": "option_2",
+    "explanation": "Virtual memory allows a system to execute processes that are larger than the available physical RAM by using disk space as an extension of main memory."
+  },
+  {
+    "question": "In a Linux file system, what does an 'inode' store?",
+    "option_1": "The file name and its data",
+    "option_2": "Metadata about the file (permissions, owner, size, disk block locations)",
+    "option_3": "Only the file's extension",
+    "option_4": "The directory structure",
+    "correct": "option_2",
+    "explanation": "An inode (index node) stores all metadata about a file except its name and actual data content. The file name is stored in the directory entry."
+  },
+  {
+    "question": "Which of the following is NOT one of Coffman's four necessary conditions for deadlock?",
+    "option_1": "Mutual Exclusion",
+    "option_2": "Hold and Wait",
+    "option_3": "Resource Preemption",
+    "option_4": "Circular Wait",
+    "correct": "option_3",
+    "explanation": "The four conditions are Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait. 'Resource Preemption' is the opposite of the required 'No Preemption' condition."
+  },
+  {
+    "question": "What does NAT stand for in computer networking?",
+    "option_1": "Network Access Translation",
+    "option_2": "Network Address Translation",
+    "option_3": "Node Address Transfer",
+    "option_4": "Network Allocation Table",
+    "correct": "option_2",
+    "explanation": "NAT stands for Network Address Translation, a method of remapping one IP address space into another by modifying network address information in packet headers."
+  },
+  {
+    "question": "Which Linux command is used to display active network connections and routing tables?",
+    "option_1": "ifconfig",
+    "option_2": "netstat",
+    "option_3": "ping",
+    "option_4": "route",
+    "correct": "option_2",
+    "explanation": "The 'netstat' (network statistics) command displays active connections, listening ports, and routing tables. (Note: 'ss' is the modern replacement, but netstat is frequently tested)."
+  },
+  {
+    "question": "The Address Resolution Protocol (ARP) is used to map:",
+    "option_1": "Domain names to IP addresses",
+    "option_2": "IP addresses to MAC addresses",
+    "option_3": "MAC addresses to IP addresses",
+    "option_4": "IP addresses to port numbers",
+    "correct": "option_2",
+    "explanation": "ARP resolves a known IP address to an unknown physical (MAC) address on a local area network."
+  },
+  {
+    "question": "Which system call is used by a parent process to wait for a child process to change state or terminate?",
+    "option_1": "fork()",
+    "option_2": "wait()",
+    "option_3": "exec()",
+    "option_4": "exit()",
+    "correct": "option_2",
+    "explanation": "The wait() system call suspends execution of the calling process until one of its children terminates, allowing the parent to collect the child's exit status."
+  },
+  {
+    "question": "What is the primary function of a default gateway in a network?",
+    "option_1": "To assign IP addresses to local devices",
+    "option_2": "To forward traffic destined for external networks",
+    "option_3": "To block unauthorized access",
+    "option_4": "To resolve domain names",
+    "correct": "option_2",
+    "explanation": "A default gateway (usually a router) is the node in a computer network that serves as the forwarding host to other networks when no other route specification matches the destination IP address."
+  },
+  {
+    "question": "Which file system is the standard and most widely used in modern Microsoft Windows operating systems?",
+    "option_1": "ext4",
+    "option_2": "FAT32",
+    "option_3": "NTFS",
+    "option_4": "HFS+",
+    "correct": "option_3",
+    "explanation": "NTFS (New Technology File System) is the default and most advanced file system used by modern Windows operating systems, supporting large files and security features."
+  },
+  {
+    "question": "In CPU scheduling, the time interval from the submission of a process to its completion is known as:",
+    "option_1": "Waiting Time",
+    "option_2": "Response Time",
+    "option_3": "Turnaround Time",
+    "option_4": "Throughput",
+    "correct": "option_3",
+    "explanation": "Turnaround time is the total time taken from the submission of a process to the system until its final completion."
+  },
+  {
+    "question": "Which Linux command is used to change the owner of a file or directory?",
+    "option_1": "chmod",
+    "option_2": "chown",
+    "option_3": "chgrp",
+    "option_4": "usermod",
+    "correct": "option_2",
+    "explanation": "The 'chown' (change owner) command is used to change the user and/or group ownership of a given file, directory, or symbolic link."
+  },
+  {
+    "question": "A /28 subnet mask provides how many usable host IP addresses?",
+    "option_1": "30",
+    "option_2": "16",
+    "option_3": "14",
+    "option_4": "32",
+    "correct": "option_3",
+    "explanation": "A /28 subnet leaves 4 bits for hosts (32 - 28 = 4). The formula is 2^4 - 2 = 16 - 2 = 14 usable host addresses."
+  },
+  {
+    "question": "Which layer of the OSI model is responsible for logical addressing and routing?",
+    "option_1": "Data Link Layer",
+    "option_2": "Network Layer",
+    "option_3": "Transport Layer",
+    "option_4": "Session Layer",
+    "correct": "option_2",
+    "explanation": "The Network Layer (Layer 3) handles logical addressing (IP addresses) and determines the best path (routing) for data to travel across networks."
+  },
+  {
+    "question": "What is the primary purpose of the 'ping' command?",
+    "option_1": "To trace the route to a destination",
+    "option_2": "To test network connectivity using ICMP Echo Request",
+    "option_3": "To display IP configuration",
+    "option_4": "To scan for open ports",
+    "correct": "option_2",
+    "explanation": "The 'ping' command uses ICMP (Internet Control Message Protocol) Echo Request and Echo Reply messages to test the reachability of a host on an IP network."
+  },
+  {
+    "question": "Which CPU scheduling algorithm is most prone to causing 'starvation' of low-priority processes?",
+    "option_1": "Round Robin",
+    "option_2": "First Come First Serve",
+    "option_3": "Priority Scheduling",
+    "option_4": "Multilevel Feedback Queue",
+    "correct": "option_3",
+    "explanation": "In Priority Scheduling, if high-priority processes continuously arrive, low-priority processes may never get CPU time, leading to starvation (often solved by 'aging')."
+  },
+  {
+    "question": "In Linux, the root directory of the file system is represented by which symbol?",
+    "option_1": "~",
+    "option_2": "/",
+    "option_3": "\\",
+    "option_4": "*",
+    "correct": "option_2",
+    "explanation": "The forward slash '/' represents the root directory, which is the top-most directory in the Linux file system hierarchy."
+  },
+  {
+    "question": "Which of the following protocols is connection-oriented and guarantees reliable data delivery?",
+    "option_1": "UDP",
+    "option_2": "IP",
+    "option_3": "TCP",
+    "option_4": "ICMP",
+    "correct": "option_3",
+    "explanation": "TCP (Transmission Control Protocol) is connection-oriented, providing reliable, ordered, and error-checked delivery of a stream of bytes."
+  },
+  {
+    "question": "What is a 'zombie process' in an operating system?",
+    "option_1": "A process that consumes 100% CPU",
+    "option_2": "A process that has completed execution but still has an entry in the process table",
+    "option_3": "A process that is waiting for user input",
+    "option_4": "A process that has been infected by malware",
+    "correct": "option_2",
+    "explanation": "A zombie process is a process that has completed execution (via exit()) but still has an entry in the process table because its parent has not yet read its exit status using wait()."
+  },
+  {
+    "question": "Which networking device connects two different networks and operates primarily at Layer 3 of the OSI model?",
+    "option_1": "Hub",
+    "option_2": "Switch",
+    "option_3": "Router",
+    "option_4": "Bridge",
+    "correct": "option_3",
+    "explanation": "A router operates at the Network Layer (Layer 3) and uses IP addresses to forward packets between different logical networks."
+  },
+  {
+    "question": "In Linux, what permissions does 'chmod 755' grant to the file owner?",
+    "option_1": "Read and Write only",
+    "option_2": "Read, Write, and Execute",
+    "option_3": "Read and Execute only",
+    "option_4": "Full control and deletion",
+    "correct": "option_2",
+    "explanation": "In octal notation, 7 equals 4 (Read) + 2 (Write) + 1 (Execute). Therefore, the owner gets Read, Write, and Execute permissions."
+  },
+  {
+    "question": "Which memory management scheme is most susceptible to 'external fragmentation'?",
+    "option_1": "Paging",
+    "option_2": "Segmentation",
+    "option_3": "Virtual Memory",
+    "option_4": "Demand Paging",
+    "correct": "option_2",
+    "explanation": "Segmentation (and contiguous memory allocation) suffers from external fragmentation, where free memory is scattered in small blocks that cannot be used to satisfy a large request."
+  },
+  {
+    "question": "What is the 8-bit binary equivalent of the decimal number 192?",
+    "option_1": "10100000",
+    "option_2": "11000000",
+    "option_3": "11100000",
+    "option_4": "10000000",
+    "correct": "option_2",
+    "explanation": "192 in binary is 128 + 64, which corresponds to the 8-bit binary representation 11000000."
+  },
+  {
+    "question": "Which system call is used in Linux to create a new file or open an existing file for reading/writing?",
+    "option_1": "create()",
+    "option_2": "open()",
+    "option_3": "read()",
+    "option_4": "init()",
+    "correct": "option_2",
+    "explanation": "The open() system call is used to open a file, returning a file descriptor. It can also create a new file if the O_CREAT flag is specified."
+  },
+  {
+    "question": "In a Bus topology, what component is used at the ends of the cable to prevent signal reflection?",
+    "option_1": "Repeater",
+    "option_2": "Terminator",
+    "option_3": "Hub",
+    "option_4": "Amplifier",
+    "correct": "option_2",
+    "explanation": "A terminator is placed at both ends of a bus topology cable to absorb signals and prevent them from reflecting back, which would cause data collisions."
+  },
+  {
+    "question": "Which of the following is a valid private IP address as defined by RFC 1918?",
+    "option_1": "8.8.8.8",
+    "option_2": "172.32.1.1",
+    "option_3": "10.0.0.1",
+    "option_4": "198.51.100.1",
+    "correct": "option_3",
+    "explanation": "10.0.0.0 to 10.255.255.255 is a valid Class A private IP address range. (172.32.x.x is public; the private range is 172.16.0.0 to 172.31.255.255)."
+  },
+  {
+    "question": "The 'ps' command in Linux is primarily used to:",
+    "option_1": "Print the current working directory",
+    "option_2": "Display information about currently running processes",
+    "option_3": "Change file permissions",
+    "option_4": "Search for a file",
+    "correct": "option_2",
+    "explanation": "The 'ps' (process status) command displays a snapshot of the current processes running on the system, including their PID, status, and resource usage."
+  },
+  {
+    "question": "What is the main advantage of using CIDR (Classless Inter-Domain Routing)?",
+    "option_1": "It increases the size of the routing table",
+    "option_2": "It allows for route aggregation (supernetting) and conserves IP addresses",
+    "option_3": "It eliminates the need for subnet masks",
+    "option_4": "It only works with IPv6",
+    "correct": "option_2",
+    "explanation": "CIDR allows for flexible allocation of IP addresses and route aggregation (summarization), which significantly reduces the size of global routing tables and conserves IP space."
+  },
+  {
+    "question": "Which CPU scheduling algorithm is considered the most suitable for time-sharing operating systems?",
+    "option_1": "First Come First Serve (FCFS)",
+    "option_2": "Shortest Job First (SJF)",
+    "option_3": "Round Robin (RR)",
+    "option_4": "Highest Response Ratio Next (HRRN)",
+    "correct": "option_3",
+    "explanation": "Round Robin is designed for time-sharing systems, as it allocates a small, fixed time quantum to each process, ensuring fair CPU distribution and good response times."
+  },
+  {
+    "question": "What does the 'top' command display in a Linux environment?",
+    "option_1": "The contents of the root directory",
+    "option_2": "Real-time system resource usage and a dynamic list of processes",
+    "option_3": "Network interface statistics",
+    "option_4": "Disk partition information",
+    "correct": "option_2",
+    "explanation": "The 'top' command provides a dynamic, real-time view of the running system, showing CPU usage, memory usage, and a list of processes managed by the kernel."
+  },
+  {
+    "question": "Which OSI layer is responsible for data translation, encryption, and compression?",
+    "option_1": "Application Layer",
+    "option_2": "Session Layer",
+    "option_3": "Presentation Layer",
+    "option_4": "Transport Layer",
+    "correct": "option_3",
+    "explanation": "The Presentation Layer (Layer 6) ensures that data is in a usable format for the Application layer, handling tasks like encryption, decryption, and data compression."
+  },
+  {
+    "question": "How many bits must be borrowed from the host portion of a Class C network to create exactly 4 subnets?",
+    "option_1": "1 bit",
+    "option_2": "2 bits",
+    "option_3": "3 bits",
+    "option_4": "4 bits",
+    "correct": "option_2",
+    "explanation": "To create 4 subnets, you need 2 bits because 2^2 = 4. Borrowing 2 bits from the host portion of a Class C network changes the subnet mask from /24 to /26."
+  },
+  {
+    "question": "Which of the following is NOT a standard state in the process life cycle?",
+    "option_1": "Ready",
+    "option_2": "Running",
+    "option_3": "Compiled",
+    "option_4": "Terminated",
+    "correct": "option_3",
+    "explanation": "The standard process states are New, Ready, Running, Waiting (Blocked), and Terminated. 'Compiled' is a stage of software development, not a runtime process state."
+  },
+  {
+    "question": "What is the primary purpose of the 'traceroute' (or 'tracert') command?",
+    "option_1": "To test basic connectivity",
+    "option_2": "To display the path and transit delays of packets across an IP network",
+    "option_3": "To resolve domain names to IP addresses",
+    "option_4": "To scan for vulnerable ports",
+    "correct": "option_2",
+    "explanation": "Traceroute shows the route (hops) that packets take to reach a destination, along with the round-trip time for each hop, helping to diagnose network routing issues."
+  },
+  {
+    "question": "Which deadlock handling strategy simply ignores the problem and assumes deadlocks will never occur?",
+    "option_1": "Deadlock Prevention",
+    "option_2": "Deadlock Avoidance",
+    "option_3": "Deadlock Detection and Recovery",
+    "option_4": "Ostrich Algorithm",
+    "correct": "option_4",
+    "explanation": "The Ostrich Algorithm (named after the bird that hides its head in the sand) ignores the deadlock problem entirely, which is sometimes used in general-purpose OS like Windows and UNIX if deadlocks are extremely rare."
+  },
+  {
+    "question": "In Linux, standard input (stdin) is associated with which file descriptor number?",
+    "option_1": "0",
+    "option_2": "1",
+    "option_3": "2",
+    "option_4": "3",
+    "correct": "option_1",
+    "explanation": "In Linux, file descriptor 0 is standard input (stdin), 1 is standard output (stdout), and 2 is standard error (stderr)."
+  },
+  {
+    "question": "Which protocol is used to securely transfer files over a network, providing encryption?",
+    "option_1": "FTP",
+    "option_2": "TFTP",
+    "option_3": "SFTP",
+    "option_4": "HTTP",
+    "correct": "option_3",
+    "explanation": "SFTP (SSH File Transfer Protocol) provides file access, file transfer, and file management over any reliable data stream with strong encryption, unlike standard FTP."
+  },
+  {
+    "question": "What is the dotted-decimal subnet mask for a /16 CIDR notation?",
+    "option_1": "255.0.0.0",
+    "option_2": "255.255.0.0",
+    "option_3": "255.255.255.0",
+    "option_4": "255.255.255.128",
+    "correct": "option_2",
+    "explanation": "A /16 CIDR means the first 16 bits are set to 1, which translates to 255.255.0.0 in dotted-decimal notation."
+  },
+  {
+    "question": "Which memory management technique divides physical memory into fixed-size blocks called 'frames'?",
+    "option_1": "Segmentation",
+    "option_2": "Paging",
+    "option_3": "Swapping",
+    "option_4": "Overlays",
+    "correct": "option_2",
+    "explanation": "Paging is a memory management scheme that eliminates the need for contiguous allocation of physical memory by dividing it into fixed-size blocks called frames."
+  },
+  {
+    "question": "When the 'fork()' system call is executed, what value does it return to the newly created child process?",
+    "option_1": "-1",
+    "option_2": "0",
+    "option_3": "The Process ID (PID) of the child",
+    "option_4": "The Process ID (PID) of the parent",
+    "correct": "option_2",
+    "explanation": "The fork() system call returns 0 to the child process, and it returns the child's PID to the parent process. If it fails, it returns -1 to the parent."
+  }
+]
